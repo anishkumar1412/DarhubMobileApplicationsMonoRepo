@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Header Toolbar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back_arrow"
+            android:contentDescription="@null"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/app_logo"
+            android:contentDescription="@string/app_name"
+            app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <include
+            android:id="@+id/headerActions"
+            layout="@layout/layout_header_actions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- Payment Title & Secure Badge -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:paddingTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/payment_title"
+                        android:textColor="@color/black"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:src="@drawable/ic_secure"
+                            app:tint="@color/text_green" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp"
+                            android:text="@string/secure_payments_100"
+                            android:textColor="@color/text_green"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/ic_check_circle"
+                        app:tint="@color/text_green" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="@string/payment_safe_msg"
+                        android:textColor="@color/text_gray"
+                        android:textSize="10sp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Order Summary Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/order_summary"
+                            android:textColor="@color/black"
+                            android:textStyle="bold"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:id="@+id/btnViewDetails"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:text="View Details >"
+                            android:textColor="@color/primary_green"
+                            android:textStyle="bold"
+                            android:textSize="11sp"
+                            tools:ignore="SmallSp" />
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal">
+
+                        <!-- Item Previews -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:id="@+id/llPaymentItems"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <!-- Programmatic items here -->
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tvPaymentItemCount"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="4 Items"
+                                android:textColor="@color/black"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <!-- Summary Values -->
+                        <TableLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp">
+                            <TableRow android:paddingVertical="2dp">
+                                <TextView android:id="@+id/tvPriceLabel" android:text="Price" android:textSize="11sp" android:textColor="@color/text_gray" android:paddingEnd="16dp" />
+                                <TextView android:id="@+id/tvPriceValue" android:text="₹1,460" android:textSize="11sp" android:textColor="@color/black" android:textStyle="bold" android:gravity="end" />
+                            </TableRow>
+                            <TableRow android:id="@+id/rowDiscount" android:layout_marginTop="2dp">
+                                <TextView android:text="Discount" android:textSize="11sp" android:textColor="@color/text_gray" />
+                                <TextView android:id="@+id/tvDiscountValue" android:text="- ₹204" android:textSize="11sp" android:textColor="@color/text_green" android:textStyle="bold" android:gravity="end" />
+                            </TableRow>
+                            <TableRow android:layout_marginTop="2dp">
+                                <TextView android:text="Delivery Charges" android:textSize="11sp" android:textColor="@color/text_gray" />
+                                <TextView android:id="@+id/tvDeliveryValue" android:text="FREE" android:textSize="11sp" android:textColor="@color/text_green" android:textStyle="bold" android:gravity="end" />
+                            </TableRow>
+                            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_gray" android:layout_marginVertical="8dp" />
+                            <TableRow>
+                                <TextView android:text="@string/total_amount" android:textSize="13sp" android:textColor="@color/black" android:textStyle="bold" />
+                                <TextView android:id="@+id/tvTotalValue" android:text="₹1,256" android:textSize="15sp" android:textColor="@color/text_green" android:textStyle="bold" android:gravity="end" />
+                            </TableRow>
+                        </TableLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/choose_payment_method"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="15sp" />
+
+            <!-- Payment Options -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp">
+
+                <!-- UPI (Expanded/Active style) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cvUpiOption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/primary_green"
+                    app:strokeWidth="1dp"
+                    app:cardBackgroundColor="@color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <RadioButton
+                                android:id="@+id/rbUpi"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="true"
+                                app:buttonTint="@color/text_green"
+                                android:clickable="false"
+                                android:layout_centerVertical="true"/>
+
+                            <ImageView
+                                android:id="@+id/ivUpiIcon"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_toEndOf="@id/rbUpi"
+                                android:layout_marginStart="8dp"
+                                android:layout_centerVertical="true"
+                                android:src="@drawable/ic_upi" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_toEndOf="@id/ivUpiIcon"
+                                android:layout_marginStart="12dp"
+                                android:orientation="vertical"
+                                android:layout_centerVertical="true">
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/upi"
+                                    android:textColor="@color/black"
+                                    android:textStyle="bold"
+                                    android:textSize="13sp" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/upi_desc"
+                                    android:textColor="@color/text_gray"
+                                    android:textSize="11sp"
+                                    tools:ignore="SmallSp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:gravity="center_vertical"
+                                android:layout_centerVertical="true"
+                                android:orientation="horizontal">
+                                <!-- UPI App Icons -->
+                                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@mipmap/ic_google_pay" />
+                                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginStart="6dp" android:src="@drawable/ic_phone_pay" />
+                                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginStart="6dp" android:src="@mipmap/ic_paytm" />
+                                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginStart="6dp" android:src="@drawable/ic_upi_logo" />
+                            </LinearLayout>
+                        </RelativeLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:background="@drawable/bg_cart_success"
+                            android:gravity="center_vertical"
+                            android:padding="8dp">
+                            <ImageView
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:src="@drawable/ic_check_circle"
+                                app:tint="@color/text_green" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="@string/upi_redirect_msg"
+                                android:textColor="@color/text_green"
+                                android:textSize="10sp"
+                                tools:ignore="SmallSp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Cards -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cvCardOption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                        <RadioButton
+                            android:id="@+id/rbCard"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/text_gray"
+                            android:clickable="false"
+                            android:layout_centerVertical="true"/>
+
+                        <ImageView android:id="@+id/ivCardIco" android:layout_width="24dp" android:layout_height="24dp" android:layout_toEndOf="@id/rbCard" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_credit_card" app:tint="#3F51B5" />
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivCardIco" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/credit_debit_card" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/card_brands_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp" /></LinearLayout>
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:gravity="center_vertical" android:orientation="horizontal">
+                            <ImageView android:layout_width="28dp" android:layout_height="14dp" android:src="@drawable/ic_visa" />
+                            <ImageView android:layout_width="24dp" android:layout_height="18dp" android:layout_marginStart="6dp" android:src="@mipmap/ic_master_card" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="RuPay" android:textColor="#004685" android:textStyle="bold" android:textSize="10sp" tools:ignore="SmallSp" />
+                        </LinearLayout>
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Net Banking -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cvNetBankingOption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                        <RadioButton
+                            android:id="@+id/rbNetBanking"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/text_gray"
+                            android:clickable="false"
+                            android:layout_centerVertical="true"/>
+
+                        <ImageView android:id="@+id/ivBankIco" android:layout_width="24dp" android:layout_height="24dp" android:layout_toEndOf="@id/rbNetBanking" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_account_balance" app:tint="@color/text_gray" />
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivBankIco" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/net_banking" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/net_banking_desc_alt" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp" /></LinearLayout>
+
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_greather_than" app:tint="@color/black" tools:ignore="ContentDescription" /></RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Wallets -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cvWalletOption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                        <RadioButton
+                            android:id="@+id/rbWallet"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/text_gray"
+                            android:clickable="false"
+                            android:layout_centerVertical="true"/>
+
+                        <ImageView android:id="@+id/ivWalletIco" android:layout_width="24dp" android:layout_height="24dp" android:layout_toEndOf="@id/rbWallet" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_account_balance_wallet" app:tint="@color/text_gray" />
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivWalletIco" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp" /></LinearLayout>
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:gravity="center_vertical" android:orientation="horizontal">
+                            <ImageView android:layout_width="32dp" android:layout_height="12dp" android:src="@mipmap/ic_paytm" />
+                            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="6dp" android:src="@drawable/ic_phone_pay" />
+                            <ImageView android:layout_width="32dp" android:layout_height="12dp" android:layout_marginStart="6dp" android:src="@drawable/ic_amazon_pay" />
+                        </LinearLayout>
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Pay Later -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cvLaterOption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                        <RadioButton
+                            android:id="@+id/rbLater"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/text_gray"
+                            android:clickable="false"
+                            android:layout_centerVertical="true"/>
+
+                        <ImageView android:id="@+id/ivLaterIco" android:layout_width="24dp" android:layout_height="24dp" android:layout_toEndOf="@id/rbLater" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_time" app:tint="@color/text_gray" />
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivLaterIco" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pay_later" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pay_later_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp" /></LinearLayout>
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:gravity="center_vertical" android:orientation="horizontal">
+                            <ImageView android:layout_width="32dp" android:layout_height="12dp" android:src="@mipmap/ic_paytm" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="zest" android:textColor="#00B8AD" android:textStyle="bold" android:textSize="12sp" tools:ignore="SmallSp" />
+                        </LinearLayout>
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- COD -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cvCodOption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                        <RadioButton
+                            android:id="@+id/rbCod"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/text_gray"
+                            android:clickable="false"
+                            android:layout_centerVertical="true"/>
+
+                        <ImageView android:id="@+id/ivCodIco" android:layout_width="24dp" android:layout_height="24dp" android:layout_toEndOf="@id/rbCod" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_payments" app:tint="@color/save_green" />
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivCodIco" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cod" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cod_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp" /></LinearLayout>
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:text="₹60" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Bottom Action Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFinalPay"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="@color/primary_green"
+                android:text="Pay ₹1,256"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                app:cornerRadius="12dp"
+                app:icon="@drawable/ic_lock"
+                app:iconGravity="textStart"
+                app:iconPadding="10dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:paddingHorizontal="32dp"
+                android:text="@string/terms_policy_msg"
+                android:textColor="@color/text_gray"
+                android:textSize="10sp"
+                tools:ignore="SmallSp" />
+
+            <!-- Trust Markers Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="#F9F9F9"
+                android:orientation="horizontal"
+                android:paddingVertical="12dp"
+                android:baselineAligned="false">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_secure" app:tint="@color/text_green" android:contentDescription="@null" /><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trust_secure_payments" android:textSize="8sp" android:textColor="@color/black" android:gravity="center" android:textStyle="bold" tools:ignore="SmallSp"/></LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_original" app:tint="@color/text_green" android:contentDescription="@null" /><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trust_easy_returns" android:textSize="8sp" android:textColor="@color/black" android:gravity="center" android:textStyle="bold" tools:ignore="SmallSp"/></LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_delivery" app:tint="@color/text_green" android:contentDescription="@null" /><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trust_fast_delivery" android:textSize="8sp" android:textColor="@color/black" android:gravity="center" android:textStyle="bold" tools:ignore="SmallSp"/></LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_support" app:tint="@color/text_green" android:contentDescription="@null" /><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trust_customer_support" android:textSize="8sp" android:textColor="@color/black" android:gravity="center" android:textStyle="bold" tools:ignore="SmallSp"/></LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

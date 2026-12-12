@@ -1,0 +1,97 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Center Green Solid Circle -->
+    <path
+        android:fillColor="#00823B"
+        android:pathData="M50,26c-13.25,0 -24,10.75 -24,24s10.75,24 24,24 24,-10.75 24,-24 -10.75,-24 -24,-24z"/>
+
+    <!-- White Bold Checkmark inside circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,58.2l-8.2,-8.2 -2.8,2.8 11,11 20,-20 -2.8,-2.8z"/>
+
+    <!-- Confetti / Sparks: Yellow Pill top left -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M33,31l5,5"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Dark Green Pill top -->
+    <path
+        android:fillColor="#006837"
+        android:pathData="M40,20l2,5"
+        android:strokeColor="#006837"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Dark Green Pill top right -->
+    <path
+        android:fillColor="#006837"
+        android:pathData="M59,20l2,4"
+        android:strokeColor="#006837"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Light Green Pill top right -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M66,28l4,3"
+        android:strokeColor="#A5D6A7"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Light Green Pill right -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M60,45l3,1"
+        android:strokeColor="#81C784"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Yellow Pill bottom right -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M65,47l3,2"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Light Green Pill bottom right -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M59,48l2,1"
+        android:strokeColor="#A5D6A7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Light Green Pill left -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M38,45l3,1"
+        android:strokeColor="#A5D6A7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Yellow Pill bottom left -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M39,48l2,1"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Confetti / Sparks: Dark Green Pill left -->
+    <path
+        android:fillColor="#006837"
+        android:pathData="M34,48l2,3"
+        android:strokeColor="#006837"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+
+</vector>

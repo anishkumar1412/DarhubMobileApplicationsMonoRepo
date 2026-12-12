@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fragment: Track Order (Map View)
+    Description: This layout displays the real-time tracking information for a customer's order.
+    Features:
+    - Header with back button and app logo
+    - Order summary (ID, Placed date, Status)
+    - Order status stepper (Placed -> Confirmed -> Shipped -> Out for Delivery -> Delivered)
+    - Live tracking timeline
+    - Interactive map preview
+    - Shipment details (Courier, Tracking ID, AWB)
+    - Shipping address and Order items summary
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light">
+
+    <!-- Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back_arrow"
+            android:contentDescription="@null"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/app_logo"
+            android:contentDescription="@string/app_name"
+            app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <include
+            android:id="@+id/headerActions"
+            layout="@layout/layout_header_actions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Main scrollable content area -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- Section: Order Title, Status Badge, ID and Date -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/track_order_title"
+                            android:textColor="@color/black"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:background="@drawable/bg_status_pill"
+                            android:backgroundTint="#E8F5E9"
+                            android:drawablePadding="4dp"
+                            android:text="@string/tab_shipped"
+                            android:textColor="@color/text_green"
+                            android:textSize="10sp"
+                            android:textStyle="bold"
+                            app:drawableStartCompat="@drawable/ic_delivery"
+                            app:drawableTint="@color/text_green"
+                            tools:ignore="SmallSp" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/tvOrderId"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Order ID: KK2505120897"
+                        android:textColor="@color/text_gray"
+                        android:textSize="12sp" />
+                    <TextView
+                        android:id="@+id/tvPlacedDate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Placed on 21 May, 2025  |  07:15 PM"
+                        android:textColor="@color/text_gray"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnNeedHelp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:background="@drawable/bg_button_outlined"
+                    android:drawablePadding="6dp"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp"
+                    android:text="@string/need_help_q"
+                    android:textColor="@color/primary_green"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_chat"
+                    app:drawableTint="@color/primary_green" />
+            </RelativeLayout>
+
+            <!-- Status Banner -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#FFF9F2">
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_toStartOf="@id/ivBannerImg"
+                        android:layout_alignParentStart="true"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/order_on_the_way"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/order_on_the_way_desc"
+                            android:textColor="@color/text_gray"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/ivBannerImg"
+                        android:layout_width="100dp"
+                        android:layout_height="60dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/img_track_my_order"
+                        android:scaleType="centerInside" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Horizontal progress stepper showing order lifecycle -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+                <!-- Step 1 -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_check_circle" app:tint="@color/primary_green" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/order_placed" android:textColor="@color/primary_green" android:textSize="9sp" android:textStyle="bold" tools:ignore="SmallSp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="21 May, 07:15 PM" android:textColor="@color/text_gray" android:textSize="8sp" tools:ignore="SmallSp" />
+                </LinearLayout>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_marginTop="12dp" android:layout_weight="0.5" android:background="@color/primary_green" />
+                <!-- Step 2 -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_check_circle" app:tint="@color/primary_green" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/order_confirmed" android:textColor="@color/primary_green" android:textSize="9sp" android:textStyle="bold" tools:ignore="SmallSp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="21 May, 07:25 PM" android:textColor="@color/text_gray" android:textSize="8sp" tools:ignore="SmallSp" />
+                </LinearLayout>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_marginTop="12dp" android:layout_weight="0.5" android:background="@color/primary_green" />
+                <!-- Step 3 -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_delivery" app:tint="@color/primary_green" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/shipped" android:textColor="@color/primary_green" android:textSize="9sp" android:textStyle="bold" tools:ignore="SmallSp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="22 May, 10:30 AM" android:textColor="@color/text_gray" android:textSize="8sp" tools:ignore="SmallSp" />
+                </LinearLayout>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_marginTop="12dp" android:layout_weight="0.5" android:background="@color/divider_gray" />
+                <!-- Step 4 -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_delivery" app:tint="@color/divider_gray" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/out_for_delivery" android:textColor="@color/text_gray" android:textSize="9sp" android:textStyle="bold" tools:ignore="SmallSp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textColor="@color/text_gray" android:textSize="8sp" tools:ignore="SmallSp" />
+                </LinearLayout>
+                <View android:layout_width="0dp" android:layout_height="2dp" android:layout_marginTop="12dp" android:layout_weight="0.5" android:background="@color/divider_gray" />
+                <!-- Step 5 -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_original" app:tint="@color/divider_gray" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/delivered" android:textColor="@color/text_gray" android:textSize="9sp" android:textStyle="bold" tools:ignore="SmallSp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textColor="@color/text_gray" android:textSize="8sp" tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Section: Tracking Timeline and Map Preview -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Left: Live Tracking -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_location" app:tint="@color/primary_green"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/live_tracking" android:textStyle="bold" android:textColor="@color/black" android:textSize="13sp"/>
+                        </LinearLayout>
+
+                        <!-- Dynamic Timeline Container -->
+                        <LinearLayout
+                            android:id="@+id/llLiveTrackingContainer"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:orientation="vertical">
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Right: Map -->
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cvTrackOnMap"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.2"
+                        android:layout_marginStart="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        app:cardCornerRadius="8dp"
+                        app:cardElevation="0dp">
+
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/img_map"
+                                android:scaleType="centerCrop" />
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentBottom="true"
+                                android:layout_margin="12dp"
+                                app:cardCornerRadius="6dp"
+                                app:cardBackgroundColor="@color/white"
+                                app:cardElevation="2dp">
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:paddingHorizontal="8dp"
+                                    android:paddingVertical="4dp">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/estimated_delivery_label" android:textColor="@color/text_gray" android:textSize="8sp" tools:ignore="SmallSp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/estimated_delivery_date" android:textColor="@color/text_green" android:textStyle="bold" android:textSize="10sp" tools:ignore="SmallSp"/>
+                                </LinearLayout>
+                            </androidx.cardview.widget.CardView>
+
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_alignParentBottom="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_margin="12dp"
+                                android:background="@drawable/bg_badge"
+                                android:backgroundTint="@color/white"
+                                android:padding="4dp"
+                                android:src="@drawable/ic_original"
+                                app:tint="@color/black" />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Section: Courier and Shipment tracking details -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_delivery" app:tint="@color/primary_green"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/shipment_details" android:textStyle="bold" android:textColor="@color/black" android:textSize="13sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/courier_partner" android:textColor="@color/text_gray" android:textSize="9sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvCourierPartner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delhivery Express" android:textColor="@color/text_green" android:textStyle="bold" android:textSize="11sp"/></LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tracking_id" android:textColor="@color/text_gray" android:textSize="9sp" tools:ignore="SmallSp"/>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                                <TextView android:id="@+id/tvTrackingId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="123456789012" android:textColor="@color/black" android:textStyle="bold" android:textSize="11sp"/>
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_marginStart="4dp" android:src="@android:drawable/ic_menu_edit" app:tint="@color/text_green" tools:ignore="ContentDescription"/></LinearLayout></LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/awb_no" android:textColor="@color/text_gray" android:textSize="9sp" tools:ignore="SmallSp"/>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DLV1234567890" android:textColor="@color/black" android:textStyle="bold" android:textSize="11sp"/>
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_marginStart="4dp" android:src="@android:drawable/ic_menu_edit" app:tint="@color/text_green" tools:ignore="ContentDescription"/></LinearLayout></LinearLayout>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/package_label" android:textColor="@color/text_gray" android:textSize="9sp" tools:ignore="SmallSp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/package_value" android:textColor="@color/black" android:textStyle="bold" android:textSize="11sp"/></LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Row containing Shipping Address and Order Items summary -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp"
+                android:layout_marginTop="16dp">
+
+                <!-- Shipping Address Card -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="8dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_location" app:tint="@color/primary_green" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/shipping_address" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                        </LinearLayout>
+                        <TextView
+                            android:id="@+id/tvShippingAddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            tools:text="Rajendra Das\nPlot No. 1234, Near KIIT University,\nPatia, Bhubaneswar,\nOdisha - 751024\n+91 98765 43210"
+                            android:textColor="@color/text_gray"
+                            android:textSize="11sp"
+                            android:lineSpacingExtra="3dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Order Items Card -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="8dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/divider_gray"
+                    app:strokeWidth="1dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_orders" app:tint="@color/primary_green" />
+                            <TextView android:id="@+id/tvOrderItemsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Order Items (5)" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/llOrderItems"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:orientation="horizontal">
+                            <!-- Dynamically added thumbnails -->
+                        </LinearLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="12dp" android:background="@color/divider_gray" />
+
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/total_amount" android:textColor="@color/black" android:textSize="13sp" android:textStyle="bold" />
+                            <TextView android:id="@+id/tvOrderTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="₹1,420" android:textColor="@color/text_green" android:textSize="14sp" android:textStyle="bold" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <!-- Support Footer -->
+            <include
+                layout="@layout/layout_help_footer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

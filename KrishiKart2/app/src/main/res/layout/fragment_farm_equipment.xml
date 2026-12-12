@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    tools:context=".ui.view.FarmEquipmentFragment">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        android:background="@color/white"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_back_arrow"
+                android:contentDescription="@null"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <ImageView
+                android:id="@+id/ivLogo"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:adjustViewBounds="true"
+                android:src="@drawable/app_logo"
+                android:contentDescription="@string/app_name"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <!-- Action Icons (Right Side) -->
+            <include
+                android:id="@+id/headerActions"
+                layout="@layout/layout_header_actions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Search Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_search"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="12dp"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_search_outline"
+                app:tint="@color/text_gray"
+                android:contentDescription="@null" />
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:hint="@string/search_hint_equip"
+                android:layout_marginStart="8dp"
+                android:background="@android:color/transparent"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:importantForAutofill="no" />
+            <ImageView
+                android:id="@+id/ivMic"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:padding="6dp"
+                android:src="@android:drawable/ic_btn_speak_now"
+                app:tint="@color/white"
+                android:background="@drawable/bg_mic"
+                android:contentDescription="@null"
+                android:clickable="true"
+                android:focusable="true"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="20dp">
+
+            <!-- Banner Section -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_farm_equipment_poster6"
+                    android:contentDescription="@null" />
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Subcategories Horizontal Bar -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:paddingHorizontal="8dp">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- All (Active) -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatAll"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/primary_green" app:cardElevation="2dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_categories" app:tint="@color/white" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_all_equip" android:textSize="9sp" android:textColor="@color/black" android:gravity="center" android:layout_marginTop="4dp" android:textStyle="bold" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- Sprayers -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatSprayers"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_sprayers" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_sprayers" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- Power Sprayers -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatPowerSprayers"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_power_sprayers" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_power_sprayers" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- Water Pumps -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatWaterPumps"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_water_pumps" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_water_pumps" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- Tractors -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatTractors"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_tractors_and_implements" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_tractors" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- Irrigation -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatIrrigation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_irrigation_equipment" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_irrigation" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- Tools & Accessories -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatTools"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_tools" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_tools_acc" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                    <!-- More -->
+                    <LinearLayout
+                        android:id="@+id/btnSubcatMore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_margin="8dp"
+                        android:clickable="true"
+                        android:focusable="true">
+                        <androidx.cardview.widget.CardView android:layout_width="45dp" android:layout_height="45dp" app:cardCornerRadius="22.5dp" app:cardBackgroundColor="@color/white" app:cardElevation="1dp">
+                            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="center" android:src="@drawable/ic_categories" app:tint="@color/text_gray" android:contentDescription="@null"/></androidx.cardview.widget.CardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_more_cats" android:textSize="9sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_marginTop="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Highlights Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@color/white"
+                android:paddingVertical="10dp"
+                android:layout_marginTop="8dp"
+                android:gravity="center">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_original" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/original_products" android:textSize="7sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_original" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/best_prices" android:textSize="7sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_delivery" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fast_delivery" android:textSize="7sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_support" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expert_support" android:textSize="7sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+            </LinearLayout>
+
+            <!-- Filter Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:orientation="horizontal"
+                android:background="@color/white"
+                android:paddingHorizontal="12dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_count_pill" android:backgroundTint="#F5F5F5" android:paddingHorizontal="8dp" android:paddingVertical="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@android:drawable/ic_menu_sort_by_size" app:tint="@color/black" android:contentDescription="@null"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_title" android:textSize="10sp" android:textColor="@color/black" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Category" android:textSize="10sp" android:textColor="@color/black" android:layout_marginStart="8dp" android:background="@drawable/bg_count_pill" android:backgroundTint="#F5F5F5" android:paddingHorizontal="8dp" android:paddingVertical="4dp" tools:ignore="SmallSp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_brand" android:textSize="10sp" android:textColor="@color/black" android:layout_marginStart="8dp" android:background="@drawable/bg_count_pill" android:backgroundTint="#F5F5F5" android:paddingHorizontal="8dp" android:paddingVertical="4dp" tools:ignore="SmallSp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_price" android:textSize="10sp" android:textColor="@color/black" android:layout_marginStart="8dp" android:background="@drawable/bg_count_pill" android:backgroundTint="#F5F5F5" android:paddingHorizontal="8dp" android:paddingVertical="4dp" tools:ignore="SmallSp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sort_by" android:textSize="10sp" android:textColor="@color/black" android:layout_marginStart="8dp" android:background="@drawable/bg_count_pill" android:backgroundTint="#F5F5F5" android:paddingHorizontal="8dp" android:paddingVertical="4dp" tools:ignore="SmallSp"/>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_categories" app:tint="@color/primary_green" android:layout_marginEnd="8dp" android:contentDescription="@null"/>
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_list" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+            </LinearLayout>
+
+            <!-- Offer Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#E8F5E9"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="8dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@android:drawable/btn_star" app:tint="@color/primary_green" android:contentDescription="@null"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/prepaid_offer" android:textSize="10sp" android:textColor="@color/black" android:layout_marginStart="8dp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/use_code" android:textSize="9sp" android:textColor="@color/primary_green" android:textStyle="bold" android:background="@drawable/bg_count_pill" android:backgroundTint="@color/white" android:paddingHorizontal="8dp" android:paddingVertical="2dp" tools:ignore="SmallSp"/>
+            </LinearLayout>
+
+            <!-- Product Grid -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:paddingHorizontal="8dp"
+                android:layout_marginTop="8dp">
+
+                <!-- Product 1 -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardProduct1" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:layout_margin="4dp" app:cardCornerRadius="8dp" app:cardElevation="1dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="100dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/primary_green" android:text="@string/off_15" android:textColor="@color/white" android:textSize="7sp" android:paddingHorizontal="4dp" android:paddingVertical="2dp" android:textStyle="bold" tools:ignore="SmallSp" />
+                            <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_alignParentEnd="true" android:src="@drawable/ic_wishlist" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_manual_knapsack" android:scaleType="fitCenter" android:contentDescription="@null"/></RelativeLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_manual_sprayer" android:textSize="9sp" android:textColor="@color/black" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="4dp" tools:ignore="SmallSp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_sprayers" android:textSize="8sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:gravity="bottom">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_650" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvOldPriceEquip1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_765" android:textColor="@color/text_gray" android:textSize="8sp" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_equip_1" android:textColor="@color/rating_orange" android:textSize="8sp" android:layout_marginTop="2dp" tools:ignore="SmallSp"/>
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="6dp" android:background="@drawable/bg_search" android:paddingHorizontal="6dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="@string/add_to_cart" android:textColor="@color/primary_green" android:textSize="8sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_cart_outline" app:tint="@color/primary_green" android:contentDescription="@null"/></RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Product 2 -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardProduct2" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:layout_margin="4dp" app:cardCornerRadius="8dp" app:cardElevation="1dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="100dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/primary_green" android:text="@string/off_12" android:textColor="@color/white" android:textSize="7sp" android:paddingHorizontal="4dp" android:paddingVertical="2dp" android:textStyle="bold" tools:ignore="SmallSp" />
+                            <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_alignParentEnd="true" android:src="@drawable/ic_wishlist" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_power_sprayer" android:scaleType="fitCenter" android:contentDescription="@null"/></RelativeLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_power_sprayer" android:textSize="9sp" android:textColor="@color/black" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="4dp" tools:ignore="SmallSp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_power_sprayers" android:textSize="8sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:gravity="bottom">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_7200" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvOldPriceEquip2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_8200" android:textColor="@color/text_gray" android:textSize="8sp" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_equip_2" android:textColor="@color/rating_orange" android:textSize="8sp" android:layout_marginTop="2dp" tools:ignore="SmallSp"/>
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="6dp" android:background="@drawable/bg_search" android:paddingHorizontal="6dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="@string/add_to_cart" android:textColor="@color/primary_green" android:textSize="8sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_cart_outline" app:tint="@color/primary_green" android:contentDescription="@null"/></RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Product 3 -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardProduct3" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:layout_margin="4dp" app:cardCornerRadius="8dp" app:cardElevation="1dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="100dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/primary_green" android:text="@string/off_10" android:textColor="@color/white" android:textSize="7sp" android:paddingHorizontal="4dp" android:paddingVertical="2dp" android:textStyle="bold" tools:ignore="SmallSp" />
+                            <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_alignParentEnd="true" android:src="@drawable/ic_wishlist" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_submersible_water_pump" android:scaleType="fitCenter" android:contentDescription="@null"/></RelativeLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_water_pump" android:textSize="9sp" android:textColor="@color/black" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="4dp" tools:ignore="SmallSp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_water_pumps" android:textSize="8sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:gravity="bottom">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_3150" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvOldPriceEquip3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_3500" android:textColor="@color/text_gray" android:textSize="8sp" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_equip_3" android:textColor="@color/rating_orange" android:textSize="8sp" android:layout_marginTop="2dp" tools:ignore="SmallSp"/>
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="6dp" android:background="@drawable/bg_search" android:paddingHorizontal="6dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="@string/add_to_cart" android:textColor="@color/primary_green" android:textSize="8sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_cart_outline" app:tint="@color/primary_green" android:contentDescription="@null"/></RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Product 4 -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardProduct4" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:layout_margin="4dp" app:cardCornerRadius="8dp" app:cardElevation="1dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="100dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/primary_green" android:text="@string/off_8" android:textColor="@color/white" android:textSize="7sp" android:paddingHorizontal="4dp" android:paddingVertical="2dp" android:textStyle="bold" tools:ignore="SmallSp" />
+                            <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_alignParentEnd="true" android:src="@drawable/ic_wishlist" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_mini_tractor" android:scaleType="fitCenter" android:contentDescription="@null"/></RelativeLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_mini_tractor" android:textSize="9sp" android:textColor="@color/black" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="4dp" tools:ignore="SmallSp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_tractors" android:textSize="8sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:gravity="bottom">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_245000" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvOldPriceEquip4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_265000" android:textColor="@color/text_gray" android:textSize="8sp" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_equip_4" android:textColor="@color/rating_orange" android:textSize="8sp" android:layout_marginTop="2dp" tools:ignore="SmallSp"/>
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="6dp" android:background="@drawable/bg_search" android:paddingHorizontal="6dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="@string/add_to_cart" android:textColor="@color/primary_green" android:textSize="8sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_cart_outline" app:tint="@color/primary_green" android:contentDescription="@null"/></RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Product 5 -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardProduct5" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:layout_margin="4dp" app:cardCornerRadius="8dp" app:cardElevation="1dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="100dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/primary_green" android:text="@string/off_10" android:textColor="@color/white" android:textSize="7sp" android:paddingHorizontal="4dp" android:paddingVertical="2dp" android:textStyle="bold" tools:ignore="SmallSp" />
+                            <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_alignParentEnd="true" android:src="@drawable/ic_wishlist" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_power_tiller" android:scaleType="fitCenter" android:contentDescription="@null"/></RelativeLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_power_tiller" android:textSize="9sp" android:textColor="@color/black" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="4dp" tools:ignore="SmallSp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_tractors" android:textSize="8sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:gravity="bottom">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_285000" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvOldPriceEquip5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_315000" android:textColor="@color/text_gray" android:textSize="8sp" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_equip_5" android:textColor="@color/rating_orange" android:textSize="8sp" android:layout_marginTop="2dp" tools:ignore="SmallSp"/>
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="6dp" android:background="@drawable/bg_search" android:paddingHorizontal="6dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="@string/add_to_cart" android:textColor="@color/primary_green" android:textSize="8sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_cart_outline" app:tint="@color/primary_green" android:contentDescription="@null"/></RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Product 6 -->
+                <androidx.cardview.widget.CardView android:id="@+id/cardProduct6" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:layout_margin="4dp" app:cardCornerRadius="8dp" app:cardElevation="1dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="8dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="100dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/primary_green" android:text="@string/off_12" android:textColor="@color/white" android:textSize="7sp" android:paddingHorizontal="4dp" android:paddingVertical="2dp" android:textStyle="bold" tools:ignore="SmallSp" />
+                            <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_alignParentEnd="true" android:src="@drawable/ic_wishlist" app:tint="@color/divider_gray" android:contentDescription="@null"/>
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_drip_irrigation_kit" android:scaleType="fitCenter" android:contentDescription="@null"/></RelativeLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_drip_kit" android:textSize="9sp" android:textColor="@color/black" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="4dp" tools:ignore="SmallSp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subcat_irrigation" android:textSize="8sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:gravity="bottom">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_1250" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            <TextView android:id="@+id/tvOldPriceEquip6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_1420" android:textColor="@color/text_gray" android:textSize="8sp" android:layout_marginStart="4dp" tools:ignore="SmallSp"/></LinearLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rating_equip_6" android:textColor="@color/rating_orange" android:textSize="8sp" android:layout_marginTop="2dp" tools:ignore="SmallSp"/>
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="6dp" android:background="@drawable/bg_search" android:paddingHorizontal="6dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="@string/add_to_cart" android:textColor="@color/primary_green" android:textSize="8sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_cart_outline" app:tint="@color/primary_green" android:contentDescription="@null"/></RelativeLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </GridLayout>
+
+            <!-- Bottom Recommendation Section -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_agriculture_experts_poster7"
+                    android:contentDescription="@null" />
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Final Highlight Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="12dp"
+                android:background="@color/white"
+                android:gravity="center">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_secure" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/secure_payment_stacked" android:textSize="6sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="2dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_original" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/easy_returns" android:textSize="6sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="2dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_original" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/quality_products" android:textSize="6sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="2dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_delivery" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/on_time_delivery" android:textSize="6sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="2dp" tools:ignore="SmallSp"/></LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="15dp" android:background="@color/divider_gray"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+                    <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_support" app:tint="@color/primary_green" android:contentDescription="@null"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expert_support" android:textSize="6sp" android:textStyle="bold" android:textColor="@color/black" android:layout_marginStart="2dp" tools:ignore="SmallSp"/></LinearLayout>
+            </LinearLayout>
+
+            <!-- Support Footer -->
+            <include layout="@layout/layout_help_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

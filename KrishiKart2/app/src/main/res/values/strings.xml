@@ -1,0 +1,2333 @@
+<resources>
+    <string name="app_name">KrishiKart</string>
+    <string name="deliver_to">Deliver to</string>
+    <string name="location_placeholder">Bhubaneswar 751010</string>
+    <string name="search_hint">Search fertilizers, pesticides, seeds &amp; more…</string>
+    <string name="search_hint_seeds">Search for vegetables, crops, flowers &amp; more…</string>
+    <string name="search_hint_pgr">Search plant growth promoters, bio stimulants &amp; more…</string>
+    <string name="search_hint_organic">Search organic manure, compost, vermicompost &amp; more…</string>
+    <string name="search_hint_soil">Search soil health products, test kits, conditioners &amp; more…</string>
+    <string name="search_hint_equip">Search farm equipment, tools, sprayers &amp; more…</string>
+    <string name="search_hint_agri">Search agri essentials, farm supplies, packaging &amp; more…</string>
+
+    <string name="view_all">View All</string>
+    <string name="view_all_arrow">View All ></string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="change">Change</string>
+
+    <!-- Categories -->
+    <string name="shop_by_categories">Shop by Categories</string>
+    <string name="cat_fert_title">Fertilizers</string>
+    <string name="cat_pest_title">Pesticides</string>
+    <string name="cat_seeds_title">Seeds</string>
+    <string name="cat_pgr_title">Plant Growth\nPromoters</string>
+    <string name="cat_organic_title">Organic &amp;\nManure</string>
+    <string name="cat_equip_title">Farm\nEquipment</string>
+    <string name="cat_soil_title">Soil Health</string>
+    <string name="cat_agri_title">Agri\nEssentials</string>
+    <string name="cat_more_cats">More\nCategories</string>
+
+    <!-- Subcategories -->
+    <string name="subcat_insecticides">Insecticides</string>
+    <string name="subcat_fungicides">Fungicides</string>
+    <string name="subcat_herbicides">Herbicides</string>
+    <string name="subcat_sprayers">Sprayers</string>
+    <string name="subcat_power_sprayers">Power\nSprayers</string>
+    <string name="subcat_water_pumps">Water\nPumps</string>
+    <string name="subcat_tractors">Tractors &amp;\nImplements</string>
+    <string name="subcat_irrigation">Irrigation\nEquipment</string>
+    <string name="subcat_tools_acc">Tools &amp;\nAccessories</string>
+
+    <!-- Shared Values -->
+    <string name="prepaid_offer">Extra 5% OFF on all prepaid orders</string>
+    <string name="use_code">Use Code: SAVE5</string>
+    <string name="original_products">100% Original\nProducts</string>
+    <string name="fast_delivery">Fast &amp; Safe\nDelivery</string>
+    <string name="expert_support">Expert\nSupport</string>
+    <string name="best_prices">Best Prices\nGuaranteed</string>
+    <string name="easy_returns">Easy Returns\n&amp; Refunds</string>
+
+    <!-- Discounts -->
+    <string name="off_20">20% OFF</string>
+    <string name="off_15">15% OFF</string>
+    <string name="off_25">25% OFF</string>
+    <string name="off_10">10% OFF</string>
+    <string name="off_12">12% OFF</string>
+    <string name="off_8">8% OFF</string>
+    <string name="off_16">16% OFF</string>
+
+    <!-- Products: Pesticides -->
+    <string name="product_emamectin">Emamectin Benzoate 5% SG</string>
+    <string name="product_chlorpyrifos">Chlorpyrifos 20% EC</string>
+    <string name="product_cypermethrin">Cypermethrin 10% EC</string>
+    <string name="product_thiamethoxam">Thiamethoxam 25% WG</string>
+    <string name="product_acephate">Acephate 75% SP</string>
+    <string name="product_fipronil">Fipronil 5% SC</string>
+
+    <!-- Products: Fertilizers -->
+    <string name="product_npk">NPK 19:19:19\n(100% Water Soluble)</string>
+    <string name="product_dap">DAP Fertilizer</string>
+    <string name="product_urea">Urea 46% N</string>
+    <string name="product_potash">Potash Fertilizer</string>
+    <string name="product_micronutrients">Micronutrient Mixture</string>
+    <string name="product_zinc">Zinc Sulphate</string>
+
+    <!-- Products: Seeds -->
+    <string name="product_paddy">Paddy Seeds (Improved)</string>
+    <string name="product_tomato">Tomato Seeds (Hybrid F1)</string>
+    <string name="product_chilli">Chilli Seeds (Hybrid F1)</string>
+    <string name="product_cotton">Cotton Seeds (Bt Hybrid)</string>
+    <string name="product_maize">Maize Seeds (Hybrid)</string>
+    <string name="product_brinjal">Brinjal Seeds (Hybrid F1)</string>
+
+    <!-- Products: PGR -->
+    <string name="product_seaweed">Seaweed Extract (Liquid)</string>
+    <string name="product_humic">Humic Acid 12% (Liquid)</string>
+    <string name="product_amino">Amino Acid (Chelated)</string>
+    <string name="product_bio_stim">Bio Stimulant (Liquid)</string>
+    <string name="product_fulvic">Fulvic Acid (Liquid)</string>
+
+    <!-- Products: Equipment -->
+    <string name="product_manual_sprayer">Manual Knapsack Sprayer (16L)</string>
+    <string name="product_power_sprayer">Power Sprayer (4 Stroke)</string>
+    <string name="product_water_pump">Submersible Water Pump (1HP)</string>
+    <string name="product_mini_tractor">Mini Tractor (20 HP)</string>
+    <string name="product_power_tiller">Power Tiller</string>
+    <string name="product_drip_kit">Drip Irrigation Kit</string>
+
+    <!-- Products: Soil Health -->
+    <string name="product_soil_test_kit">Soil Test Kit (Complete)</string>
+    <string name="product_soil_conditioner">Soil Conditioner (Granules)</string>
+    <string name="product_ph_balancer">pH Balancer</string>
+    <string name="product_humic_acid">Humic Acid (Liquid)</string>
+    <string name="product_seaweed_extract">Seaweed Extract (Liquid)</string>
+    <string name="product_vermicompost">Vermicompost</string>
+
+    <!-- Products: Agri Essentials -->
+    <string name="product_shade_net">Shade Net (75%)</string>
+    <string name="product_drip_pipe">Drip Irrigation Pipe</string>
+    <string name="product_water_drum">Water Storage Drum</string>
+    <string name="product_neem_oil">Neem Oil (1L)</string>
+    <string name="product_yellow_trap">Yellow Sticky Trap</string>
+    <string name="product_garden_gloves">Garden Gloves</string>
+    <string name="product_jute_rope">Jute Twine Rope</string>
+
+    <!-- Products: Organic -->
+    <string name="product_vermicompost_organic">Vermicompost Organic</string>
+    <string name="product_organic_manure">Organic Manure</string>
+    <string name="product_neem_cake">Neem Cake Powder</string>
+    <string name="product_cow_dung">Cow Dung Manure</string>
+    <string name="product_organic_compost">Organic Compost</string>
+    <string name="product_bio_fertilizer">Bio Fertilizer</string>
+
+    <!-- Unique Prices -->
+    <string name="price_650">₹650</string>
+    <string name="price_765">₹765</string>
+    <string name="price_360">₹360</string>
+    <string name="price_400">₹400</string>
+    <string name="price_450">₹450</string>
+    <string name="price_550">₹550</string>
+    <string name="price_280">₹280</string>
+    <string name="price_350">₹350</string>
+    <string name="price_520">₹520</string>
+    <string name="price_600">₹600</string>
+    <string name="price_390">₹390</string>
+    <string name="price_480">₹480</string>
+    <string name="price_780">₹780</string>
+    <string name="price_900">₹900</string>
+    <string name="price_1350">₹1,350</string>
+    <string name="price_1500">₹1,500</string>
+    <string name="price_850">₹850</string>
+    <string name="price_960">₹960</string>
+    <string name="price_1180">₹1,180</string>
+    <string name="price_1280">₹1,280</string>
+    <string name="price_599">₹599</string>
+    <string name="price_699">₹699</string>
+    <string name="price_320">₹320</string>
+    <string name="price_425">₹425</string>
+    <string name="price_500">₹500</string>
+    <string name="price_135">₹135</string>
+    <string name="price_159">₹159</string>
+    <string name="price_95">₹95</string>
+    <string name="price_115">₹115</string>
+    <string name="price_120">₹120</string>
+    <string name="price_136">₹136</string>
+    <string name="price_245000">₹2,45,000</string>
+    <string name="price_265000">₹2,65,000</string>
+    <string name="price_28500">₹28,500</string>
+    <string name="price_31500">₹31,500</string>
+    <string name="price_1250">₹1,250</string>
+    <string name="price_1420">₹1,420</string>
+    <string name="price_370">₹370</string>
+    <string name="price_266">₹266</string>
+    <string name="price_310">₹310</string>
+    <string name="price_359">₹359</string>
+    <string name="price_249">₹249</string>
+    <string name="price_170">₹170</string>
+    <string name="price_200">₹200</string>
+    <string name="price_160">₹160</string>
+    <string name="price_190">₹190</string>
+    <string name="price_580">₹580</string>
+    <string name="price_240">₹240</string>
+    <string name="price_270">₹270</string>
+    <string name="price_150">₹150</string>
+    <string name="price_165">₹165</string>
+    <string name="price_380">₹380</string>
+    <string name="price_430">₹430</string>
+    <string name="price_340">₹340</string>
+    <string name="price_435">₹435</string>
+    <string name="price_365">₹365</string>
+    <string name="price_220">₹220</string>
+    <string name="price_250">₹250</string>
+    <string name="price_180">₹180</string>
+    <string name="price_210">₹210</string>
+    <string name="price_230">₹230</string>
+    <string name="price_260">₹260</string>
+    <string name="price_290">₹290</string>
+    <string name="price_355">₹355</string>
+    <string name="price_275">₹275</string>
+    <string name="price_325">₹325</string>
+    <string name="price_295">₹295</string>
+    <string name="price_205">₹205</string>
+    <string name="price_315">₹315</string>
+    <string name="price_255">₹255</string>
+    <string name="price_225">₹225</string>
+    <string name="price_199">₹199</string>
+    <string name="price_185">₹185</string>
+
+    <!-- Product Detail Specifics -->
+    <string name="breadcrumb_path">Home  &gt;  Products  &gt;  Details</string>
+    <string name="product_full_name">Product Name</string>
+    <string name="product_category_type">Category</string>
+    <string name="inclusive_taxes">Inclusive of all taxes</string>
+    <string name="product_sold_count">100+ sold</string>
+    <string name="select_size">Select Size</string>
+    <string name="size_100g">100 g</string>
+    <string name="size_250g">250 g</string>
+    <string name="size_500g">500 g</string>
+    <string name="size_1kg">1 kg</string>
+    <string name="delivery_estimate">Get it by Tomorrow</string>
+    <string name="free_delivery_threshold">Free Delivery available</string>
+    <string name="tab_about">About Product</string>
+    <string name="tab_usage">Usage</string>
+    <string name="tab_benefits">Benefits</string>
+    <string name="tab_reviews">Reviews</string>
+    <string name="product_description">This is a high quality agriculture product designed for better yields.</string>
+    <string name="suitable_crops">Suitable Crops</string>
+    <string name="target_pests">Target Pests</string>
+
+    <string name="highlight_1">Top Quality Guaranteed</string>
+    <string name="highlight_2">Best for your farm</string>
+    <string name="highlight_3">Environment friendly</string>
+    <string name="highlight_4">Recommended by experts</string>
+
+    <!-- Account & Others -->
+    <string name="my_account">My Account</string>
+    <string name="user_name">Akk Darhub</string>
+    <string name="user_email">akk@darhub.com</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="my_activity">My Activity</string>
+    <string name="my_orders">My Orders</string>
+    <string name="my_wishlist">My Wishlist</string>
+    <string name="account_settings">Account Settings</string>
+    <string name="saved_addresses">Saved Addresses</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="notifications">Notifications</string>
+    <string name="support">Support</string>
+    <string name="help_center">Help Center</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    <string name="logout">Logout</string>
+
+    <!-- Agri Essentials Subcats -->
+    <string name="subcat_all_essentials">All Essentials</string>
+    <string name="subcat_plant_protection">Plant Protection</string>
+    <string name="subcat_irrigation_supplies">Irrigation Supplies</string>
+    <string name="subcat_packaging_materials">Packaging Materials</string>
+    <string name="subcat_safety_products">Safety Products</string>
+    <string name="subcat_storage_solutions">Storage Solutions</string>
+    <string name="subcat_more_cats">More Categories</string>
+
+    <!-- Filters -->
+    <string name="filter_title">Filter By</string>
+    <string name="filter_brand">Brand</string>
+    <string name="filter_price">Price</string>
+    <string name="sort_by">Sort By</string>
+
+    <!-- Agri Essentials Products -->
+    <string name="product_knapsack_sprayer">Manual Knapsack Sprayer</string>
+    <string name="rating_agri_1">4.5 (120)</string>
+    <string name="product_shade_net_desc">High Density Shade Net</string>
+    <string name="rating_agri_2">4.3 (85)</string>
+    <string name="product_drip_pipe_desc">High Quality Drip Pipe</string>
+    <string name="rating_agri_3">4.6 (200)</string>
+    <string name="product_water_drum_desc">Durable Water Drum</string>
+    <string name="rating_agri_4">4.2 (50)</string>
+    <string name="product_neem_oil_desc">Pure Neem Oil (1L)</string>
+    <string name="price_280_alt">₹280</string>
+    <string name="price_310_alt">₹310</string>
+    <string name="rating_agri_5">4.8 (150)</string>
+    <string name="product_yellow_trap_desc">Yellow Sticky Trap (Pack of 10)</string>
+    <string name="rating_agri_6">4.4 (75)</string>
+
+    <!-- Support Section -->
+    <string name="help_choosing_q">Need help choosing?</string>
+    <string name="help_choosing_desc">Talk to our agri-experts for free advice</string>
+    <string name="chat_with_expert">Chat with Expert</string>
+
+    <!-- Trust Markers -->
+    <string name="secure_payment">100% Secure Payment</string>
+    <string name="secure_payment_stacked">100% Secure\nPayment</string>
+    <string name="quality_products">Quality\nProducts</string>
+    <string name="on_time_delivery">On-time\nDelivery</string>
+
+    <!-- Categories Details -->
+    <string name="cat_fert_desc">Urea, NPK, Organic Manure &amp; more</string>
+    <string name="cat_fert_count">450+ Products</string>
+    <string name="cat_pest_desc">Insecticides, Fungicides &amp; Herbicides</string>
+    <string name="cat_pest_count">380+ Products</string>
+    <string name="cat_seeds_desc">Vegetables, Field Crops &amp; Fruit Seeds</string>
+    <string name="cat_seeds_count">250+ Products</string>
+    <string name="cat_pgr_desc">Bio-stimulants &amp; Growth Promoters</string>
+    <string name="cat_pgr_count">120+ Products</string>
+    <string name="cat_organic_desc">Compost, Vermicompost &amp; Bio-fertilizers</string>
+    <string name="cat_organic_count">180+ Products</string>
+    <string name="cat_equip_desc">Sprayers, Pumps &amp; Farm Tools</string>
+    <string name="cat_equip_count">90+ Products</string>
+    <string name="cat_soil_desc">Soil Test Kits &amp; Conditioners</string>
+    <string name="cat_soil_count">40+ Products</string>
+    <string name="cat_agri_desc">Shade Nets, Mulching &amp; Packaging</string>
+    <string name="cat_agri_count">150+ Products</string>
+
+    <!-- Subcategories More -->
+    <string name="subcat_all">All</string>
+    <string name="subcat_all_equip">All Equipment</string>
+    <string name="subcat_npk">NPK</string>
+    <string name="subcat_dap">DAP</string>
+    <string name="subcat_urea">Urea</string>
+    <string name="subcat_potash">Potash</string>
+    <string name="subcat_micro">Micronutrients</string>
+    <string name="subcat_bio">Bio-fertilizers</string>
+    <string name="subcat_more">More</string>
+
+    <!-- Filters More -->
+    <string name="filter_nutrient">Nutrient Type</string>
+
+    <!-- Home Sections -->
+    <string name="deals_of_the_day">Deals of the Day</string>
+    <string name="best_sellers">Best Sellers</string>
+
+    <!-- Products Detailed -->
+    <string name="product_dap_detailed">DAP Fertilizer - High Phosphorus</string>
+    <string name="product_urea_detailed">Urea 46% Nitrogen Fertilizer</string>
+    <string name="product_mop">MOP - Muriate of Potash</string>
+    <string name="product_ssp">SSP - Single Super Phosphate</string>
+    <string name="product_insecticide">Broad Spectrum Insecticide</string>
+    <string name="product_fungicide">Systemic Fungicide</string>
+    <string name="product_vermi">Premium Vermicompost</string>
+
+    <!-- Ratings -->
+    <string name="rating_4_5">4.5</string>
+    <string name="rating_4_4">4.4</string>
+    <string name="rating_4_3">4.3</string>
+    <string name="rating_4_2">4.2</string>
+    <string name="rating_urea">4.6 (250)</string>
+    <string name="rating_zinc">4.3 (45)</string>
+    <string name="rating_equip_1">4.7 (15)</string>
+    <string name="rating_equip_2">4.5 (8)</string>
+    <string name="rating_equip_3">4.8 (22)</string>
+    <string name="rating_equip_4">4.6 (12)</string>
+    <string name="rating_equip_5">4.9 (5)</string>
+    <string name="rating_equip_6">4.4 (10)</string>
+
+    <!-- Product Specifics -->
+    <string name="weight_1kg">1 kg</string>
+
+    <!-- More Prices -->
+    <string name="price_285000">₹2,85,000</string>
+    <string name="price_315000">₹3,15,000</string>
+    <string name="price_7200">₹7,200</string>
+    <string name="price_8200">₹8,200</string>
+    <string name="price_3150">₹3,150</string>
+    <string name="price_3500">₹3,500</string>
+    <string name="price_300">₹300</string>
+    <string name="product_cyper">Cypermethrin 10% EC</string>
+    <string name="product_micro">Micronutrient Mixture</string>
+    <string name="product_glypho">Glyphosate 41% SL</string>
+
+    <!-- Blog & Learning -->
+    <string name="learn_grow">Learn &amp; Grow</string>
+    <string name="blog_soil_fertility">How to improve soil fertility</string>
+    <string name="blog_pesticides">Right way to use pesticides</string>
+    <string name="blog_schedule">Crop schedule for Paddy</string>
+    <string name="blog_monsoon">Monsoon crop care tips</string>
+    <string name="read_time_4">4 min read</string>
+    <string name="read_time_5">5 min read</string>
+    <string name="read_time_6">6 min read</string>
+
+    <!-- Orders -->
+    <string name="no_orders">No orders yet</string>
+    <string name="no_orders_desc">Looks like you haven\'t placed any orders yet.</string>
+    <string name="start_shopping">Start Shopping</string>
+
+    <!-- Subcategories More -->
+    <string name="subcat_all_products">All Products</string>
+    <string name="subcat_vermicompost">Vermicompost</string>
+    <string name="subcat_organic_manure">Organic Manure</string>
+
+    <!-- Additional Prices -->
+    <!-- Organic Manure Subcats -->
+    <string name="subcat_compost">Compost</string>
+    <string name="subcat_neem_cake">Neem Cake</string>
+    <string name="subcat_cow_dung">Cow Dung</string>
+
+    <!-- Trust Markers More -->
+    <string name="organic_original">100% Organic &amp; Original</string>
+
+    <!-- Filters More -->
+    <string name="filter_type">Type</string>
+
+    <!-- Organic Ratings -->
+    <string name="rating_organic_1">4.5 (100)</string>
+    <string name="rating_organic_2">4.3 (75)</string>
+    <string name="rating_organic_3">4.6 (120)</string>
+    <string name="rating_organic_4">4.2 (50)</string>
+    <string name="rating_organic_5">4.8 (150)</string>
+    <string name="rating_organic_6">4.4 (90)</string>
+
+    <!-- More Weights -->
+    <string name="weight_5kg">5 kg</string>
+
+    <!-- Raw Prices -->
+    <string name="price_160_raw">160</string>
+    <string name="price_220_raw">220</string>
+    <string name="price_180_raw">180</string>
+    <string name="price_150_raw2">150</string>
+    <string name="price_200_raw">200</string>
+    <string name="price_260_raw">260</string>
+    <!-- Support More -->
+    <string name="dedicated_support">Dedicated Support</string>
+
+    <!-- Pesticides More -->
+    <string name="all">All</string>
+    <string name="subcat_nematicides">Nematicides</string>
+    <string name="subcat_acaricides">Acaricides</string>
+    <string name="product_cartap">Cartap Hydrochloride 4% G</string>
+
+    <!-- Pesticide Ratings -->
+    <string name="rating_pest_1">4.5 (80)</string>
+    <string name="rating_pest_2">4.4 (65)</string>
+    <string name="rating_pest_3">4.6 (110)</string>
+    <string name="rating_pest_4">4.2 (45)</string>
+    <string name="rating_pest_5">4.7 (95)</string>
+
+    <!-- Weights More -->
+    <string name="weight_100g">100 g</string>
+    <string name="weight_250g">250 g</string>
+    <string name="weight_500g">500 g</string>
+    <string name="weight_1l">1 L</string>
+
+    <!-- Discounts More -->
+    <string name="off_13">13% OFF</string>
+
+    <!-- Prices More -->
+    <string name="price_510">₹510</string>
+    <string name="price_305">₹305</string>
+    <!-- Pesticide Ratings More -->
+    <string name="rating_pest_6">4.3 (40)</string>
+
+    <!-- Plant Growth Subcats -->
+    <string name="subcat_all_promoters">All Promoters</string>
+    <string name="subcat_seaweed">Seaweed</string>
+    <string name="subcat_humic">Humic Acid</string>
+    <string name="subcat_amino">Amino Acid</string>
+    <string name="subcat_bio_stim">Bio Stimulants</string>
+    <string name="subcat_microbial">Microbial</string>
+
+    <!-- Plant Growth Products -->
+    <string name="product_trichoderma">Trichoderma Viride</string>
+
+    <!-- Weights Detailed -->
+    <string name="weight_1litre">1 Litre</string>
+    <string name="weight_500ml">500 ml</string>
+
+    <!-- Product Detail More -->
+    <string name="delivery_to">Delivery to</string>
+    <string name="label_technical">Technical Content</string>
+    <string name="val_technical">Emamectin Benzoate 5% SG</string>
+
+    <!-- Ratings More -->
+    <string name="rating_4_6">4.6</string>
+
+    <!-- Prices Detailed -->
+    <string name="price_320_raw">320</string>
+    <string name="price_360_det">₹360</string>
+    <string name="price_400_det">₹400</string>
+    <!-- Product Detail More Detailed -->
+    <string name="label_formulation">Formulation</string>
+    <string name="val_formulation">Soluble Granules (SG)</string>
+    <string name="label_chemical_group">Chemical Group</string>
+    <string name="val_chemical_group">Avermectin</string>
+    <string name="label_mode_action">Mode of Action</string>
+    <string name="val_mode_action">Contact &amp; Stomach</string>
+    <string name="label_shelf_life">Shelf Life</string>
+    <string name="val_shelf_life">2 Years</string>
+
+    <!-- Benefits Tab Section Strings -->
+    <string name="title_key_benefits">Key Benefits</string>
+    <string name="subtitle_key_benefits">Effective control of key pests for healthier crops.</string>
+
+    <string name="benefit_targets_caterpillars_title">Targets Caterpillars</string>
+    <string name="benefit_targets_caterpillars_desc">Helps control major caterpillar pests that damage crops.</string>
+
+    <string name="benefit_contact_stomach_title">Contact &amp; Stomach Action</string>
+    <string name="benefit_contact_stomach_desc">Works through contact and ingestion to control pests effectively.</string>
+
+    <string name="benefit_convenient_sg_title">Convenient SG Formulation</string>
+    <string name="benefit_convenient_sg_desc">Soluble granules dissolve easily in water for convenient use.</string>
+
+    <string name="benefit_suitable_multiple_crops_title">Suitable for Multiple Crops</string>
+    <string name="benefit_suitable_multiple_crops_desc">Useful in a wide range of crops as per label recommendation.</string>
+
+    <string name="title_why_farmers_choose">Why Farmers Choose It</string>
+    <string name="reason_1_title">Helps manage caterpillar pests</string>
+    <string name="reason_1_desc">Controls key lepidopteran pests that affect crop yield and quality.</string>
+
+    <string name="reason_2_title">Easy-to-use soluble granules</string>
+    <string name="reason_2_desc">Dissolves quickly in water for smooth and uniform application.</string>
+
+    <string name="reason_3_title">Supports crop protection programs</string>
+    <string name="reason_3_desc">Helps maintain healthy crops when used as part of an integrated pest management (IPM) approach.</string>
+
+    <string name="reason_4_title">Useful across recommended crops</string>
+    <string name="reason_4_desc">Can be used in various crops as per label guidelines.</string>
+
+    <string name="title_best_results">Best Results</string>
+    <string name="subtitle_best_results">Follow these tips to get the best performance.</string>
+
+    <string name="tip_1_title">Follow label dose</string>
+    <string name="tip_1_desc">Use the recommended dose as per product label.</string>
+
+    <string name="tip_2_title">Apply at recommended crop stage</string>
+    <string name="tip_2_desc">Use at the right crop stage for effective control.</string>
+
+    <string name="tip_3_title">Ensure thorough coverage</string>
+    <string name="tip_3_desc">Spray evenly on the target area for better results.</string>
+
+    <string name="btn_view_crops_pests">View Recommended Crops &amp; Pests</string>
+
+    <!-- Reviews Tab Section Strings -->
+    <string name="title_customer_reviews">Customer Reviews</string>
+    <string name="subtitle_customer_reviews">What farmers say about this product</string>
+    <string name="rating_score_4_6">4.6</string>
+    <string name="rating_based_on">Based on 247 reviews</string>
+    <string name="star_5_label">5 ★</string>
+    <string name="star_4_label">4 ★</string>
+    <string name="star_3_label">3 ★</string>
+    <string name="star_2_label">2 ★</string>
+    <string name="star_1_label">1 ★</string>
+    <string name="rev_chip_all_reviews">All (247)</string>
+    <string name="rev_chip_5_star">5 ★ (178)</string>
+    <string name="rev_chip_4_star">4 ★ (45)</string>
+    <string name="rev_chip_3_star">3 ★ (14)</string>
+    <string name="rev_chip_2_star">2 ★ (7)</string>
+    <string name="rev_chip_1_star">1 ★ (3)</string>
+
+    <string name="reviewer_1_name">Ramesh Patra</string>
+    <string name="reviewer_1_sub">Rice Farmer | Cuttack, Odisha</string>
+    <string name="reviewer_1_date">15 Aug 2025</string>
+    <string name="reviewer_1_score">4.5</string>
+    <string name="reviewer_1_text">Very effective product. It controlled leaf folder in my paddy field. Easy to mix and use. I got good results within few days.</string>
+
+    <string name="reviewer_2_name">Suresh Behera</string>
+    <string name="reviewer_2_sub">Vegetable Farmer | Khordha, Odisha</string>
+    <string name="reviewer_2_date">02 Aug 2025</string>
+    <string name="reviewer_2_score">5.0</string>
+    <string name="reviewer_2_text">Excellent result on brinjal and chilli. Controls caterpillar very well. Highly recommended for farmers.</string>
+
+    <string name="reviewer_3_name">Prakash Nayak</string>
+    <string name="reviewer_3_sub">Cotton Farmer | Ganjam, Odisha</string>
+    <string name="reviewer_3_date">20 Jul 2025</string>
+    <string name="reviewer_3_score">4.0</string>
+    <string name="reviewer_3_text">Good product, easy to dissolve in water. Controls pests effectively. I am using it regularly.</string>
+
+    <string name="label_before">Before</string>
+    <string name="label_after">After</string>
+    <string name="title_write_review">Write a Review</string>
+    <string name="subtitle_write_review">Share your experience and help other farmers.</string>
+    <string name="rev_btn_write_review">Write Review</string>
+
+    <!-- Order Filter BottomSheet Strings -->
+    <string name="title_filter_orders">Filter Orders</string>
+    <string name="subtitle_filter_orders">Select filters to find your orders easily</string>
+
+    <string name="section_order_status">Order Status</string>
+    <string name="opt_to_pay">To Pay</string>
+    <string name="opt_processing">Processing</string>
+    <string name="opt_shipped">Shipped</string>
+    <string name="opt_delivered">Delivered</string>
+    <string name="opt_cancelled">Cancelled</string>
+
+    <string name="section_date_range">Date Range</string>
+    <string name="opt_last_7_days">Last 7 Days</string>
+    <string name="opt_last_30_days">Last 30 Days</string>
+    <string name="opt_last_3_months">Last 3 Months</string>
+    <string name="opt_custom_date">Custom Date</string>
+
+    <string name="section_payment_status">Payment Status</string>
+    <string name="opt_paid">Paid</string>
+    <string name="opt_pending">Pending</string>
+
+    <string name="section_sort_by">Sort By</string>
+    <string name="opt_newest_first">Newest First</string>
+    <string name="opt_oldest_first">Oldest First</string>
+    <string name="opt_highest_amount">Highest Amount</string>
+    <string name="opt_lowest_amount">Lowest Amount</string>
+
+    <string name="btn_clear_all_filter">Clear All</string>
+    <string name="btn_apply_filter">Apply Filter</string>
+
+    <!-- Add Address Screen Strings -->
+    <string name="title_add_delivery_address">Add your delivery address</string>
+    <string name="subtitle_add_delivery_address">Provide the complete address to ensure smooth delivery.</string>
+    <string name="label_full_name_star">Full Name *</string>
+    <string name="label_phone_number_star">Phone Number *</string>
+    <string name="label_address_type">Address Type</string>
+    <string name="type_home">Home</string>
+    <string name="type_work">Work</string>
+    <string name="type_other">Other</string>
+    <string name="label_flat_plot_star">Flat / House No. / Plot No. *</string>
+    <string name="label_area_street_star">Area / Street / Locality *</string>
+    <string name="label_state_star">State *</string>
+    <string name="label_city_district_star">City / District *</string>
+    <string name="label_pincode_star">Pincode *</string>
+    <string name="title_use_current_location">Use Current Location</string>
+    <string name="subtitle_use_current_location">Automatically detect your current location</string>
+    <string name="btn_detect_location">Detect Location</string>
+    <string name="label_address_landmark_optional">Address Landmark (Optional)</string>
+    <string name="btn_save_address">Save Address</string>
+
+    <!-- Address Saved Success Dialog Strings -->
+    <string name="title_address_saved_success">Address Saved Successfully!</string>
+    <string name="subtitle_address_saved_success">Your new delivery address has been added to your account.</string>
+    <string name="btn_continue_shopping">Continue Shopping</string>
+    <string name="btn_manage_addresses">View / Manage Addresses</string>
+
+    <!-- Refund Details Strings -->
+    <string name="title_refunded_successfully">Refunded Successfully</string>
+    <string name="subtitle_refunded_successfully">The refund has been processed and credited to your account.</string>
+    <string name="label_total_order_amount">Total Order Amount</string>
+    <string name="label_refund_amount">Refund Amount</string>
+    <string name="title_refund_timeline">Refund Timeline</string>
+    <string name="step_refund_initiated">Refund Initiated</string>
+    <string name="step_refund_initiated_desc">Your refund request has been initiated.</string>
+    <string name="step_refund_approved">Refund Approved</string>
+    <string name="step_refund_approved_desc">Refund approved by KrishiKart.</string>
+    <string name="step_refund_processed">Refund Processed</string>
+    <string name="step_refund_processed_desc">Refund amount has been processed to your original payment method.</string>
+    <string name="step_refunded_successfully_desc">₹640 has been credited to your bank/UPI account.</string>
+    <string name="title_refund_information">Refund Information</string>
+    <string name="label_refund_id">Refund ID</string>
+    <string name="val_refund_id">RFND2504190925</string>
+    <string name="label_refund_method">Refund Method</string>
+    <string name="val_refund_method">UPI (Google Pay)</string>
+    <string name="label_utr_reference">UTR / Reference No.</string>
+    <string name="val_utr_reference">412345678912</string>
+    <string name="label_refunded_on">Refunded On</string>
+    <string name="val_refunded_on_date">19 Apr, 2025 at 12:05 PM</string>
+    <string name="title_items_in_refund">Items in Refund (2)</string>
+    <string name="title_payment_summary">Payment Summary</string>
+    <string name="label_net_paid_amount">Net Paid Amount</string>
+
+    <!-- Crops -->
+    <string name="crop_cotton">Cotton</string>
+    <string name="crop_rice">Rice</string>
+    <string name="crop_brinjal">Brinjal</string>
+    <string name="crop_cabbage">Cabbage</string>
+    <string name="crop_chilli">Chilli</string>
+
+    <!-- Seed Subcats -->
+    <string name="subcat_all_seeds">All Seeds</string>
+    <string name="subcat_veg_seeds">Vegetables</string>
+    <string name="subcat_field_seeds">Field Crops</string>
+    <string name="subcat_flower_seeds">Flowers</string>
+    <string name="subcat_fruit_seeds">Fruits</string>
+    <string name="subcat_herb_seeds">Herbs</string>
+    <string name="original_seeds">100% Hybrid &amp; Original Seeds</string>
+    <!-- Seed Details More -->
+    <string name="high_germination">High Germination Rate</string>
+    <string name="filter_crop_type">Crop Type</string>
+
+    <!-- Weights Extra -->
+    <string name="weight_100gm">100 gm</string>
+    <string name="weight_50g">50 g</string>
+    <string name="weight_450g">450 g</string>
+
+    <!-- Soil Health Subcats -->
+    <string name="subcat_soil_test_kits">Soil Test Kits</string>
+    <string name="subcat_soil_conditioners">Soil Conditioners</string>
+    <string name="subcat_soil_enrichers">Soil Enrichers</string>
+    <string name="subcat_organic_carbon">Organic Carbon</string>
+    <string name="subcat_ph_balancers">pH Balancers</string>
+
+    <!-- Soil Health Products -->
+    <string name="product_soil_test_desc">Digital Soil Testing Kit</string>
+    <string name="product_soil_conditioner_desc">Granular Soil Conditioner</string>
+    <string name="product_humic_acid_desc">Liquid Humic Acid</string>
+
+    <!-- Soil Health Ratings -->
+    <string name="rating_soil_1">4.7 (35)</string>
+    <string name="rating_soil_2">4.5 (20)</string>
+
+    <!-- Prices Extra -->
+    <string name="price_150_raw">150</string>
+    <string name="price_350_alt">₹350</string>
+    <string name="price_399">₹399</string>
+    <string name="price_320_alt">₹320</string>
+    <!-- Soil Health More -->
+    <string name="product_seaweed_extract_desc">Pure Seaweed Extract</string>
+    <string name="product_vermicompost_desc">Organic Vermicompost</string>
+    <string name="product_ph_balancer_desc">Soil pH Balancer</string>
+
+    <!-- Soil Health Ratings More -->
+    <string name="rating_soil_3">4.6 (18)</string>
+    <string name="rating_soil_4">4.4 (12)</string>
+    <string name="rating_soil_5">4.8 (25)</string>
+    <string name="rating_soil_6">4.3 (15)</string>
+
+    <!-- Wishlist -->
+    <string name="empty_wishlist">Your wishlist is empty</string>
+    <string name="empty_wishlist_desc">Add items you love to your wishlist to buy them later.</string>
+    <string name="wishlist_subtitle">Products you have saved for later</string>
+    <string name="manage_wishlist">Manage Wishlist</string>
+    <string name="wishlist_manage_subtitle">You have %d items in your wishlist</string>
+    <string name="btn_manage">Manage</string>
+    <string name="btn_done">Done</string>
+    <string name="deselect_all">Deselect All</string>
+    <string name="items_selected">%d items selected</string>
+    <string name="move_to_cart">Move to Cart</string>
+    <string name="items_count">%d Items</string>
+    <string name="sort_by_recently_added">Sort by: Recently Added</string>
+    <string name="btn_remove">Remove</string>
+    <string name="price_drop_alerts">Price Drop Alerts</string>
+    <string name="price_drop_desc">We\'ll notify you when the price drops on items in your wishlist.</string>
+    <string name="enable_alerts">Enable Alerts</string>
+
+    <!-- Prices More Extra -->
+    <string name="remove_from_wishlist_title">Remove from Wishlist?</string>
+    <string name="remove_wishlist_msg">Are you sure you want to remove \"%s\"\nfrom your wishlist?</string>
+    <string name="item_removed_msg">“%s” has been removed from your wishlist.</string>
+    <string name="item_removed_msg_placeholder">“Neem Oil” has been removed from your wishlist.</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="price_275_alt">₹275</string>
+    <string name="price_240_alt">₹240</string>
+    <string name="price_260_alt">₹260</string>
+    <string name="price_220_alt">₹220</string>
+    <!-- Cart Bottom Sheet -->
+    <string name="added_to_cart_title">Added to Cart!</string>
+    <string name="my_cart_count">My Cart (%d)</string>
+    <string name="btn_clear_cart">Clear Cart</string>
+    <string name="total_mrp">Total MRP (%d items)</string>
+    <string name="discount_on_mrp">Discount on MRP</string>
+    <string name="saving_message">You are saving %s on this order</string>
+    <string name="saving_summary">You will save %s on this order</string>
+    <string name="price_details">Price Details</string>
+    <string name="offers_coupons">Offers &amp; Coupons</string>
+    <string name="apply_coupon">+ Apply Coupon</string>
+    <string name="coupon_applied_desc">10% instant discount up to ₹150</string>
+    <string name="savings_applied_yay">Yay! Discounts &amp; offers applied</string>
+    <string name="item_added_to_cart_msg">%s has been added to your cart.</string>
+    <string name="qty_label">Qty: %d</string>
+    <string name="go_to_cart_btn">Go to Cart (%d)</string>
+    <string name="view_cart_arrow">View Cart -></string>
+    <string name="added_to_cart_success">Added to Cart Successfully!</string>
+    <string name="item_added_to_cart">Item has been added to your cart.</string>
+    <string name="size_label">Size: </string>
+    <string name="congrats_free_delivery">Congrats! You got FREE delivery on this order 🎉</string>
+    <string name="cart_summary">Cart Summary</string>
+    <string name="item_total">Item Total (1 Item)</string>
+    <string name="delivery_charges">Delivery Charges</string>
+    <string name="free">FREE</string>
+    <string name="you_save">You Save</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="frequently_bought">Frequently Bought Together</string>
+    <string name="continue_shopping">Continue Shopping</string>
+    <string name="view_cart_count">View Cart (%d)</string>
+    <string name="unit_1_piece">1 Piece</string>
+    <string name="unit_1_pair">1 Pair</string>
+    <string name="unit_10_sheets">10 Sheets</string>
+    <string name="unit_1_litre">1 Litre</string>
+    <string name="add">Add</string>
+    <!-- Cart Page -->
+    <string name="my_cart_title">My Cart (%d items)</string>
+    <string name="cart_subtitle">Review your items and proceed to checkout</string>
+    <string name="secure_shopping">100%% Secure Shopping</string>
+    <string name="free_delivery_msg">You are getting FREE delivery on this order</string>
+    <string name="select_all">Select All</string>
+    <string name="remove_all">Remove All</string>
+    <string name="on_orders_above">On orders above ₹499</string>
+    <string name="no_questions_asked">No questions asked</string>
+    <string name="safe_trusted">100%% safe &amp; trusted</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="you_save_on_order">You save %s on this order</string>
+    <string name="you_save_item">You save %s</string>
+    <!-- Checkout Page -->
+    <string name="checkout_title">Checkout</string>
+    <string name="step_cart">Cart</string>
+    <string name="step_address">Address</string>
+    <string name="step_payment">Payment</string>
+    <string name="step_confirm">Confirm Order</string>
+    <string name="secure_checkout">100%% Secure Checkout</string>
+    <string name="data_safe_encrypted">Your data is safe and encrypted</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="edit">Edit</string>
+    <string name="add_new_address">+ Add New Address</string>
+    <string name="order_items">Order Items (%d items)</string>
+    <string name="edit_cart">Edit Cart</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="upi">UPI</string>
+    <string name="upi_desc">Pay using any UPI app</string>
+    <string name="card">Credit / Debit Card</string>
+    <string name="card_desc">Visa, Mastercard, Rupay &amp; more</string>
+    <string name="net_banking">Net Banking</string>
+    <string name="net_banking_desc">All major banks supported</string>
+    <string name="net_banking_desc_alt">Pay using your bank account</string>
+    <string name="wallet">Wallet</string>
+    <string name="wallet_desc">Pay using wallet balance</string>
+    <string name="cod">Cash on Delivery</string>
+    <string name="cod_desc">Pay when your order is delivered</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="discount_on_products">Discount on Products</string>
+    <string name="coupon_code_q">Have a coupon code?</string>
+    <string name="coupon_hint">Enter coupon code</string>
+    <string name="apply">Apply</string>
+    <string name="place_order">Place Order</string>
+    <!-- Order Success Page -->
+    <string name="thank_you_name">Thank You, %s!</string>
+    <string name="order_placed_successfully">Your order has been placed successfully.</string>
+    <string name="order_id_label">Order ID: </string>
+    <string name="order_confirmation_msg">We have sent the order confirmation to</string>
+    <string name="estimated_delivery">Estimated Delivery</string>
+    <string name="delivery_date_range">30 May – 1 June, 2025</string>
+    <string name="delivery_subtext">We will notify you once your order is shipped.</string>
+    <string name="paid">Paid</string>
+    <string name="order_details">Order Details</string>
+    <string name="view_invoice">View Invoice</string>
+    <string name="order_date">Order Date</string>
+    <string name="payment_status">Payment Status</string>
+    <string name="shipping_address">Shipping Address</string>
+    <string name="track_your_order">Track Your Order</string>
+    <string name="need_help_q">Need Help?</string>
+    <string name="support_team_msg">Our support team is here to help you</string>
+    <string name="call_us">Call Us</string>
+    <string name="email_us">Email Us</string>
+    <string name="support_phone">+91 93375 26365</string>
+    <string name="support_email">support@krishikart.com</string>
+    <!-- Track Order Page -->
+    <string name="track_order_title">Track Your Order</string>
+    <string name="chat_with_us">Chat with us</string>
+    <string name="order_confirmed">Confirmed</string>
+    <string name="packed">Packed</string>
+    <string name="transit_msg">Your order is in transit and will reach you soon.</string>
+    <string name="awb_number">AWB Number: X1234567890</string>
+    <string name="shiprocket_express">Shiprocket Express</string>
+    <string name="change_address">Change Address</string>
+    <string name="download_invoice">Download Invoice</string>
+    <string name="on_its_way">Your order is on its way!</string>
+    <string name="order_updates">Order Updates</string>
+    <string name="order_items_label">Order Items</string>
+    <string name="order_placed">Order Placed</string>
+    <string name="shipped">Shipped</string>
+    <string name="out_for_delivery">Out for Delivery</string>
+    <string name="delivered">Delivered</string>
+    <string name="shipped_status">Your order has been shipped.</string>
+    <string name="packed_status">Your order has been packed and is ready to ship.</string>
+    <string name="confirmed_status">Your order has been confirmed.</string>
+    <string name="placed_status">Your order has been placed successfully.</string>
+    <!-- Invoice Page -->
+    <string name="tax_invoice">TAX INVOICE</string>
+    <string name="invoice_title">Invoice</string>
+    <string name="invoice_date_label">Invoice Date</string>
+    <string name="order_id_label_full">Order ID</string>
+    <string name="order_date_label_full">Order Date</string>
+    <string name="payment_method_label">Payment Method</string>
+    <string name="payment_status_label">Payment Status</string>
+    <string name="bill_to">Bill To</string>
+    <string name="ship_to">Ship To</string>
+    <string name="delivered_by">Delivered By</string>
+    <string name="awb_number_label">AWB Number</string>
+    <string name="hsn_code">HSN Code</string>
+    <string name="unit_price">Unit Price</string>
+    <string name="taxable_value">Taxable Value</string>
+    <string name="gst_label">GST (0%)</string>
+    <string name="grand_total">Grand Total</string>
+    <string name="amount_in_words_label">Amount in Words:</string>
+    <string name="app_trust_msg">We appreciate your trust in KrishiKart.</string>
+    <string name="happy_farming">Happy Farming!</string>
+    <string name="gstin">GSTIN: 21AABCK1234L1Z5</string>
+    <string name="cin">CIN: U74999OR2022PTC045678</string>
+    <string name="company_name">KrishiKart Private Limited</string>
+    <string name="company_address">12, Agro Complex, KIIT Road, Patia,\nBhubaneswar, Odisha - 751024, India</string>
+    <string name="invoice_footer_note">This is a computer generated invoice and does not require a signature.</string>
+
+    <string name="tab_all_orders">All Orders</string>
+    <string name="tab_to_pay">To Pay</string>
+    <string name="tab_processing">Processing</string>
+    <string name="tab_shipped">On track</string>
+    <string name="tab_delivered">Delivered</string>
+    <string name="tab_cancelled">Cancelled</string>
+    <string name="cancelled_orders_title">Cancelled Orders</string>
+    <string name="cancelled_orders_count">You have %d cancelled order(s)</string>
+    <string name="cancelled_orders_desc">You can view details of your cancelled orders here.</string>
+    <string name="cancelled_on_label">Cancelled on: </string>
+    <string name="refunded">Refunded</string>
+    <string name="processing_orders_title">Processing Orders</string>
+    <string name="processing_orders_count">You have %d order(s) in processing</string>
+    <string name="order_preparing">Order is being prepared</string>
+    <string name="preparing_desc">We are preparing your order. It will be shipped soon.</string>
+    <string name="order_preparing_sub">Order is being\nprepared</string>
+    <string name="payment_completed_notice">Once payment is completed</string>
+    <string name="payment_completed_desc">We will start processing your order and update you shortly.</string>
+    <string name="shipped_orders_title">Shipped Orders</string>
+    <string name="shipped_orders_count">You have %d order(s) shipped</string>
+    <string name="order_shipped_msg">Your order is on its way!</string>
+    <string name="transit_desc">Your order is in transit and will reach you soon.</string>
+    <string name="in_transit">In Transit</string>
+    <string name="courier_partner">Courier Partner</string>
+    <string name="tracking_id">Tracking ID</string>
+    <string name="track_realtime">Track your order in real-time</string>
+    <string name="order_on_the_way">Your order is on the way</string>
+    <string name="order_on_the_way_desc">It has been shipped and is expected to be delivered soon.</string>
+    <string name="tracking_details">Tracking Details</string>
+    <string name="live_tracking">Live Tracking</string>
+    <string name="track_on_map">Track Order on Map</string>
+    <string name="payment_method_label_bold">Payment Method</string>
+    <string name="paid_online">Paid Online</string>
+    <string name="paid_on">Paid on: </string>
+    <string name="shipment_picked_up">Shipment picked up</string>
+    <string name="in_transit_status">In transit</string>
+    <string name="shipment_details">Shipment Details</string>
+    <string name="awb_no">AWB No.</string>
+    <string name="package_label">Package</string>
+    <string name="package_value">1 of 1</string>
+    <string name="estimated_delivery_label">Estimated Delivery</string>
+    <string name="estimated_delivery_date">25 May – 27 May, 2025</string>
+    <string name="track_order_map">Track Order on Map</string>
+    <string name="shipped_status_detail">Order being prepared</string>
+    <string name="track_order_on_map">Track Order on Map</string>
+    <string name="bhubaneswar_odisha">Bhubaneswar, Odisha</string>
+    <string name="cuttack_odisha">Cuttack, Odisha</string>
+    <string name="kolkata_west_bengal">Kolkata, West Bengal</string>
+    <string name="expected_label">Expected: </string>
+    <string name="expected_delivery">Expected Delivery: </string>
+    <string name="track_order">Track Order</string>
+    <string name="view_details">View Details</string>
+    <string name="total_amount_label">Total Amount</string>
+    <string name="orders_subtitle">Track, view and manage all your orders</string>
+    <string name="filter">Filter</string>
+    <string name="payment_pending_orders">Payment Pending Orders</string>
+    <string name="pending_orders_count">You have %d order(s) pending payment</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="payment_pending">Payment Pending</string>
+    <string name="payment_expiry_msg">Payment to be completed within </string>
+    <string name="expiry_time_mock">23:59:47</string>
+    <string name="trust_secure_payments">100% Secure\nPayments</string>
+    <string name="trust_easy_returns">Easy Returns\n&amp; Refunds</string>
+    <string name="trust_fast_delivery">Fast &amp; Safe\nDelivery</string>
+    <string name="trust_customer_support">24x7 Customer\nSupport</string>
+    <string name="payment_title">Payment</string>
+    <string name="secure_payments_100">100%% Secure Payments</string>
+    <string name="payment_safe_msg">Your payment information\nis safe with us</string>
+    <string name="choose_payment_method">Choose Payment Method</string>
+    <string name="enter_upi_id">Enter UPI ID / VPA</string>
+    <string name="upi_hint">name@upi</string>
+    <string name="upi_redirect_msg">You will be redirected to your UPI app to complete the payment</string>
+    <string name="credit_debit_card">Credit / Debit / ATM Card</string>
+    <string name="card_brands_desc">Visa, Mastercard, Rupay &amp; more</string>
+    <string name="pay_later">Pay Later</string>
+    <string name="pay_later_desc">Buy now, pay later options</string>
+    <string name="pay_amount_btn">Pay %s</string>
+    <string name="terms_policy_msg">By proceeding, you agree to our &lt;b>Terms &amp; Conditions&lt;/b> and &lt;b>Privacy Policy&lt;/b></string>
+    <string name="processing">Processing</string>
+    <string name="view_less">View Less</string>
+    <string name="view_more">View More</string>
+    <string name="payment_summary">Payment Summary</string>
+    <string name="cancel_order">Cancel Order</string>
+    <string name="cancel_order_dialog_title">Cancel this order?</string>
+    <string name="cancel_order_dialog_msg">Are you sure you want to cancel your order?</string>
+    <string name="btn_keep_order">Keep Order</string>
+    <string name="btn_yes_cancel">Yes, Cancel</string>
+    <string name="cancelling_status">Cancelling...</string>
+    <string name="order_cancelled_success">Order Cancelled Successfully</string>
+    <string name="complete_payment_to_confirm">Complete your payment to confirm the order.</string>
+    <string name="order_confirmation_pending_msg">Your order will be confirmed once payment is completed, we will start processing your order.</string>
+    <string name="order_placed_time">14 May, 11:45 AM</string>
+    <string name="order_confirmed_time">14 May, 12:05 PM</string>
+    <string name="placed_on_label">Placed on </string>
+    <string name="shipped_on">Shipped on: </string>
+    <string name="shipped_on_label">Shipped on </string>
+    <string name="delivered_orders_title">Delivered Orders</string>
+    <string name="delivered_orders_count">You have %d delivered order(s)</string>
+    <string name="delivered_on_label">Delivered on: </string>
+    <string name="buy_again">Buy Again</string>
+    <string name="rate_review_title">Rate &amp; Review Your Products</string>
+    <string name="rate_review_desc">Share your experience and help other farmers choose the best products.</string>
+    <string name="write_review">Write a Review</string>
+    <string name="item_total_count">Item Total (%d Items)</string>
+    <string name="discount">Discount</string>
+    <string name="paid_via_upi">Paid via UPI</string>
+    <string name="paid_on_full">Paid on %s</string>
+    <string name="more_item">+%d more item</string>
+    <string name="order_delivered_msg">Your order has been delivered successfully.</string>
+    <string name="delivered_on_full">Delivered on</string>
+
+    <!-- Login Screen Strings -->
+    <string name="cancelled_on_full">Cancelled on</string>
+    <string name="order_cancelled_msg">Your order has been cancelled.</string>
+    <string name="cancellation_details">Cancellation Details</string>
+    <string name="cancellation_reason">Cancellation Reason</string>
+    <string name="customer_cancelled_msg">Customer cancelled the order.</string>
+    <string name="view_cancellation_policy">View Cancellation Details</string>
+    <string name="refund_details">Refund Details</string>
+    <string name="refund_status">Refund Status</string>
+    <string name="refund_amount">Refund Amount</string>
+    <string name="refunded_on">Refunded on</string>
+    <string name="view_refund_details">View Refund Details</string>
+    <string name="cancelled_label">Cancelled</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Log in to access your farm, bookings and account.</string>
+    <string name="email_or_mobile_label">Email or Mobile Number</string>
+    <string name="email_or_mobile_hint">Enter your email or mobile number.</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_login">Log In</string>
+    <string name="or_continue_with">or continue with</string>
+    <string name="social_google">Google</string>
+    <string name="social_apple">Apple</string>
+    <string name="social_mobile_otp">OTP</string>
+    <string name="trust_badge_title">Your data is safe with us</string>
+    <string name="trust_badge_desc">We use secure encryption to protect your personal
+information.</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <!-- Forgot Password Strings -->
+    <string name="btn_back">Back</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_subtitle">Reset your password to access your
+account</string>
+    <string name="lets_reset_title">Let\'s reset your password</string>
+    <string name="lets_reset_subtitle">Enter your registered email address or mobile
+number.\nWe\'ll send you a link to reset your password.</string>
+    <string name="reset_instructions">We will send password reset instructions to this email or
+mobile number.</string>
+    <string name="btn_send_reset_link">Send Reset Link</string>
+    <string name="text_or">or</string>
+    <string name="btn_reset_via_sms">Reset via SMS</string>
+    <string name="remember_password">Remember your password?</string>
+    <!-- Reset via SMS Screen Strings -->
+    <string name="reset_sms_top_title">Reset via SMS</string>
+    <string name="reset_sms_top_subtitle">We\'ll send a verification code to your mobile
+number</string>
+    <string name="reset_sms_mid_subtitle">Enter your registered mobile number.\nWe\'ll send
+you a 6-digit verification code\nto reset your password.</string>
+    <string name="mobile_number_label">Mobile Number</string>
+    <string name="country_code_default">+91</string>
+    <string name="mobile_number_hint">Enter your mobile number</string>
+    <string name="sms_code_notice">We will send a 6-digit code to this number</string>
+    <string name="btn_send_code">Send Code</string>
+    <string name="btn_reset_via_email_instead">Reset via Email Instead</string>
+    <!-- Verify OTP Screen Strings -->
+    <string name="verify_otp_top_title">Verify OTP</string>
+    <string name="verify_otp_top_subtitle">Enter the 6-digit code sent to your mobile
+number</string>
+    <string name="we_sent_code">We\'ve sent you a code</string>
+    <string name="code_sent_to">A 6-digit verification code has been sent to\n%1$s</string>
+    <string name="enter_6_digit_code">Enter 6-digit code</string>
+    <string name="didnt_receive_code">Didn\'t receive the code?</string>
+    <string name="resend_code_timer">Resend Code (%1$s)</string>
+    <string name="resend_code">Resend Code</string>
+    <string name="security_badge_title">For your security</string>
+    <string name="security_badge_desc">Do not share this code with anyone.</string>
+    <string name="btn_verify_continue">Verify &amp; Continue</string>
+    <string name="btn_change_mobile_number">Change Mobile Number</string>
+    <string name="help_msg_title">Didn\'t receive the code?</string>
+    <string name="help_msg_desc">Check your messages, spam folder, or\nrequest a new
+code.</string>
+    <string name="need_help">Need Help?</string>
+    <string name="content_otp_description">OTP digits</string>
+    <string name="reset_password_top_title">Reset Password</string>
+    <string name="reset_password_top_subtitle">Create a new password for your
+account</string>
+    <string name="create_new_password_title">Create New Password</string>
+    <string name="create_new_password_subtitle">Your new password must be different
+from\nyour previous password.</string>
+    <string name="new_password_label">New Password</string>
+    <string name="new_password_hint">Enter new password</string>
+    <string name="rule_8_chars">At least 8 characters long</string>
+    <string name="rule_uppercase">One uppercase letter (A-Z)</string>
+    <string name="rule_lowercase">One lowercase letter (a-z)</string>
+    <string name="rule_number">One number (0-9)</string>
+    <string name="rule_special">One special character (!@#$%^&amp;*)</string>
+    <string name="confirm_new_password_label">Confirm New Password</string>
+    <string name="confirm_new_password_hint">Confirm new password</string>
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="password_requirements">Your password must contain:</string>
+    <string name="password_req_1">○ At least 8 characters</string>
+    <string name="password_req_2">○ One number</string>
+    <string name="password_req_3">○ One uppercase letter</string>
+    <string name="password_req_4">○ One special character</string>
+    <string name="keep_account_safe_title">Keep your account safe</string>
+    <string name="keep_account_safe_desc">Choose a strong password that you don\'t use\non
+other websites.</string>
+    <!-- Password Reset Success Screen -->
+    <string name="password_reset_success_title">Password Reset Successful!</string>
+    <string name="password_reset_success_desc">Your password has been reset
+successfully.\nYou can now log in to your account\nusing your new password.</string>
+    <string name="info_secure_title">Your account is secure</string>
+    <string name="info_secure_desc">Your password has been updated successfully.</string>
+    <string name="info_keep_safe_title">Keep your password safe</string>
+    <string name="info_keep_safe_desc">For your security, avoid sharing your password\nwith
+anyone.</string>
+    <string name="info_can_login_title">You can now login</string>
+    <string name="info_can_login_desc">Login with your new password to access\nyour
+account.</string>
+    <string name="btn_go_to_login">Go to Login</string>
+    <string name="btn_need_help">Need Help?</string>
+    <string name="default_location">Pending Location</string>
+    <string name="default_user_name">Farmer</string>
+    <string name="unknown_number">Unknown Number</string>
+    <string name="splash_tagline">Smart Drone Technology</string>
+    <!-- ============================================== -->
+    <!-- SIGN UP / CREATE ACCOUNT SCREEN -->
+    <!-- ============================================== -->
+    <!-- Header -->
+    <string name="title_create_account">Create your account</string>
+    <string name="subtitle_join_darhub">Join us today! It\'s quick and easy.</string>
+    <!-- Personal Information Card -->
+    <string name="header_personal_info">Personal Information</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Enter your full name</string>
+    <string name="label_farmer_id_opt">Farmer ID / KCC No. (Optional)</string>
+    <string name="hint_farmer_id">Enter Farmer ID / KCC No.</string>
+    <string name="hint_mobile">Enter your mobile number</string>
+    <string name="email_hint">Email Address (Optional)</string>
+    <string name="email_placeholder">Enter your email address</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="hint_dob">DD/MM/YYYY</string>
+    <string name="label_farming_experience">Farming Experience</string>
+    <string name="hint_farming_experience">Select experience</string>
+    <!--OTP Verification -->
+    <string name="action_send_otp_both">Send OTP to Both</string>
+    <string name="msg_send_otp_desc">We will send OTP to your email and mobile
+number</string>
+    <string name="msg_enter_6_digit_otp">Enter the 6-digit OTP sent to your email and mobile
+number</string>
+    <string name="label_email_otp">Email OTP</string>
+    <string name="label_mobile_otp">Mobile OTP</string>
+    <string name="msg_resend_otp_timer">Resend OTP in 00:25</string>
+    <string name="action_verify_otp">Verify OTP</string>
+    <string name="msg_email_verified_after">Email will be verified after OTP
+verification</string>
+    <string name="msg_mobile_verified_after">Mobile will be verified after OTP
+verification</string>
+    <string name="msg_both_verified_success">Both Email &amp; Mobile will be verified after
+successful OTP verification</string>
+    <!-- Address Details Card -->
+    <string name="header_address_details">Address Details</string>
+    <string name="label_country">Country</string>
+    <string name="hint_select_country">India</string>
+    <string name="label_state">State</string>
+    <string name="hint_select_state">Select state</string>
+    <string name="label_district">District</string>
+    <string name="hint_select_district">Select district</string>
+    <string name="label_block">Block / Taluka</string>
+    <string name="hint_select_block">Select block</string>
+    <string name="label_panchayat">Panchayat / Village</string>
+    <string name="hint_select_panchayat">Select panchayat</string>
+    <!-- Security Info Card -->
+    <string name="header_security_info">Security Setup</string>
+    <string name="label_create_password">Create a Password</string>
+    <string name="hint_create_password">Create a password</string>
+    <string name="hint_confirm_password">Confirm your password</string>
+    <!-- Password Rules -->
+    <string name="msg_password_must_contain">Your password must contain:</string>
+    <!-- Footer Actions -->
+    <string name="msg_agree_terms">I agree to the Terms of Service and Privacy Policy</string>
+    <string name="label_or_sign_up_with">or continue with</string>
+    <string name="social_facebook">Facebook</string>
+    <string name="login_no_account">Already have an account? Login</string>
+    <string-array name="array_countries">
+        <item>India</item>
+    </string-array>
+    <string-array name="array_states">
+        <item>Maharashtra</item>
+        <item>Karnataka</item>
+        <item>Telangana</item>
+    </string-array>
+    <string-array name="array_districts">
+        <item>Chhatrapati Sambhajinagar</item>
+        <item>Beed</item>
+        <item>Pune</item>
+    </string-array>
+    <string-array name="array_blocks">
+        <item>Georai</item>
+        <item>Haveli</item>
+    </string-array>
+    <string-array name="array_panchayats">
+        <item>Panchayat A</item>
+        <item>Panchayat B</item>
+    </string-array>
+
+    <!-- Notifications Screen -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_subtitle">Stay updated with your orders, offers and more</string>
+    <string name="mark_all_as_read">Mark all as read</string>
+    <string name="tab_all">All</string>
+    <string name="tab_orders">Orders</string>
+    <string name="tab_offers">Offers</string>
+    <string name="tab_account">Account</string>
+    <string name="tab_updates">Updates</string>
+    <string name="notif_today">Today</string>
+    <string name="notif_yesterday">Yesterday</string>
+    <string name="notif_earlier">Earlier</string>
+    <string name="order_shipped_title">Order Shipped</string>
+    <string name="order_shipped_notif_msg">Order %s has been shipped by Delhivery Express. Track your order now.</string>
+    <string name="special_offer_title">Special Offer Just for You!</string>
+    <string name="special_offer_msg">Get 10%% OFF up to ₹150 on your next order.\nUse code: &lt;b>KART10&lt;/b></string>
+    <string name="order_delivered_title">Order Delivered</string>
+    <string name="order_delivered_notif_msg">Order %s has been delivered successfully. We hope you loved shopping with us!</string>
+    <string name="order_out_for_delivery_title">Order Out for Delivery</string>
+    <string name="order_out_for_delivery_notif_msg">Your order is out for delivery and will reach you soon.</string>
+    <string name="order_confirmed_title">Order Confirmed</string>
+    <string name="order_confirmed_notif_msg">Your order has been confirmed. We\'ll notify you once it\'s shipped.</string>
+    <string name="order_id_label_notif">Order ID: %s</string>
+    <string name="plus_more_items">+%d more</string>
+
+    <string name="price_drop_alert_title">Price Drop Alert</string>
+
+    <string name="price_drop_alert_msg">The price of “%s” has dropped! Check it out now and save more.</string>
+
+    <!-- Offers Tab Content -->
+    <string name="free_delivery_offer_title">Free Delivery Offer</string>
+    <string name="free_delivery_offer_desc">Shop for ₹599 or more &amp; get FREE delivery on your order.</string>
+    <string name="weekend_sale_title">Weekend Super Sale!</string>
+    <string name="weekend_sale_desc">Flat ₹100 OFF on orders above ₹999. Use code: WEEKEND100</string>
+    <string name="garden_care_sale_title">Mega Savings on Garden Care</string>
+    <string name="garden_care_sale_desc">Up to 20%% OFF on Garden Tools, Pots, Seeds &amp; more.</string>
+    <string name="member_offer_title">Exclusive Member Offer</string>
+    <string name="member_offer_desc">Enjoy extra 5%% OFF on your next purchase. Use code: MEMBER5</string>
+    <string name="refer_earn_title">Refer &amp; Earn</string>
+    <string name="refer_earn_desc">Refer your friends &amp; get ₹100 KrishiKart Cash on their first order.</string>
+
+    <!-- Updates Tab Content -->
+    <string name="notif_product_launch_title">New Product Launch</string>
+    <string name="notif_product_launch_msg">Introducing our new range of Organic Fertilizers for healthy and higher yield.</string>
+    <string name="notif_delivery_update_title">Delivery Update</string>
+    <string name="notif_delivery_update_msg">We have improved our delivery network. Now faster delivery in more pin codes!</string>
+    <string name="notif_app_update_title">App Update</string>
+    <string name="notif_app_update_msg">We\'ve made some improvements to make your shopping experience even better.</string>
+    <string name="notif_festival_sale_title">Festival Sale Coming Soon!</string>
+    <string name="notif_festival_sale_msg">Get ready for the biggest sale of the season. Amazing offers on farm essentials!</string>
+    <string name="notif_sustainability_title">Sustainability Initiative</string>
+    <string name="notif_sustainability_msg">We are committed to a greener future. Thank you for being a part of this journey.</string>
+    <string name="notif_security_update_title">Security Update</string>
+    <string name="notif_security_update_msg">We keep your account safe and secure. Your data is always protected with us.</string>
+    <string name="notif_thank_you_title">Thank You for Choosing KrishiKart!</string>
+    <string name="notif_thank_you_msg">Your trust inspires us to serve you better every day. Happy Farming!</string>
+
+    <!-- Coupon Badge Strings -->
+    <string name="offer_percent_off">10% OFF</string>
+    <string name="offer_up_to">Up to ₹150</string>
+    <string name="offer_free_label">FREE</string>
+    <string name="offer_delivery_label">Delivery</string>
+    <string name="offer_amount_off">₹100 OFF</string>
+    <string name="offer_on_min_order">on ₹999</string>
+    <string name="offer_up_to_alt">UP TO</string>
+    <string name="offer_20_percent">20% OFF</string>
+    <string name="offer_5_percent_extra">5% OFF</string>
+    <string name="offer_extra_label">Extra</string>
+    <string name="offer_earn_label">EARN</string>
+    <string name="offer_100_cash">₹100</string>
+
+    <string name="welcome_notif_title">Welcome to KrishiKart! 🥳</string>
+
+    <string name="welcome_notif_msg">Thank you for joining us. Explore thousands of products for your farming needs.</string>
+    <string name="need_help_notif">Need help?</string>
+    <string name="support_help_msg">Our support team is here to help you.</string>
+
+    <!-- Account Fragment -->
+    <string name="title_my_profile">My Profile</string>
+    <string name="subtitle_my_profile">Manage your account and farm details</string>
+    <string name="badge_verified_farmer">Verified Farmer</string>
+    <string name="label_member_since">Member Since</string>
+    <string name="label_account_type">Account Type</string>
+    <string name="value_account_type_farmer">Farmer</string>
+    <string name="title_my_farm_details">My Farm Details</string>
+    <string name="action_view_all_fields">View All Fields</string>
+    <string name="label_total_acres_stat">Total Acres</string>
+    <string name="label_active_crops_stat">Active Crops</string>
+    <string name="label_total_fields_stat">Total Fields</string>
+    <string name="label_upcoming_bookings_stat">Upcoming Bookings</string>
+    <string name="title_account_settings">Account &amp; Settings</string>
+    <string name="menu_personal_info">Personal Information</string>
+    <string name="menu_personal_info_sub">Manage your personal details</string>
+    <string name="menu_farm_info">Farm Information</string>
+    <string name="menu_farm_info_sub">View and edit your farm details</string>
+    <string name="menu_address_mgmt">Address Management</string>
+    <string name="menu_address_mgmt_sub">Manage your addresses</string>
+    <string name="menu_bank_payment">Bank &amp; Payment Details</string>
+    <string name="menu_bank_payment_sub">Manage bank accounts and payment methods</string>
+    <string name="menu_notifications">Notification Preferences</string>
+    <string name="menu_notifications_sub">Manage notification and alert settings</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_language_sub">Choose your preferred language</string>
+    <string name="menu_privacy">Privacy &amp; Security</string>
+    <string name="menu_privacy_sub">Manage your privacy and security</string>
+    <string name="title_support_help">Support &amp; Help</string>
+    <string name="menu_help_center">Help Center</string>
+    <string name="menu_help_center_sub">Get help and support</string>
+    <string name="menu_contact_support">Contact Support</string>
+    <string name="menu_contact_support_sub">Talk to our support team</string>
+    <string name="menu_about_us">About Us</string>
+    <string name="menu_about_us_sub">Learn more about our services</string>
+    <string name="action_logout">Logout</string>
+    <string name="desc_logout">Sign out from your account</string>
+
+    <!-- Deal of the Day -->
+    <string name="deal_of_the_day_title">Deal of the Day</string>
+    <string name="deal_of_the_day_subtitle">Grab the best deals. Limited time offer!</string>
+    <string name="offer_ends_in">Offer Ends In</string>
+    <string name="product_npk_full">NPK 19:19:19</string>
+    <string name="product_npk_subtitle">Water Soluble Fertilizer</string>
+    <string name="unit_1kg">1 kg</string>
+    <string name="rating_npk">4.5 (128)</string>
+    <string name="bullet_water_soluble">100% Water Soluble</string>
+    <string name="bullet_high_nutrient">High Nutrient Content</string>
+    <string name="bullet_boosts_growth">Boosts Plant Growth</string>
+    <string name="bullet_improves_yield">Improves Yield</string>
+    <string name="price_720_full">₹720</string>
+    <string name="price_1050">₹1,050</string>
+    <string name="you_save_npk">You Save ₹330 (31%)</string>
+    <string name="more_deals_title">More Deals for You</string>
+    <string name="grow_more_save_more">Grow More, Save More!</string>
+    <string name="combo_offers_desc">Explore combo offers on fertilizers, pesticides &amp; more.</string>
+    <string name="explore_combos">Explore Combos</string>
+    <string name="product_nano_urea">Nano Urea Liquid</string>
+    <string name="unit_500ml">500 ml</string>
+    <string name="price_110">₹110</string>
+    <string name="price_215">₹215</string>
+    <string name="price_299">₹299</string>
+    <string name="product_fungicide_carb">Fungicide Carbendazim</string>
+    <string name="unit_250g">250 g</string>
+    <string name="price_256">₹256</string>
+    <string name="product_mkp">MKP Fertilizer (0:52:34)</string>
+    <string name="product_neem_oil_pesticide">Organic Pesticide Neem Oil</string>
+    <string name="unit_100ml">100 ml</string>
+    <string name="off_31">31% OFF</string>
+    <string name="off_28">28% OFF</string>
+    <string name="off_20_alt">20% OFF</string>
+
+    <!-- Learn & Grow -->
+    <string name="learn_grow_title">Learn &amp; Grow</string>
+    <string name="learn_grow_subtitle">Learn, implement and grow your farm with expert guidance</string>
+    <string name="btn_my_learning">My Learning</string>
+    <string name="banner_learn_title">Knowledge today,\nbetter harvest tomorrow!</string>
+    <string name="banner_learn_desc">Practical tips, expert advice and\nlatest farming techniques.</string>
+    <string name="btn_explore_now">Explore Now</string>
+    <string name="browse_by_category">Browse by Category</string>
+    <string name="cat_crop_care">Crop Care</string>
+    <string name="cat_fert_guide">Fertilizer Guide</string>
+    <string name="cat_pest_mgmt">Pest &amp; Disease\nManagement</string>
+    <string name="cat_soil_health">Soil Health</string>
+    <string name="cat_irrigation">Irrigation</string>
+    <string name="cat_organic_farming">Organic Farming</string>
+    <string name="cat_all_categories">All Categories</string>
+    <string name="featured_courses">Featured Courses</string>
+    <string name="course_1_title">Soil Health Management\nfor Higher Yield</string>
+    <string name="course_2_title">Integrated Nutrient\nManagement</string>
+    <string name="course_3_title">Pest &amp; Disease\nIdentification in Crops</string>
+    <string name="course_4_title">Efficient Irrigation\nTechniques</string>
+    <string name="btn_start_learning">Start Learning</string>
+    <string name="expert_articles">Expert Articles</string>
+    <string name="article_1_title">10 Tips to Increase Soil Fertility Naturally</string>
+    <string name="article_2_title">How to Control Whitefly in Cotton Crop</string>
+    <string name="article_3_title">Best Time to Apply Fertilizers in Rice</string>
+    <string name="watch_learn_videos">Watch &amp; Learn (Videos)</string>
+    <string name="video_1_title">Use of Organic Manure for Better Yield</string>
+    <string name="video_2_title">Drip Irrigation: Save Water Increase Yield</string>
+    <string name="video_3_title">Right Way to Use Fertilizers</string>
+    <string name="video_4_title">Tomato Farming: Complete Guide</string>
+    <string name="have_questions">Have Questions?</string>
+    <string name="expert_help_desc">Our agriculture experts are here to help you.</string>
+    <string name="btn_ask_expert">Ask an Expert</string>
+    <string name="label_beginner">Beginner</string>
+    <string name="label_intermediate">Intermediate</string>
+    <string name="label_bestseller">Bestseller</string>
+    <string name="label_popular">Popular</string>
+    <string name="label_new">New</string>
+    <string name="label_trending">Trending</string>
+
+    <!-- Course Detail -->
+    <string name="preview_video">Preview Video</string>
+    <string name="lessons_count">10 Lessons</string>
+    <string name="course_description">Learn how to improve soil health, fertility and productivity for better crop yield and sustainable farming.</string>
+    <string name="btn_save_course">Save Course</string>
+    <string name="btn_continue_learning">Continue Learning</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_curriculum">Curriculum</string>
+    <string name="tab_instructor">Instructor</string>
+    <string name="tab_reviews_count">Reviews (256)</string>
+    <string name="about_course_title">About this Course</string>
+    <string name="about_course_desc">Healthy soil is the foundation of every successful harvest. This course will help you understand soil composition, nutrient management, organic practices, and techniques to maintain soil health for long-term productivity.</string>
+    <string name="label_level">Level</string>
+    <string name="label_lessons">Lessons</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_certificate">Certificate</string>
+    <string name="desc_certificate">Of Completion</string>
+    <string name="course_curriculum_title">Course Curriculum</string>
+    <string name="expand_all">Expand All</string>
+    <string name="lesson_1_num">1</string>
+    <string name="lesson_1_title">Introduction to Soil Health</string>
+    <string name="lesson_1_time">04:30</string>
+    <string name="lesson_2_num">2</string>
+    <string name="lesson_2_title">Understanding Soil Composition</string>
+    <string name="lesson_2_time">05:20</string>
+    <string name="lesson_3_num">3</string>
+    <string name="lesson_3_title">Soil Nutrients and Their Role</string>
+    <string name="lesson_3_time">08:10</string>
+    <string name="lesson_4_num">4</string>
+    <string name="lesson_4_title">Organic Matter and Soil Fertility</string>
+    <string name="lesson_4_time">05:40</string>
+    <string name="lesson_5_num">5</string>
+    <string name="lesson_5_title">Soil pH and Its Management</string>
+    <string name="lesson_5_time">04:50</string>
+    <string name="lesson_6_num">6</string>
+    <string name="lesson_6_title">Soil Testing: Why and How</string>
+    <string name="lesson_6_time">05:30</string>
+    <string name="lesson_7_num">7</string>
+    <string name="lesson_7_title">Best Practices for Soil Health</string>
+    <string name="lesson_7_time">05:10</string>
+    <string name="lesson_8_num">8</string>
+    <string name="lesson_8_title">Common Soil Problems and Solutions</string>
+    <string name="lesson_8_time">04:40</string>
+    <string name="lesson_9_num">9</string>
+    <string name="lesson_9_title">Sustainable Soil Management Tips</string>
+    <string name="lesson_9_time">03:50</string>
+    <string name="lesson_10_num">10</string>
+    <string name="lesson_10_title">Final Quiz</string>
+    <string name="lesson_10_time">10 Questions</string>
+    <string name="earn_certificate_title">Complete this course and earn a certificate</string>
+    <string name="earn_certificate_desc">Share it with your network and grow your knowledge</string>
+    <string name="btn_view_certificate">View Certificate</string>
+    <string name="beginner_level">Beginner Level</string>
+
+    <string name="curriculum_subtitle">10 Lessons • 45 Min Total Length</string>
+    <string name="lesson_1_sub_num">1.1</string>
+    <string name="lesson_1_sub_title">What is Soil Health?</string>
+    <string name="lesson_2_sub_num">2.1</string>
+    <string name="lesson_2_sub_title">Components of Soil</string>
+    <string name="lesson_3_sub_num">3.1</string>
+    <string name="lesson_3_sub_title">Essential Soil Nutrients</string>
+    <string name="lesson_4_sub_num">4.1</string>
+    <string name="lesson_4_sub_title">Role of Organic Matter</string>
+    <string name="lesson_5_sub_num">5.1</string>
+    <string name="lesson_5_sub_title">Understanding Soil pH</string>
+    <string name="lesson_6_sub_num">6.1</string>
+    <string name="lesson_6_sub_title">Soil Testing Methods</string>
+    <string name="lesson_7_sub_num">7.1</string>
+    <string name="lesson_7_sub_title">Best Practices</string>
+    <string name="lesson_8_sub_num">8.1</string>
+    <string name="lesson_8_sub_title">Identifying Soil Problems</string>
+    <string name="lesson_9_sub_num">9.1</string>
+    <string name="lesson_9_sub_title">Sustainable Practices</string>
+
+    <!-- Best Sellers Screen Strings -->
+    <string name="best_sellers_subtitle">Top rated products loved by farmers</string>
+    <string name="badge_top_quality">Top Quality</string>
+    <string name="badge_best_prices">Best Prices</string>
+    <string name="badge_farmer_trusted">Farmer Trusted</string>
+    <string name="chip_all_products">All Products</string>
+    <string name="chip_fertilizers">Fertilizers</string>
+    <string name="chip_pesticides">Pesticides</string>
+    <string name="chip_micronutrients">Micronutrients</string>
+    <string name="chip_plant_growth">Plant Growth</string>
+    <string name="chip_seed_treatment">Seed Treatment</string>
+
+    <string name="sort_by_label">Sort by:</string>
+    <string name="sort_best_selling">Best Selling</string>
+
+    <string name="product_cypermethrin_10">Cypermethrin 10% EC</string>
+    <string name="product_urea_46">Urea 46% N</string>
+    <string name="product_glyphosate_41">Glyphosate 41% SL</string>
+    <string name="product_imidacloprid_17">Imidacloprid 17.8% SL</string>
+    <string name="product_boron_20">Boron 20%</string>
+
+    <string name="unit_1_ltr">1 Ltr</string>
+
+    <string name="rating_bestseller_1">4.5 (256)</string>
+    <string name="rating_bestseller_2">4.5 (196)</string>
+    <string name="rating_bestseller_3">4.5 (300)</string>
+    <string name="rating_bestseller_4">4.4 (142)</string>
+    <string name="rating_bestseller_5">4.2 (171)</string>
+    <string name="rating_bestseller_6">4.6 (143)</string>
+    <string name="rating_bestseller_7">4.6 (128)</string>
+    <string name="rating_bestseller_8">4.4 (96)</string>
+
+    <string name="price_275_strikethrough">₹340</string>
+    <string name="price_249_strikethrough">₹299</string>
+    <string name="price_266_strikethrough">₹320</string>
+    <string name="price_199_strikethrough">₹250</string>
+    <string name="price_185_strikethrough">₹220</string>
+    <string name="price_315_strikethrough">₹395</string>
+    <string name="price_320_strikethrough">₹400</string>
+    <string name="price_145">₹145</string>
+    <string name="price_145_strikethrough">₹190</string>
+
+    <string name="promo_best_sellers_title">Quality You Trust, Results You See!</string>
+    <string name="promo_best_sellers_desc">Our best selling products, tested by farmers, trusted by thousands.</string>
+    <string name="btn_explore_combo_offers">Explore Combo Offers  ➔</string>
+
+    <string name="trust_best_quality_products">Best Quality\nProducts</string>
+    <string name="trust_best_price_guaranteed">Best Price\nGuaranteed</string>
+    <string name="trust_fast_safe_delivery">Fast &amp; Safe\nDelivery</string>
+    <string name="trust_easy_returns_refunds">Easy Returns\n&amp; Refunds</string>
+
+    <!-- Instructor Tab Strings -->
+    <string name="about_the_instructor">About the Instructor</string>
+    <string name="instructor_name">Dr. R. Sharma</string>
+    <string name="instructor_title">Soil Scientist &amp; Agriculture Expert</string>
+    <string name="instructor_exp_value">15+</string>
+    <string name="instructor_exp_label">Years Experience</string>
+    <string name="instructor_students_value">25K+</string>
+    <string name="instructor_students_label">Students Trained</string>
+    <string name="instructor_courses_value">48</string>
+    <string name="instructor_courses_label">Courses</string>
+    <string name="instructor_bio">Dr. R. Sharma is a renowned soil scientist with over 15 years of experience in soil health, fertility management and sustainable agriculture. He has worked with farmers across India to improve soil productivity and promote organic and eco-friendly farming practices.</string>
+    <string name="expertise_areas_label">Expertise Areas:</string>
+    <string name="expertise_soil_health">Soil Health</string>
+    <string name="expertise_nutrient_mgmt">Nutrient Management</string>
+    <string name="expertise_organic_farming">Organic Farming</string>
+    <string name="expertise_sustainable_agri">Sustainable Agriculture</string>
+
+    <string name="award_winner_title">Award Winner</string>
+    <string name="award_winner_sub">Best Soil Scientist\nAward 2021</string>
+    <string name="published_author_title">Published Author</string>
+    <string name="published_author_sub">12+ Research Papers\nPublished</string>
+    <string name="guest_speaker_title">Guest Speaker</string>
+    <string name="guest_speaker_sub">National &amp; International\nConferences</string>
+    <string name="farmer_mentor_title">Farmer Mentor</string>
+    <string name="farmer_mentor_sub">Working closely with\nthousands of farmers</string>
+
+    <string name="what_students_say">What Students Say</string>
+    <string name="view_all_reviews_arrow">View All Reviews  ➔</string>
+    <string name="student_1_name">Arjun Patel</string>
+    <string name="student_1_quote">Very informative course! The explanations are simple and practical. Highly recommended for every farmer.</string>
+    <string name="student_2_name">Meena Kumari</string>
+    <string name="student_2_quote">Excellent content and real-life examples. Helped me understand soil health in a much better way.</string>
+    <string name="student_3_name">Ramesh Yadav</string>
+    <string name="student_3_quote">Dr. Sharma explains everything in detail. I am able to apply these techniques in my farm with great results.</string>
+
+    <string name="more_courses_by_instructor">More Courses by Dr. R. Sharma</string>
+    <string name="view_all_arrow_simple">View All  ➔</string>
+    <string name="course_more_1_title">Organic Farming\nMade Easy</string>
+    <string name="course_more_1_stats">1.2K Students</string>
+    <string name="course_more_2_title">Nutrient Management\nfor Better Crops</string>
+    <string name="course_more_2_stats">950 Students</string>
+    <string name="course_more_3_title">Sustainable Agriculture\nPractices</string>
+    <string name="course_more_3_stats">1.5K Students</string>
+    <string name="course_more_4_title">Soil Testing and\nAnalysis Guide</string>
+    <string name="course_more_4_stats">780 Students</string>
+
+    <!-- Reviews Tab Strings -->
+    <string name="course_rating_title">Course Rating</string>
+    <string name="rating_score_46">4.6</string>
+    <string name="based_on_reviews">Based on 256 reviews</string>
+    <string name="rating_5_count">160 (62%)</string>
+    <string name="rating_4_count">64 (25%)</string>
+    <string name="rating_3_count">20 (8%)</string>
+    <string name="rating_2_count">6 (2%)</string>
+    <string name="rating_1_count">6 (2%)</string>
+
+    <string name="filter_reviews_title">Filter Reviews</string>
+    <string name="chip_all_reviews_256">All Reviews (256)</string>
+    <string name="chip_5_star">5 ★ (160)</string>
+    <string name="chip_4_star">4 ★ (64)</string>
+    <string name="chip_3_star">3 ★ (20)</string>
+    <string name="chip_2_star">2 ★ (6)</string>
+    <string name="chip_1_star">1 ★ (6)</string>
+    <string name="sort_most_recent">Most Recent  ⌄</string>
+
+    <string name="verified_buyer">Verified Buyer</string>
+    <string name="date_20_may">20 May 2025</string>
+    <string name="date_18_may">18 May 2025</string>
+    <string name="date_15_may">15 May 2025</string>
+    <string name="rating_5_0">5.0</string>
+    <string name="rating_4_0">4.0</string>
+    <string name="was_this_helpful">Was this review helpful?</string>
+
+    <string name="btn_load_more_reviews">Load More Reviews  ⌄</string>
+    <string name="share_experience_title">Share your experience</string>
+    <string name="share_experience_desc">Help other learners by sharing your review</string>
+    <string name="btn_write_review">Write a Review</string>
+
+    <!-- Combo Offers Strings -->
+    <string name="grow_more_save_more_title">Grow More, Save More!</string>
+    <string name="grow_more_save_more_subtitle">Exclusive combo offers on fertilizers, pesticides &amp; more.</string>
+    <string name="badge_combo_guarantee">Best quality • Best price • Best results</string>
+
+    <string name="banner_combo_title">Save More with\nCombo Offers</string>
+    <string name="banner_combo_subtitle">Buy more, save more and get the\nbest for your crops.</string>
+
+    <string name="feature_original_products">100% Original\nProducts</string>
+    <string name="feature_best_prices">Best Prices\nGuaranteed</string>
+    <string name="feature_fast_delivery">Fast &amp; Safe\nDelivery</string>
+    <string name="feature_expert_support">Expert Farmer\nSupport</string>
+
+    <string name="shop_by_category_title">Shop by Category</string>
+    <string name="combo_cat_all">All Combos</string>
+
+    <string name="popular_combo_offers_title">Popular Combo Offers</string>
+
+    <string name="combo_1_name">Growth Booster Combo</string>
+    <string name="combo_1_desc">NPK 19:19:19 (1kg) +\nNano Urea Liquid (500ml)</string>
+    <string name="combo_1_price">₹740</string>
+    <string name="combo_1_old_price">₹990</string>
+    <string name="combo_1_save">You Save ₹250 (25%)</string>
+
+    <string name="combo_2_name">Crop Protection Combo</string>
+    <string name="combo_2_desc">Imidacloprid 17.8 SL (500ml) +\nNeem Oil (100ml)</string>
+    <string name="combo_2_price">₹520</string>
+    <string name="combo_2_old_price">₹650</string>
+    <string name="combo_2_save">You Save ₹130 (20%)</string>
+
+    <string name="combo_3_name">Complete Nutrition Combo</string>
+    <string name="combo_3_desc">DAP (1kg) + Urea 46% N (1kg) +\nMOP (1kg)</string>
+    <string name="combo_3_price">₹915</string>
+    <string name="combo_3_old_price">₹1,250</string>
+    <string name="combo_3_save">You Save ₹335 (27%)</string>
+
+    <string name="combo_4_name">Organic Care Combo</string>
+    <string name="combo_4_desc">Vermicompost (5kg) +\nNeem Cake (1kg)</string>
+    <string name="combo_4_price">₹565</string>
+    <string name="combo_4_old_price">₹725</string>
+    <string name="combo_4_save">You Save ₹160 (22%)</string>
+
+    <string name="why_choose_combos_title">Why Choose Combo Offers?</string>
+    <string name="why_1_title">Higher Savings</string>
+    <string name="why_1_desc">Save more on\ncombination packs</string>
+    <string name="why_2_title">Better Results</string>
+    <string name="why_2_desc">Perfectly matched\nfor better yield</string>
+    <string name="why_3_title">Time Saving</string>
+    <string name="why_3_desc">Everything you need\nin one click</string>
+    <string name="why_4_title">Expert Recommended</string>
+    <string name="why_4_desc">Carefully selected by\nagriculture experts</string>
+
+    <string name="best_selling_combos_title">Best Selling Combos</string>
+
+    <string name="combo_best_1_name">Premium Farming Combo</string>
+    <string name="combo_best_1_desc">NPK 19:19:19 (1kg) + Humic Acid (250ml) +\nSeaweed Extract (250ml)</string>
+    <string name="combo_best_1_price">₹845</string>
+    <string name="combo_best_1_old_price">₹1,125</string>
+
+    <string name="combo_best_2_name">Healthy Crop Combo</string>
+    <string name="combo_best_2_desc">Fungicide (500ml) + Insecticide (500ml) +\nSticker (100ml)</string>
+    <string name="combo_best_2_price">₹675</string>
+    <string name="combo_best_2_old_price">₹875</string>
+
+    <string name="bigger_combo_title">Bigger Combo, Bigger Savings!</string>
+    <string name="bigger_combo_desc">Explore more combos and get the best deals.</string>
+    <string name="btn_explore_all_combos">Explore All Combos  ➔</string>
+
+    <!-- Select Your Crop Strings -->
+    <string name="select_your_crop_title">Select Your Crop</string>
+    <string name="select_crop_subtitle">Get personalized recommendations for your crop</string>
+    <string name="search_crops_hint">Search crops…</string>
+
+    <string name="popular_crops_title">Popular Crops</string>
+    <string name="crop_paddy_rice">Paddy / Rice</string>
+    <string name="crop_wheat">Wheat</string>
+    <string name="crop_maize">Maize</string>
+    <string name="crop_cotton_sel">Cotton</string>
+    <string name="crop_sugarcane">Sugarcane</string>
+    <string name="crop_groundnut">Groundnut</string>
+    <string name="crop_mustard">Mustard</string>
+    <string name="crop_tomato">Tomato</string>
+    <string name="crop_potato">Potato</string>
+    <string name="crop_onion">Onion</string>
+    <string name="crop_chili">Chili</string>
+    <string name="crop_cabbage_sel">Cabbage</string>
+    <string name="crop_brinjal_sel">Brinjal</string>
+    <string name="crop_cucumber">Cucumber</string>
+    <string name="crop_view_all">View All</string>
+
+    <string name="recently_selected_title">Recently Selected</string>
+    <string name="btn_clear_all">Clear All</string>
+
+    <string name="why_select_crop_title">Why select crop?</string>
+    <string name="why_select_crop_desc">We will show you the best fertilizers, pesticides, seeds and expert advice specific to your selected crop.</string>
+    <string name="btn_continue_arrow">Continue  ➔</string>
+
+    <!-- Crop Detail (Paddy / Rice) Strings -->
+    <string name="paddy_rice_title">Paddy / Rice</string>
+    <string name="paddy_rice_subtitle">Know problems, solutions &amp; best products</string>
+    <string name="selected_crop_badge">Selected Crop</string>
+    <string name="btn_change_crop">Change Crop</string>
+
+    <string name="crop_duration_label">Crop Duration</string>
+    <string name="crop_duration_value">110 – 150 Days</string>
+    <string name="season_label">Season</string>
+    <string name="season_value">Kharif</string>
+    <string name="soil_type_label">Soil Type</string>
+    <string name="soil_type_value">Clayey, Loamy</string>
+    <string name="ph_range_label">pH Range</string>
+    <string name="ph_range_value">5.5 – 7.0</string>
+
+    <string name="common_problems_title">Common Problems in %1$s</string>
+    <string name="problem_1_name">Rice Armyworm</string>
+    <string name="problem_1_desc">Chews leaves from the edge and skeletonizes the leaf.</string>
+    <string name="problem_2_name">Broad Leaves Weed</string>
+    <string name="problem_2_desc">Competes with crop for nutrients, water &amp; sunlight.</string>
+    <string name="problem_3_name">Thrips</string>
+    <string name="problem_3_desc">Sucks sap from leaves causing silvering and stunted growth.</string>
+    <string name="problem_4_name">Brown Plant Hopper</string>
+    <string name="problem_4_desc">Sucks sap and causes \"hopper burn\" in severe attack.</string>
+    <string name="problem_5_name">Rice Hispa</string>
+    <string name="problem_5_desc">Chews leaves leaving window like appearance.</string>
+    <string name="problem_6_name">Stem Borer</string>
+    <string name="problem_6_desc">Bores into stem and causes dead hearts.</string>
+    <string name="btn_view_details">View Details  ➔</string>
+
+    <string name="crop_calendar_title">%1$s Crop Calendar</string>
+    <string name="crop_calendar_desc">Stage-wise guide for better crop management</string>
+    <string name="btn_view_crop_calendar">View Crop Calendar  ➔</string>
+
+    <string name="recommended_solutions_title">Recommended Solutions &amp; Products</string>
+    <string name="sol_insecticides">Insecticides</string>
+    <string name="sol_herbicides">Herbicides</string>
+    <string name="sol_fungicides">Fungicides</string>
+    <string name="sol_micronutrients">Micronutrients</string>
+    <string name="sol_bio_solutions">Bio Solutions</string>
+    <string name="sol_adjuvants">Adjuvants</string>
+
+    <string name="need_expert_advice_title">Need Expert Advice?</string>
+    <string name="need_expert_advice_desc">Talk to our crop experts for personalized guidance</string>
+    <string name="btn_chat_with_expert">Chat with Expert</string>
+
+    <!-- All Problems in Paddy / Rice Strings -->
+    <string name="all_problems_title">All Problems in %1$s</string>
+    <string name="search_problems_hint">Search problems…</string>
+    <string name="btn_sort">Sort</string>
+
+    <string name="problem_1_desc_full">Chews leaves from the edge and skeletonizes the leaf. Severe damage in nursery and early stages.</string>
+    <string name="problem_2_desc_full">Competes with crop for nutrients, water &amp; sunlight and reduces yield.</string>
+    <string name="problem_3_desc_full">Sucks sap from leaves causing silvering, curling and stunted growth.</string>
+    <string name="problem_4_desc_full">Sucks sap and causes \"hopper burn\" in severe attack. Transmits viral diseases.</string>
+    <string name="problem_5_desc_full">Chews leaves leaving window like appearance. More common in dry condition.</string>
+    <string name="problem_6_desc_full">Bores into stem and causes dead hearts and white heads.</string>
+
+    <string name="problem_7_name">Leaf Blast</string>
+    <string name="problem_7_desc">Fungus disease causing spindle shaped lesions on leaves. Affects yield.</string>
+    <string name="problem_8_name">Sheath Blight</string>
+    <string name="problem_8_desc">Fungus disease affecting leaf sheath near water line. Causes white cottony growth.</string>
+    <string name="problem_9_name">Zinc Deficiency</string>
+    <string name="problem_9_desc">Leaves show white/yellow stripes and stunted growth due to zinc deficiency.</string>
+    <string name="problem_10_name">Nitrogen Deficiency</string>
+    <string name="problem_10_desc">Older leaves turn yellow from tip to base. Reduces tillering and overall growth.</string>
+
+    <string name="tag_insect">Insect</string>
+    <string name="tag_weed">Weed</string>
+    <string name="tag_disease">Disease</string>
+    <string name="tag_nutrient_deficiency">Nutrient Deficiency</string>
+
+    <string name="showing_problems_count">Showing 1 to 10 of 18 problems</string>
+    <string name="showing_problems_count_page2">Showing 11 to 18 of 18 problems</string>
+
+    <string name="problem_11_name">Bacterial Leaf Blight</string>
+    <string name="problem_11_desc">Bacterial disease causing yellow to white lesions on leaves starting from the tip.</string>
+    <string name="problem_12_name">Neck Blast</string>
+    <string name="problem_12_desc">Fungus attack on neck node of the panicle causing chaffy grains and yield loss.</string>
+    <string name="problem_13_name">Whitebacked Planthopper</string>
+    <string name="problem_13_desc">Sucks sap from stem base causing \'hopper burn\' and plant drying.</string>
+    <string name="problem_14_name">Golden Apple Snail</string>
+    <string name="problem_14_desc">Feeds on young rice plants and causes severe transplanting loss.</string>
+    <string name="problem_15_name">Brown Rust</string>
+    <string name="problem_15_desc">Fungus disease causing brown pustules on leaves and reduces photosynthesis.</string>
+    <string name="problem_16_name">Potassium Deficiency</string>
+    <string name="problem_16_desc">Yellowing and scorching at leaf margins and weak stem strength.</string>
+    <string name="problem_17_name">Sheath Rot</string>
+    <string name="problem_17_desc">Fungus disease causing rotting of leaf sheath near water line.</string>
+    <string name="problem_18_name">Rice Mite</string>
+    <string name="problem_18_desc">Tiny mites suck sap from leaves causing yellowing and bronzing.</string>
+
+    <string name="tag_other_pest">Other Pest</string>
+
+    <!-- Problem Detail (Rice Armyworm) Strings -->
+    <string name="rice_armyworm_title">Rice Armyworm</string>
+    <string name="rice_armyworm_scientific">Mythimna separata</string>
+    <string name="rice_armyworm_desc">Larvae feed on leaves, scrape the green tissue and can cause severe defoliation and yield loss.</string>
+    <string name="tag_insect_pest">Insect Pest</string>
+    <string name="btn_crop_detail">Crop Detail</string>
+
+    <string name="metric_best_time_label">Best Time to Control</string>
+    <string name="metric_best_time_val">15 – 45 Days</string>
+    <string name="metric_damage_stage_label">Damage Stage</string>
+    <string name="metric_damage_stage_val">Larval Stage</string>
+    <string name="metric_occurs_in_label">Occurs In</string>
+    <string name="metric_occurs_in_val">Kharif Season</string>
+    <string name="metric_economic_threshold_label">Economic Threshold</string>
+    <string name="metric_economic_threshold_val">5–10 larvae / m²</string>
+
+    <string name="tab_solutions">Solutions</string>
+    <string name="tab_biological_control">Biological Control</string>
+    <string name="tab_ipm_guide">IPM Guide</string>
+    <string name="tab_symptoms">Symptoms</string>
+    <string name="tab_life_cycle">Life Cycle</string>
+
+    <string name="chemical_solutions_title">Chemical Solutions</string>
+    <string name="chemical_solutions_subtitle">Products used by farmers in Odisha</string>
+    <string name="btn_how_to_use">How to Use</string>
+    <string name="btn_safety_guide">Safety Guide</string>
+    <string name="disclaimer_text">Use only as per product label and current registration. Consult your local agriculture expert before application.</string>
+
+    <string name="chip_all_sol">All</string>
+    <string name="chip_recommended_sol">Recommended</string>
+    <string name="chip_diamide">Diamide</string>
+    <string name="chip_avermectin">Avermectin</string>
+    <string name="chip_oxadiazine">Oxadiazine</string>
+
+    <string name="showing_products_count">Showing 1 to 10 of 26 products</string>
+
+    <!-- Broad Leaves Weed Strings -->
+    <string name="broad_leaves_weed_title">Broad Leaves Weed</string>
+    <string name="broad_leaves_weed_sub1">Common in Paddy / Rice Fields</string>
+    <string name="broad_leaves_weed_sub2">Competes with crop for nutrients, water &amp; sunlight and reduces yield.</string>
+
+    <string name="tab_about_weed">About Weed</string>
+    <string name="tab_prevention">Prevention</string>
+    <string name="tab_gallery">Gallery</string>
+
+    <string name="solutions_broad_leaves_title">Solutions for Broad Leaves Weed</string>
+    <string name="solutions_broad_leaves_sub">Herbicides used by Farmers in Odisha</string>
+    <string name="btn_how_to_use_herbicides">How to Use Herbicides</string>
+
+    <string name="chip_all_weed_products">All Products</string>
+    <string name="chip_pre_emergence">Pre Emergence</string>
+    <string name="chip_post_emergence">Post Emergence</string>
+    <string name="chip_tank_mix">Tank Mix</string>
+
+    <string name="expert_advice_weed_desc">For best results, apply at early stage of weed growth with proper water management.</string>
+
+    <!-- Thrips Strings -->
+    <string name="thrips_title">Thrips</string>
+    <string name="thrips_sub1">Common in Paddy / Rice Fields</string>
+    <string name="thrips_sub2">Sucks sap from leaves causing silvery streaks, leaf curling and stunted growth.</string>
+
+    <string name="tab_about_pest">About Pest</string>
+
+    <string name="solutions_thrips_title">Solutions for Thrips</string>
+    <string name="solutions_thrips_sub">Insecticides used by farmers in Odisha</string>
+    <string name="btn_how_to_control_thrips">How to Control Thrips</string>
+
+    <string name="chip_systemic">Systemic</string>
+    <string name="chip_contact">Contact</string>
+    <string name="chip_bio_rational">Bio-Rational</string>
+
+    <string name="expert_advice_thrips_desc">Monitor crop regularly and apply at first sign of infestation for best control.</string>
+
+    <!-- Brown Plant Hopper Strings -->
+    <string name="bph_title">Brown Plant Hopper</string>
+    <string name="bph_scientific">Nilaparvata lugens</string>
+    <string name="bph_sub1">Sucks sap from plant base and stems.</string>
+    <string name="bph_sub2">Causes yellowing, stunted growth and \"hopper burn\" in severe attack. Transmits viral diseases.</string>
+
+    <string name="solutions_bph_title">Solutions for Brown Plant Hopper</string>
+    <string name="solutions_bph_sub">Insecticides used by farmers in Odisha</string>
+    <string name="btn_how_to_control_bph">How to Control BPH</string>
+
+    <string name="expert_advice_bph_desc">Monitor field regularly. Apply at early stage of infestation. Maintain balanced fertilizer use and avoid excess nitrogen.</string>
+
+    <!-- Rice Hispa Strings -->
+    <string name="rice_hispa_title">Rice Hispa</string>
+    <string name="rice_hispa_scientific">Dicladispa armigera</string>
+    <string name="rice_hispa_sub1">Adults and larvae scrape the green tissue of leaves causing white streaks and severe defoliation.</string>
+    <string name="rice_hispa_sub2">Heavy attack reduces tillers and yield.</string>
+
+    <string name="solutions_rice_hispa_title">Solutions for Rice Hispa</string>
+    <string name="solutions_rice_hispa_sub">Insecticides used by farmers in Odisha</string>
+    <string name="btn_how_to_control_hispa">How to Control Rice Hispa</string>
+
+    <string name="expert_advice_hispa_desc">Apply in early stage of infestation. Ensure good coverage of upper and lower leaf surface for effective control.</string>
+
+    <!-- Rice Stem Borer Strings -->
+    <string name="rice_stem_borer_title">Rice Stem Borer</string>
+    <string name="rice_stem_borer_scientific">Scirpophaga incertulas</string>
+    <string name="rice_stem_borer_sub1">Larvae bore into the stem and dead hearts in vegetative stage and white heads in reproductive stage.</string>
+    <string name="rice_stem_borer_sub2">Causes heavy yield loss.</string>
+
+    <string name="solutions_stem_borer_title">Solutions for Rice Stem Borer</string>
+    <string name="solutions_stem_borer_sub">Insecticides used by farmers in Odisha</string>
+    <string name="btn_how_to_control_stem_borer">How to Control Rice Stem Borer</string>
+
+    <string name="metric_crop_stage_label">Crop Stage</string>
+    <string name="metric_crop_stage_val">All Stages (Seedling to Maturity)</string>
+    <string name="metric_most_damage_label">Most Damage</string>
+    <string name="metric_most_damage_val">Tillering to Panicle Initiation</string>
+
+    <string name="expert_advice_stem_borer_desc">• Apply insecticide at tillering stage for better control.\n• Maintain proper field sanitation and avoid excess nitrogen.\n• Use recommended dose and ensure good water coverage inside the stem.</string>
+
+    <!-- Personal Information Screen -->
+    <string name="title_personal_info">Personal Information</string>
+    <string name="subtitle_personal_info">Manage your personal details</string>
+
+    <string name="msg_info_secure">Your information is secure and used only to improve your farming experience.</string>
+
+    <string name="title_profile_photo">Profile Photo</string>
+    <string name="desc_photo_format">JPG, PNG or WEBP. Max size 2MB.</string>
+    <string name="action_change_photo">Change Photo</string>
+
+    <string name="title_personal_details">Personal Details</string>
+    <string name="label_mobile_number">Mobile Number</string>
+    <string name="label_email_address">Email Address</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_marital_status">Marital Status</string>
+    <string name="label_education">Education</string>
+    <string name="label_occupation">Occupation</string>
+
+    <string name="title_address_details">Address Details</string>
+    <string name="label_address">Address</string>
+    <string name="label_pincode">Pincode</string>
+    <string name="label_village_city">Village / City</string>
+    <string name="label_taluka">Taluka</string>
+
+    <string name="action_save_changes">Save Changes</string>
+    <string name="msg_profile_saved">Profile updated successfully!</string>
+
+    <!-- Farm Information Screen -->
+    <string name="title_farm_info_screen">Farm Information</string>
+    <string name="subtitle_farm_info_screen">View and edit your farm details</string>
+
+    <string name="action_edit_farm">Edit Farm</string>
+    <string name="badge_primary_farm">Primary Farm</string>
+    <string name="label_established">Established: %1$s</string>
+    <string name="label_farm_type_overview">Farm Type: %1$s</string>
+
+    <string name="title_farm_details_card">Farm Details</string>
+    <string name="label_farm_type">Farm Type</string>
+    <string name="label_total_land_owned">Total Land Owned (Acres)</string>
+    <string name="label_irrigation_type">Irrigation Type</string>
+    <string name="label_primary_soil">Primary Soil Type</string>
+    <string name="label_water_source">Water Source</string>
+    <string name="label_description">Description</string>
+
+    <string name="title_farm_fields">Farm Fields</string>
+
+    <string name="format_soil_irrigation">Soil Type: %1$s  •  Irrigation: %2$s</string>
+    <string name="format_acres_field">%1$s Acres</string>
+
+    <!-- Address Management Screen -->
+    <string name="title_address_management">Personal Address</string>
+    <string name="subtitle_address_management">Manage your saved addresses</string>
+    <string name="action_add_new_address">Add New Address</string>
+    <string name="msg_address_banner">Add and manage all your farm, home, and office addresses.</string>
+
+    <string name="badge_primary_address">Primary Address</string>
+    <string name="badge_home_address">Home Address</string>
+    <string name="badge_office_address">Office Address</string>
+    <string name="badge_warehouse_address">Storage / Warehouse</string>
+
+    <string name="action_set_primary">Set as Primary</string>
+    <string name="action_set_default">Set as Default</string>
+    <string name="msg_is_primary_address">This is your primary address</string>
+
+    <string name="note_address_warning">Note: You can set only one primary address. This address will be used for bookings, services and important communication.</string>
+    <string name="label_farm_name">Farm Name</string>
+    <string name="title_farm_overview">My Farm Overview</string>
+
+    <!-- About Us Screen Strings -->
+    <string name="title_about_us">About Us</string>
+    <string name="subtitle_about_us">Learn more about our mission, values, and the team behind the app</string>
+
+    <string name="header_about_hero">Empowering Farmers, Growing Together</string>
+    <string name="desc_about_hero">We\'re dedicated to simplifying farm management and connecting farmers with the right tools, services, and opportunities to grow sustainably.</string>
+
+    <string name="header_mission_vision">Our Mission, Vision &amp; Values</string>
+    <string name="title_mission">Our Mission</string>
+    <string name="desc_mission">To empower farmers with technology and resources that make farming more productive, profitable, and sustainable.</string>
+    <string name="title_vision">Our Vision</string>
+    <string name="desc_vision">To build a digital ecosystem that transforms agriculture and improves the lives of farmers across the country.</string>
+    <string name="title_values">Our Values</string>
+    <string name="desc_values">We believe in trust, integrity, innovation, and putting farmers first in everything we do.</string>
+
+    <string name="header_what_we_do">What We Do</string>
+    <string name="feature_farm_mgmt">Farm Management</string>
+    <string name="desc_feature_farm_mgmt">Manage your farms, crops, fields and operations easily.</string>
+    <string name="feature_service_booking">Service Booking</string>
+    <string name="desc_feature_service_booking">Book agricultural services and track bookings.</string>
+    <string name="feature_secure_payments">Secure Payments</string>
+    <string name="desc_feature_secure_payments">Make secure payments with multiple options.</string>
+    <string name="feature_smart_alerts">Smart Alerts</string>
+    <string name="desc_feature_smart_alerts">Get timely updates and important notifications.</string>
+
+    <string name="header_our_journey">Our Journey</string>
+    <string name="journey_2024">2024</string>
+    <string name="desc_journey_2024">Our journey began with a simple idea - to make farming easier and more connected through technology.</string>
+    <string name="journey_today">Today</string>
+    <string name="desc_journey_today">We are proud to support thousands of farmers by providing innovative solutions and trustworthy services.</string>
+    <string name="journey_future">The Future</string>
+    <string name="desc_journey_future">We continue to innovate and expand our offerings to build a stronger, smarter farming community.</string>
+
+    <string name="header_our_team">Our Team</string>
+    <string name="desc_our_team">A passionate team working for farmers and with farmers.</string>
+    <string name="action_meet_team">Meet the Team ></string>
+
+    <string name="header_here_for_you">We\'re here for you</string>
+    <string name="desc_here_for_you">Have questions or feedback? We\'d love to hear from you.</string>
+
+    <!-- Privacy & Security Screen Strings -->
+    <string name="title_privacy_security">Privacy &amp; Security</string>
+    <string name="subtitle_privacy_security">Manage your privacy preferences and keep your account secure</string>
+    <string name="banner_privacy_priority">We prioritize the security of your information and give you full control over your data.</string>
+
+    <string name="header_account_security">Account Security</string>
+    <string name="sub_account_security">Keep your account safe and secure</string>
+
+    <string name="menu_change_password">Change Password</string>
+    <string name="sub_change_password">Update your password regularly</string>
+    <string name="menu_two_factor">Two-Factor Authentication</string>
+    <string name="sub_two_factor">Add an extra layer of security</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="menu_trusted_devices">Trusted Devices</string>
+    <string name="sub_trusted_devices">Manage devices that have access to your account</string>
+    <string name="value_devices_count">2 Devices</string>
+
+    <string name="header_privacy_settings">Privacy Settings</string>
+    <string name="sub_privacy_settings">Control how your information is used</string>
+    <string name="menu_profile_visibility">Profile Visibility</string>
+    <string name="sub_profile_visibility">Choose who can see your profile information</string>
+    <string name="status_public">Public</string>
+    <string name="menu_data_sharing">Data Sharing</string>
+    <string name="sub_data_sharing">Manage how your data is shared</string>
+    <string name="status_limited">Limited</string>
+    <string name="menu_recommendations">Personalized Recommendations</string>
+    <string name="sub_recommendations">Manage personalized suggestions and offers</string>
+    <string name="menu_comm_pref">Communication Preferences</string>
+    <string name="sub_comm_pref">Choose how we communicate with you</string>
+
+    <string name="header_data_activity">Data &amp; Activity</string>
+    <string name="sub_data_activity">Review and manage your account data</string>
+    <string name="menu_download_data">Download My Data</string>
+    <string name="sub_download_data">Download a copy of your account data</string>
+    <string name="menu_delete_account">Delete Account</string>
+    <string name="sub_delete_account">Permanently delete your account and data</string>
+
+    <string name="banner_privacy_footer_title">Your privacy is important to us.</string>
+    <string name="banner_privacy_footer_desc">We never share your information without your permission.</string>
+    <string name="action_contact_support_outline">Contact Support</string>
+
+    <!-- Contact Support Screen Strings -->
+    <string name="title_contact_support">Contact Support</string>
+    <string name="subtitle_contact_support">We\'re here to help you</string>
+
+    <string name="header_message_away">Need help? We\'re just a message away!</string>
+    <string name="desc_message_away">Our support team is ready to assist you with any questions or issues.</string>
+
+    <string name="header_how_to_contact">How would you like to contact us?</string>
+
+    <string name="option_live_chat">Live Chat</string>
+    <string name="desc_live_chat">Chat with our support team</string>
+    <string name="status_available">Available 24/7</string>
+
+    <string name="option_email_support">Email Support</string>
+    <string name="desc_email_support">Send us an email and we\'ll respond</string>
+    <string name="status_response_time">Within 24 hours</string>
+
+    <string name="option_call_support">Call Support</string>
+    <string name="desc_call_support">Speak with our support team</string>
+    <string name="status_call_hours">9:00 AM - 6:00 PM</string>
+
+    <string name="header_send_message">Send us a message</string>
+    <string name="label_subject">Subject</string>
+    <string name="hint_select_subject">Select a subject</string>
+    <string name="label_your_message">Your Message</string>
+    <string name="hint_message_issue">Describe your issue or question...</string>
+    <string name="label_attach_screenshot">Attach Screenshot (Optional)</string>
+    <string name="action_upload_file">Upload File</string>
+    <string name="desc_upload_limit">JPG, PNG or PDF (Max. 5MB)</string>
+    <string name="action_send_message">Send Message</string>
+
+    <string name="header_support_info">Support Information</string>
+    <string name="label_support_hours">Support Hours</string>
+    <string name="value_support_hours">9:00 AM - 6:00 PM (Mon - Sat)</string>
+    <string name="label_response_time">Response Time</string>
+    <string name="value_response_time">We usually respond within a few minutes.</string>
+
+    <string name="header_satisfaction_priority">Your satisfaction is our priority.</string>
+    <string name="desc_satisfaction">We\'re committed to providing you with the best support experience.</string>
+
+    <!-- Message Sent Screen Strings -->
+    <string name="title_message_sent">Message Sent</string>
+    <string name="msg_sent_headline">Your message has been sent!</string>
+    <string name="msg_sent_desc">Thank you for reaching out to us.\nOur support team has received your message and\nwill get back to you shortly.</string>
+
+    <string name="header_whats_next">What happens next?</string>
+    <string name="step_received_title">We\'ve received your message</string>
+    <string name="step_received_desc">Our team will review your message.</string>
+    <string name="step_respond_title">We\'ll respond soon</string>
+    <string name="step_respond_desc">You\'ll receive a reply via email.</string>
+    <string name="step_update_title">Stay updated</string>
+    <string name="step_update_desc">You can track the status in your support history.</string>
+
+    <string name="label_support_ref_id">Support Reference ID</string>
+    <string name="desc_support_ref_id">Use this ID for any future communication.</string>
+    <string name="dummy_ref_id">SR-250518-0001</string>
+    <string name="msg_id_copied">Reference ID copied to clipboard</string>
+
+    <string name="header_immediate_help_chat">Need immediate help?</string>
+    <string name="desc_immediate_help_chat">Our support team is available 24/7 via live chat.</string>
+    <string name="action_start_live_chat">Start Live Chat</string>
+
+    <string name="action_go_to_history">Go to Support History</string>
+    <!-- Notification Preferences Screen -->
+
+    <string name="title_notification_pref">Notification Preferences</string>
+    <string name="subtitle_notification_pref">Manage how you want to receive notifications</string>
+    <string name="banner_notif_pref">Stay updated with important alerts about your farm and bookings.</string>
+    <string name="header_notif_channels">Notification Channels</string>
+    <string name="desc_notif_channels">Choose how you want to receive notifications.</string>
+    <string name="label_push_notif">Push Notifications</string>
+    <string name="sub_push_notif">Receive notifications on your device</string>
+    <string name="label_email_notif">Email Notifications</string>
+    <string name="sub_email_notif">Receive notifications on your email</string>
+    <string name="label_sms_notif">SMS Notifications</string>
+    <string name="sub_sms_notif">Receive notifications on your mobile number</string>
+    <string name="header_notif_categories">Notification Categories</string>
+    <string name="desc_notif_categories">Choose what you want to be notified about.</string>
+    <string name="label_booking_updates">Booking Updates</string>
+    <string name="sub_booking_updates">Confirmations, reschedules, cancellations</string>
+    <string name="label_spraying_reminders">Spraying Reminders</string>
+    <string name="sub_spraying_reminders">Reminders for upcoming spraying services</string>
+    <string name="label_order_updates">Order Updates</string>
+    <string name="sub_order_updates">Updates about your orders and deliveries</string>
+    <string name="label_payment_notif">Payment Notifications</string>
+    <string name="sub_payment_notif">Payment confirmations, failures, refunds</string>
+    <string name="label_weather_alerts">Weather Alerts</string>
+    <string name="sub_weather_alerts">Important weather updates and warnings</string>
+    <string name="label_crop_advisory_notif">Crop Advisory</string>
+    <string name="sub_crop_advisory_notif">New crop advice and recommendations</string>
+    <string name="label_offers_promotions">Offers &amp; Promotions</string>
+    <string name="sub_offers_promotions">Exclusive offers and discounts</string>
+    <string name="label_system_updates">System Updates</string>
+    <string name="sub_system_updates">App updates and maintenance information</string>
+    <string name="header_quiet_hours">Quiet Hours</string>
+    <string name="desc_quiet_hours">Set time when you don\'t want to receive non-urgent notifications</string>
+    <string name="label_start_time">Start Time</string>
+    <string name="label_end_time">End Time</string>
+    <string name="header_important_note_notif">Important Note</string>
+    <string name="desc_important_note_notif">Urgent notifications like booking confirmations, payment alerts, and critical weather warnings will always be delivered.</string>
+    <string name="action_save_preferences">Save Preferences</string>
+    <string name="action_reset_default">Reset to Default</string>
+    <!-- Notification Success Screen -->
+    <string name="title_notif_saved">Notification Preferences Saved</string>
+    <string name="msg_pref_saved_title">Preferences Saved Successfully!</string>
+    <string name="msg_pref_saved_desc">Your notification preferences have been updated.\nYou will now receive notifications as per your settings.</string>
+    <string name="header_notif_summary">Your Notification Summary</string>
+    <string name="label_active_categories">Active Categories</string>
+    <string name="value_active_categories_format">%1$d out of 8 categories enabled</string>
+    <string name="label_quiet_hours_summary">Quiet Hours</string>
+    <string name="label_stay_updated_title">Stay Updated</string>
+    <string name="label_stay_updated_desc">You can change these preferences anytime from Notification Preferences.</string>
+    <string name="action_great">Great!</string>
+    <string name="action_go_to_profile">Go to Profile</string>
+<!-- Language Selection Strings -->
+    <string name="title_language">Language</string>
+    <string name="subtitle_language">Choose your preferred language</string>
+    <string name="banner_select_language">Select the language you want to use in the app.</string>
+    <string name="header_app_language">App Language</string>
+    <string name="header_about_language">About Language</string>
+    <string name="desc_about_language">Changing the language will update the app experience. Some content may still appear in English.</string>
+    <string name="action_save_language">Save Language</string>
+    <string name="lang_english">English (US)</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="lang_hindi_sub">हिंदी</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+    <string name="lang_gujarati_sub">ગુજરાતી</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_marathi_sub">मराठी</string>
+    <string name="lang_punjabi">ਪੰਜਾਬીી (Punjabi)</string>
+    <string name="lang_punjabi_sub">ਪੰਜਾਬੀ</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_tamil_sub">தமிழ்</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_telugu_sub">తెలుగు</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_kannada_sub">ಕನ್ನಡ</string>
+    <string name="lang_bengali">বাাংলা (Bengali)</string>
+    <string name="lang_bengali_sub">বাাংলা</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_malayalam_sub">മലയാളം</string>
+    <string name="title_language_updated">Language Updated</string>
+    <string name="msg_lang_updated_title">Language Updated Successfully!</string>
+    <string name="msg_lang_updated_desc">Your app language has been changed.\nYou can update it anytime from settings.</string>
+    <string name="header_selected_language">Selected Language</string>
+    <string name="badge_active">Active</string>
+    <string name="label_changes_reflect">Changes will reflect across the app.</string>
+    <string name="action_continue_btn">Continue</string>
+
+
+    <!-- Bank & Payment Details -->
+    <string name="title_bank_payment">Bank &amp; Payment Details</string>
+    <string name="subtitle_bank_payment">Manage your bank accounts and payment methods</string>
+    <string name="msg_payment_info_secure">Your payment information is secure and encrypted.</string>
+    <string name="header_bank_accounts">Bank Accounts</string>
+    <string name="action_add_new_bank">+ Add New Bank Account</string>
+    <string name="badge_primary_account">Primary Account</string>
+    <string name="status_active">Active</string>
+    <string name="label_account_type_list">Account Type</string>
+    <string name="label_ifsc_code_list">IFSC Code</string>
+    <string name="label_upi_id_list">UPI ID</string>
+    <string name="action_default_for_payouts">Default for Payouts</string>
+    <string name="header_payment_methods">Payment Methods</string>
+    <string name="label_upi">UPI</string>
+    <string name="label_debit_card">Debit Card</string>
+    <string name="label_net_banking">Net Banking</string>
+    <string name="header_transaction_history">Transaction History</string>
+    <string name="subtitle_transaction_history">View your recent transactions and payment history</string>
+    <string name="msg_payment_help">For any payment related issues, contact our support team.</string>
+    <!-- Add Bank Account -->
+    <string name="title_add_bank_account">Add New Bank Account</string>
+    <string name="subtitle_add_bank_account">Enter your bank account details securely</string>
+    <string name="header_account_info">Account Information</string>
+    <string name="label_select_bank">Select Bank</string>
+    <string name="hint_select_bank">Search your bank</string>
+    <string name="label_account_holder">Account Holder Name</string>
+    <string name="hint_account_holder">Enter account holder name</string>
+    <string name="label_account_number">Account Number</string>
+    <string name="hint_account_number">Enter account number</string>
+    <string name="label_confirm_account_number">Confirm Account Number</string>
+    <string name="hint_confirm_account_number">Re-enter account number</string>
+    <string name="label_ifsc_code">IFSC Code</string>
+    <string name="hint_ifsc_code">Enter IFSC code</string>
+    <string name="action_find_ifsc">Find IFSC</string>
+    <string name="label_account_type_form">Account Type</string>
+    <string name="type_savings">Savings</string>
+    <string name="type_current">Current</string>
+    <string name="type_salary">Salary</string>
+    <string name="header_branch_info">Branch Information</string>
+    <string name="label_branch_name">Branch Name</string>
+    <string name="hint_branch_name">Enter branch name</string>
+    <string name="label_branch_address">Branch Address</string>
+    <string name="hint_branch_address">Enter branch address</string>
+    <string name="header_upi_info">UPI Information (Optional)</string>
+    <string name="label_upi_id">UPI ID</string>
+    <string name="hint_upi_id">Enter UPI ID (e.g. name@upi)</string>
+    <string name="msg_upi_usage">This will be used for refunds and easy transactions.</string>
+    <string name="label_upload_passbook">Upload Passbook / Cancelled Cheque
+(Optional)</string> <string name="desc_upload_passbook">Upload clear image for account verification</string>
+    <string name="action_tap_to_upload">Tap to upload</string>
+    <string name="msg_upload_formats">JPG, PNG or PDF (Max size 5MB)</string>
+    <string name="header_important_note">Important Note</string>
+    <string name="note_bank_1">Ensure account number and IFSC code are correct.</string>
+    <string name="note_bank_2">This account will be used for payouts and refunds.</string>
+    <string name="note_bank_3">You can set this account as primary after adding.</string>
+    <string name="action_save_bank_account">Save Bank Account</string>
+    <!-- Bank Success -->
+
+    <string name="title_bank_success">Bank Account Added Successfully</string>
+    <string name="msg_bank_added_title">Bank Account Added!</string>
+    <string name="msg_bank_added_desc">Your bank account has been added successfully.</string>
+    <string name="msg_account_secure">Your Account is Secure</string>
+    <string name="msg_security_desc">We use bank-level security to protect your information. You can manage your accounts anytime from Bank &amp; Payment Details.</string>
+    <string name="action_go_to_bank_details">Go to Bank &amp; Payment Details</string>
+    <string name="action_back_to_profile">Back to Profile</string>
+
+
+
+        <!-- Header -->
+        <string name="title_live_chat">Live Chat</string>
+        <string name="subtitle_live_chat">We\'re online and ready to help</string>
+
+        <!-- Support Banner -->
+        <string name="banner_support_title">Customer Support</string>
+        <string name="banner_support_status">Online Now</string>
+        <string name="banner_support_time">Average Response Time: 1 - 2 Minutes</string>
+
+        <!-- Chat Messages -->
+        <string name="chat_agent_name">Support Agent</string>
+        <string name="chat_msg_1">Hello! 👋\nWelcome to DARUBRAHMA Support.\nHow can we help you today?</string>
+        <string name="chat_time_1">09:41 AM</string>
+        <string name="chat_user_name">You</string>
+        <string name="chat_msg_2">I need help with my drone booking.</string>
+        <string name="chat_time_2">09:42 AM</string>
+        <string name="chat_msg_3">Sure! Please share your Booking ID.</string>
+
+        <!-- Quick Options -->
+        <string name="title_quick_options">Quick Options</string>
+        <string name="opt_booking">Booking Issue</string>
+        <string name="opt_payment">Payment Issue</string>
+        <string name="opt_drone">Drone Service</string>
+        <string name="opt_refund">Refund</string>
+        <string name="opt_tech">Technical Support</string>
+        <string name="opt_other">Other</string>
+
+        <!-- Attach Files -->
+        <string name="title_attach_files">Attach Files</string>
+        <string name="attach_image">Attach Image</string>
+        <string name="attach_pdf">Attach PDF</string>
+        <string name="attach_location">Share Location</string>
+
+        <!-- Input Box -->
+        <string name="hint_type_message">Type your message...</string>
+        <string name="btn_send">Send</string>
+
+        <!-- Bottom Info Banner -->
+        <string name="info_banner_title">We are here to help!</string>
+        <string name="info_banner_desc">Our support team is available 24/7 to assist you.</string>
+
+        <!-- Bottom Nav -->
+        <string name="nav_home">Home</string>
+        <string name="nav_book">Book</string>
+        <string name="nav_bookings">Bookings</string>
+        <string name="nav_dashboard">Dashboard</string>
+        <string name="nav_profile">Profile</string>
+        <!-- TODO: Remove or change this placeholder text -->
+        <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+
+
+    <!-- Help Center Strings -->
+    <string name="title_help_center">Help Center</string>
+    <string name="subtitle_help_center">Find answers to your questions and get the help you need</string>
+    <string name="hint_search_help">Search for help topics...</string>
+    <string name="header_immediate_help">Need immediate help?</string>
+    <string name="desc_immediate_help">Our support team is here for you.</string>
+    <string name="header_popular_topics">Popular Topics</string>
+    <string name="action_view_all_help">View All</string>
+    <string name="topic_my_account">My Account</string>
+    <string name="desc_my_account">Update profile, change password, and more</string>
+    <string name="topic_farm_mgmt">Farm Management</string>
+    <string name="desc_farm_mgmt">Manage farms, fields, and crop details</string>
+    <string name="topic_bookings">Bookings</string>
+    <string name="desc_bookings">How to book services and view your bookings</string>
+    <string name="topic_payments">Payments &amp; Refunds</string>
+    <string name="desc_payments">Payment methods, transactions, and refunds</string>
+    <string name="topic_notif_pref">Notifications</string>
+    <string name="desc_notif_pref">Manage alerts and notification preferences</string>
+    <string name="topic_privacy">Privacy &amp; Security</string>
+    <string name="desc_privacy">Keep your account and data secure</string>
+    <string name="header_top_questions">Top Questions</string>
+    <string name="faq_prefix">Q. </string>
+    <string name="q_update_profile">How do I update my profile information?</string>
+    <string name="q_add_farm">How can I add a new farm?</string>
+    <string name="q_book_service">How do I book a service?</string>
+    <string name="q_payment_methods">What payment methods are accepted?</string>
+    <string name="q_reset_password">How can I reset my password?</string>
+    <string name="header_still_need_help">Still need help?</string>
+    <string name="desc_still_need_help">Can\'t find the answer you\'re looking for?\nOur support team is ready to assist you.</string>
+    <string name="action_contact_support_filled">Contact Support</string>
+
+</resources>
+

@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.darhub.krishikart.ui.view.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.darhub.krishikart.ui.view.CategoriesFragment"
+        android:label="Categories"
+        tools:layout="@layout/fragment_categories" />
+
+    <fragment
+        android:id="@+id/ordersFragment"
+        android:name="com.darhub.krishikart.ui.view.OrdersFragment"
+        android:label="Orders"
+        tools:layout="@layout/fragment_orders" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.darhub.krishikart.ui.view.CartFragment"
+        android:label="Cart"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.darhub.krishikart.ui.view.CheckoutFragment"
+        android:label="Checkout"
+        tools:layout="@layout/fragment_checkout">
+        <action
+            android:id="@+id/action_checkoutFragment_to_addressManagementFragment"
+            app:destination="@id/addressManagementFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orderSuccessFragment"
+        android:name="com.darhub.krishikart.ui.view.OrderSuccessFragment"
+        android:label="Order Success"
+        tools:layout="@layout/fragment_order_success" />
+
+    <fragment
+        android:id="@+id/trackOrderFragment"
+        android:name="com.darhub.krishikart.ui.view.TrackOrderFragment"
+        android:label="Track Order"
+        tools:layout="@layout/fragment_track_order" />
+
+    <fragment
+        android:id="@+id/trackOrderMapFragment"
+        android:name="com.darhub.krishikart.ui.view.TrackOrderMapFragment"
+        android:label="Map Tracking"
+        tools:layout="@layout/fragment_track_order_map" />
+
+    <fragment
+        android:id="@+id/invoiceFragment"
+        android:name="com.darhub.krishikart.ui.view.InvoiceFragment"
+        android:label="Invoice"
+        tools:layout="@layout/fragment_invoice" />
+
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.darhub.krishikart.ui.view.PaymentFragment"
+        android:label="Payment"
+        tools:layout="@layout/fragment_payment" />
+
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="com.darhub.krishikart.ui.view.AccountFragment"
+        android:label="Account"
+        tools:layout="@layout/fragment_account" >
+        <action
+            android:id="@+id/action_accountFragment_to_personalInformationFragment"
+            app:destination="@id/personalInformationFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_farmInformationFragment"
+            app:destination="@id/farmInformationFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_addressManagementFragment"
+            app:destination="@id/addressManagementFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_aboutUsFragment"
+            app:destination="@id/aboutUsFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_contactSupportFragment"
+            app:destination="@id/contactSupportFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_notificationPreferencesFragment"
+            app:destination="@id/notificationPreferencesFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_languageSelectionFragment"
+            app:destination="@id/languageSelectionFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_privacySecurityFragment"
+            app:destination="@id/privacySecurityFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_bankPaymentDetailsFragment"
+            app:destination="@id/bankPaymentDetailsFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_helpCenterFragment"
+            app:destination="@id/helpCenterFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/helpCenterFragment"
+        android:name="com.darhub.krishikart.ui.view.HelpCenterFragment"
+        android:label="Help Center"
+        tools:layout="@layout/fragment_help_center" />
+
+    <fragment
+        android:id="@+id/bankPaymentDetailsFragment"
+        android:name="com.darhub.krishikart.ui.view.BankPaymentDetailsFragment"
+        android:label="Bank &amp; Payment Details"
+        tools:layout="@layout/fragment_bank_payment_details" >
+        <action
+            android:id="@+id/action_bankPaymentDetailsFragment_to_addBankAccountFragment"
+            app:destination="@id/addBankAccountFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addBankAccountFragment"
+        android:name="com.darhub.krishikart.ui.view.AddBankAccountFragment"
+        android:label="Add Bank Account"
+        tools:layout="@layout/fragment_add_bank_account" >
+        <argument
+            android:name="account_id"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/privacySecurityFragment"
+        android:name="com.darhub.krishikart.ui.view.PrivacySecurityFragment"
+        android:label="Privacy &amp; Security"
+        tools:layout="@layout/fragment_privacy_security" />
+
+    <fragment
+        android:id="@+id/languageSelectionFragment"
+        android:name="com.darhub.krishikart.ui.view.LanguageSelectionFragment"
+        android:label="Select Language"
+        tools:layout="@layout/fragment_language_selection" >
+        <action
+            android:id="@+id/action_languageSelectionFragment_to_languageSuccessFragment"
+            app:destination="@id/languageSuccessFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/languageSuccessFragment"
+        android:name="com.darhub.krishikart.ui.view.LanguageSuccessFragment"
+        android:label="Success"
+        tools:layout="@layout/fragment_language_success" />
+
+    <fragment
+        android:id="@+id/notificationPreferencesFragment"
+        android:name="com.darhub.krishikart.ui.view.NotificationPreferencesFragment"
+        android:label="Notification Preferences"
+        tools:layout="@layout/fragment_notification_preferences" >
+        <action
+            android:id="@+id/action_notificationPreferencesFragment_to_notificationSuccessFragment"
+            app:destination="@id/notificationSuccessFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notificationSuccessFragment"
+        android:name="com.darhub.krishikart.ui.view.NotificationSuccessFragment"
+        android:label="Success"
+        tools:layout="@layout/fragment_notification_success" />
+
+    <fragment
+        android:id="@+id/aboutUsFragment"
+        android:name="com.darhub.krishikart.ui.view.AboutUsFragment"
+        android:label="About Us"
+        tools:layout="@layout/fragment_about_us" >
+        <action
+            android:id="@+id/action_aboutUsFragment_to_contactSupportFragment"
+            app:destination="@id/contactSupportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/contactSupportFragment"
+        android:name="com.darhub.krishikart.ui.view.ContactSupportFragment"
+        android:label="Contact Support"
+        tools:layout="@layout/fragment_contact_support" >
+        <action
+            android:id="@+id/action_contactSupportFragment_to_messageSentFragment"
+            app:destination="@id/messageSentFragment" />
+        <action
+            android:id="@+id/action_contactSupportFragment_to_liveChatFragment"
+            app:destination="@id/liveChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/messageSentFragment"
+        android:name="com.darhub.krishikart.ui.view.MessageSentFragment"
+        android:label="Message Sent"
+        tools:layout="@layout/fragment_message_sent" />
+
+    <fragment
+        android:id="@+id/addressManagementFragment"
+        android:name="com.darhub.krishikart.ui.view.AddressManagementFragment"
+        android:label="Address Management"
+        tools:layout="@layout/fragment_address_management">
+        <action
+            android:id="@+id/action_addressManagementFragment_to_addAddressFragment"
+            app:destination="@id/addAddressFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addAddressFragment"
+        android:name="com.darhub.krishikart.ui.view.AddAddressFragment"
+        android:label="Add Address"
+        tools:layout="@layout/fragment_add_address">
+        <argument
+            android:name="address_id"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/refundDetailsFragment"
+        android:name="com.darhub.krishikart.ui.view.RefundDetailsFragment"
+        android:label="Refund Details"
+        tools:layout="@layout/fragment_refund_details" />
+
+    <fragment
+        android:id="@+id/farmInformationFragment"
+        android:name="com.darhub.krishikart.ui.view.FarmInformationFragment"
+        android:label="Farm Information"
+        tools:layout="@layout/fragment_farm_information" />
+
+    <fragment
+        android:id="@+id/personalInformationFragment"
+        android:name="com.darhub.krishikart.ui.view.PersonalInformationFragment"
+        android:label="Personal Information"
+        tools:layout="@layout/fragment_personal_information" />
+
+    <fragment
+        android:id="@+id/orderDetailFragment"
+        android:name="com.darhub.krishikart.ui.view.OrderDetailFragment"
+        android:label="Order Details"
+        tools:layout="@layout/fragment_order_detail">
+        <action
+            android:id="@+id/action_orderDetailFragment_to_selectDeliveryAddressFragment"
+            app:destination="@id/selectDeliveryAddressFragment" />
+        <action
+            android:id="@+id/action_orderDetailFragment_to_writeReviewFragment"
+            app:destination="@id/writeReviewFragment" />
+        <action
+            android:id="@+id/action_orderDetailFragment_to_cancellationDetailsFragment"
+            app:destination="@id/cancellationDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cancellationDetailsFragment"
+        android:name="com.darhub.krishikart.ui.view.CancellationDetailsFragment"
+        android:label="Cancellation Details"
+        tools:layout="@layout/fragment_cancellation_details" />
+
+    <fragment
+        android:id="@+id/fertilizerFragment"
+        android:name="com.darhub.krishikart.ui.view.FertilizerFragment"
+        android:label="Fertilizers"
+        tools:layout="@layout/fragment_fertilizer" />
+
+    <fragment
+        android:id="@+id/pesticidesFragment"
+        android:name="com.darhub.krishikart.ui.view.PesticidesFragment"
+        android:label="Pesticides"
+        tools:layout="@layout/fragment_pesticides" />
+
+    <fragment
+        android:id="@+id/seedsFragment"
+        android:name="com.darhub.krishikart.ui.view.SeedsFragment"
+        android:label="Seeds"
+        tools:layout="@layout/fragment_seeds" />
+
+    <fragment
+        android:id="@+id/plantGrowthFragment"
+        android:name="com.darhub.krishikart.ui.view.PlantGrowthFragment"
+        android:label="Plant Growth"
+        tools:layout="@layout/fragment_plant_growth" />
+
+    <fragment
+        android:id="@+id/organicManureFragment"
+        android:name="com.darhub.krishikart.ui.view.OrganicManureFragment"
+        android:label="Organic Manure"
+        tools:layout="@layout/fragment_organic_manure" />
+
+    <fragment
+        android:id="@+id/farmEquipmentFragment"
+        android:name="com.darhub.krishikart.ui.view.FarmEquipmentFragment"
+        android:label="Farm Equipment"
+        tools:layout="@layout/fragment_farm_equipment" />
+
+    <fragment
+        android:id="@+id/soilHealthFragment"
+        android:name="com.darhub.krishikart.ui.view.SoilHealthFragment"
+        android:label="Soil Health"
+        tools:layout="@layout/fragment_soil_health" />
+
+    <fragment
+        android:id="@+id/agriEssentialsFragment"
+        android:name="com.darhub.krishikart.ui.view.AgriEssentialsFragment"
+        android:label="Agri Essentials"
+        tools:layout="@layout/fragment_agri_essentials" />
+
+    <fragment
+        android:id="@+id/productDetailFragment"
+        android:name="com.darhub.krishikart.ui.view.ProductDetailFragment"
+        android:label="Product Detail"
+        tools:layout="@layout/fragment_product_detail">
+        <argument
+            android:name="productName"
+            app:argType="string" />
+        <argument
+            android:name="productImage"
+            app:argType="integer" />
+        <argument
+            android:name="productPrice"
+            app:argType="string" />
+        <argument
+            android:name="productOldPrice"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_productDetailFragment_to_selectDeliveryAddressFragment"
+            app:destination="@id/selectDeliveryAddressFragment" />
+        <action
+            android:id="@+id/action_productDetailFragment_to_writeReviewFragment"
+            app:destination="@id/writeReviewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/selectDeliveryAddressFragment"
+        android:name="com.darhub.krishikart.ui.view.SelectDeliveryAddressFragment"
+        android:label="Select Delivery Address"
+        tools:layout="@layout/fragment_select_delivery_address">
+        <action
+            android:id="@+id/action_selectDeliveryAddressFragment_to_addAddressFragment"
+            app:destination="@id/addAddressFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/writeReviewFragment"
+        android:name="com.darhub.krishikart.ui.view.WriteReviewFragment"
+        android:label="Write a Review"
+        tools:layout="@layout/fragment_write_review">
+        <argument
+            android:name="productName"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+        <argument
+            android:name="productImage"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/cartBottomSheetFragment"
+        android:name="com.darhub.krishikart.ui.view.CartBottomSheetFragment"
+        android:label="Cart"
+        tools:layout="@layout/layout_cart_bottom_sheet" />
+
+    <dialog
+        android:id="@+id/buyNowBottomSheetFragment"
+        android:name="com.darhub.krishikart.ui.view.BuyNowBottomSheetFragment"
+        android:label="Buy Now"
+        tools:layout="@layout/layout_buy_now_bottom_sheet" />
+
+    <fragment
+        android:id="@+id/wishlistFragment"
+        android:name="com.darhub.krishikart.ui.view.WishlistFragment"
+        android:label="Wishlist"
+        tools:layout="@layout/fragment_wishlist" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.darhub.krishikart.ui.view.NotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/dealOfTheDayFragment"
+        android:name="com.darhub.krishikart.ui.view.DealOfTheDayFragment"
+        android:label="Deal of the Day"
+        tools:layout="@layout/fragment_deal_of_the_day" />
+
+    <fragment
+        android:id="@+id/learnGrowFragment"
+        android:name="com.darhub.krishikart.ui.view.LearnGrowFragment"
+        android:label="Learn &amp; Grow"
+        tools:layout="@layout/fragment_learn_grow">
+        <action
+            android:id="@+id/action_learnGrowFragment_to_courseDetailFragment"
+            app:destination="@id/courseDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/courseDetailFragment"
+        android:name="com.darhub.krishikart.ui.view.CourseDetailFragment"
+        android:label="Course Detail"
+        tools:layout="@layout/fragment_course_detail" />
+
+    <fragment
+        android:id="@+id/bestSellersFragment"
+        android:name="com.darhub.krishikart.ui.view.BestSellersFragment"
+        android:label="Best Sellers"
+        tools:layout="@layout/fragment_best_sellers" />
+
+    <fragment
+        android:id="@+id/comboOffersFragment"
+        android:name="com.darhub.krishikart.ui.view.ComboOffersFragment"
+        android:label="Combo Offers"
+        tools:layout="@layout/fragment_combo_offers" />
+
+    <fragment
+        android:id="@+id/selectCropFragment"
+        android:name="com.darhub.krishikart.ui.view.SelectCropFragment"
+        android:label="Select Your Crop"
+        tools:layout="@layout/fragment_select_crop" />
+
+    <fragment
+        android:id="@+id/cropDetailFragment"
+        android:name="com.darhub.krishikart.ui.view.CropDetailFragment"
+        android:label="Paddy / Rice Details"
+        tools:layout="@layout/fragment_crop_detail" />
+
+    <fragment
+        android:id="@+id/allCropProblemsFragment"
+        android:name="com.darhub.krishikart.ui.view.AllCropProblemsFragment"
+        android:label="All Problems in Paddy / Rice"
+        tools:layout="@layout/fragment_all_crop_problems" />
+
+    <fragment
+        android:id="@+id/problemDetailFragment"
+        android:name="com.darhub.krishikart.ui.view.ProblemDetailFragment"
+        android:label="Rice Armyworm Solutions"
+        tools:layout="@layout/fragment_problem_detail" />
+
+    <fragment
+        android:id="@+id/broadLeavesWeedFragment"
+        android:name="com.darhub.krishikart.ui.view.BroadLeavesWeedFragment"
+        android:label="Broad Leaves Weed Solutions"
+        tools:layout="@layout/fragment_broad_leaves_weed" />
+
+    <fragment
+        android:id="@+id/thripsFragment"
+        android:name="com.darhub.krishikart.ui.view.ThripsFragment"
+        android:label="Thrips Solutions"
+        tools:layout="@layout/fragment_thrips" />
+
+    <fragment
+        android:id="@+id/brownPlantHopperFragment"
+        android:name="com.darhub.krishikart.ui.view.BrownPlantHopperFragment"
+        android:label="Brown Plant Hopper Solutions"
+        tools:layout="@layout/fragment_brown_plant_hopper" />
+
+    <fragment
+        android:id="@+id/riceHispaFragment"
+        android:name="com.darhub.krishikart.ui.view.RiceHispaFragment"
+        android:label="Rice Hispa Solutions"
+        tools:layout="@layout/fragment_rice_hispa" />
+
+    <fragment
+        android:id="@+id/riceStemBorerFragment"
+        android:name="com.darhub.krishikart.ui.view.RiceStemBorerFragment"
+        android:label="Rice Stem Borer Solutions"
+        tools:layout="@layout/fragment_rice_stem_borer" />
+
+    <fragment
+        android:id="@+id/liveChatFragment"
+        android:name="com.darhub.krishikart.ui.view.LiveChatFragment"
+        android:label="Live Chat Support"
+        tools:layout="@layout/fragment_live_chat" />
+
+</navigation>
+

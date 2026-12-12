@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:layout_marginBottom="16dp">
+
+    <RelativeLayout android:layout_width="40dp" android:layout_height="40dp">
+        <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_expert" />
+        <View android:layout_width="12dp" android:layout_height="12dp" android:background="@drawable/bg_online_dot" android:layout_alignParentEnd="true" android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chat_agent_name" android:textStyle="bold" android:textColor="@color/chat_text_dark" android:textSize="12sp" android:layout_marginBottom="4dp"/>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_chat_incoming" android:padding="12dp">
+            <TextView android:id="@+id/tvMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/chat_text_dark" android:textSize="13sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/chat_time_text" android:textSize="10sp" android:layout_marginTop="4dp"/>
+    </LinearLayout>
+</LinearLayout>

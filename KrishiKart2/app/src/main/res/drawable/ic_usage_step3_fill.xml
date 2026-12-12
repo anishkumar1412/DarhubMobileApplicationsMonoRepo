@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#EAF5EE"
+        android:pathData="M32,32m-30,0a30,30 0,1 1,60,0a30,30 0,1 1,-60,0" />
+    <!-- Sprayer Tank Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#222222"
+        android:strokeWidth="2"
+        android:pathData="M22,25c0,-3 2,-5 5,-5h10c3,0 5,2 5,5v18c0,3 -2,5 -5,5h-10c-3,0 -5,-2 -5,-5z" />
+    <!-- Cap -->
+    <path
+        android:fillColor="#006837"
+        android:pathData="M27,17h10v3h-10z" />
+    <!-- Handle / Pipe connection on tank -->
+    <path
+        android:strokeColor="#222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M20,26h-2v16h2" />
+    <path
+        android:strokeColor="#222222"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M44,26h2v16h-2" />
+    <path
+        android:strokeColor="#222222"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M32,17v-2c0,-1 -1,-2 -2,-2h-4" />
+</vector>

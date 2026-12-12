@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#EAF5EE"
+        android:pathData="M32,32m-30,0a30,30 0,1 1,60,0a30,30 0,1 1,-60,0" />
+    <!-- Soil mound -->
+    <path
+        android:fillColor="#A07040"
+        android:pathData="M14,46c5,-2 12,-3 18,-3c6,0 13,1 18,3v3h-36z" />
+    <!-- Seedling Plants -->
+    <path
+        android:fillColor="#008030"
+        android:pathData="M20,44c-2,-3 -1,-6 2,-7c0,3 2,5 -2,7z M20,44c2,-3 1,-6 -2,-7c0,3 -2,5 2,7z" />
+    <path
+        android:fillColor="#008030"
+        android:pathData="M32,43c-2,-3 -1,-6 2,-7c0,3 2,5 -2,7z M32,43c2,-3 1,-6 -2,-7c0,3 -2,5 2,7z" />
+    <path
+        android:fillColor="#008030"
+        android:pathData="M44,44c-2,-3 -1,-6 2,-7c0,3 2,5 -2,7z M44,44c2,-3 1,-6 -2,-7c0,3 -2,5 2,7z" />
+    <!-- Sprayer Wand & Nozzle -->
+    <path
+        android:strokeColor="#333333"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M52,18L42,22" />
+    <!-- Spray Spray/Mist rays -->
+    <path
+        android:strokeColor="#3090E0"
+        android:strokeWidth="1.2"
+        android:pathData="M42,22L20,38 M42,22L26,40 M42,22L32,40 M42,22L38,40" />
+    <path
+        android:fillColor="#3090E0"
+        android:pathData="M25,32a1,1 0,1 1,2,0a1,1 0,1 1,-2,0 M30,30a1,1 0,1 1,2,0a1,1 0,1 1,-2,0 M35,28a1,1 0,1 1,2,0a1,1 0,1 1,-2,0 M22,36a1,1 0,1 1,2,0a1,1 0,1 1,-2,0 M28,36a1,1 0,1 1,2,0a1,1 0,1 1,-2,0 M34,35a1,1 0,1 1,2,0a1,1 0,1 1,-2,0 M40,33a1,1 0,1 1,2,0a1,1 0,1 1,-2,0" />
+</vector>

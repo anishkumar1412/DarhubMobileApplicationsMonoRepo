@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Search Icon -->
+    <ImageView
+        android:id="@+id/btnSearch"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginEnd="10dp"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_search_outline"
+        app:tint="@color/black" />
+
+    <!-- Notification Icon with Badge -->
+    <FrameLayout
+        android:id="@+id/btnNotification"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_marginEnd="10dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="bottom|start"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_notification_outline"
+            app:tint="@color/black" />
+
+        <TextView
+            android:id="@+id/tvNotificationBadge"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/bg_badge"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:ignore="SmallSp"
+            tools:text="2"
+            tools:visibility="visible" />
+    </FrameLayout>
+
+    <!-- Cart Icon with Badge -->
+    <FrameLayout
+        android:id="@+id/btnCart"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_marginEnd="10dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:id="@+id/ivCartIcon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="bottom|start"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_cart"
+            app:tint="@color/black" />
+
+        <TextView
+            android:id="@+id/tvCartBadge"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/bg_badge_green"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:ignore="SmallSp"
+            tools:text="3"
+            tools:visibility="visible" />
+    </FrameLayout>
+
+    <!-- Wishlist Icon with Badge -->
+    <FrameLayout
+        android:id="@+id/btnWishlist"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:id="@+id/ivWishlistIcon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="bottom|start"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_wishlist"
+            app:tint="@color/black" />
+
+        <TextView
+            android:id="@+id/tvWishlistBadge"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/bg_badge_green"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:ignore="SmallSp"
+            tools:text="1"
+            tools:visibility="visible" />
+    </FrameLayout>
+</LinearLayout>

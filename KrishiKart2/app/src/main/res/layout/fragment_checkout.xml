@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light">
+
+    <!-- Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back_arrow"
+            android:contentDescription="@null"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/app_logo"
+            android:contentDescription="@string/app_name"
+            app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <include
+            android:id="@+id/headerActions"
+            layout="@layout/layout_header_actions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Step Indicator -->
+    <LinearLayout
+        android:id="@+id/llSteps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        app:layout_constraintTop_toBottomOf="@id/header">
+
+        <!-- Cart Step -->
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="horizontal">
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_cart_outline" app:tint="@color/text_gray"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/step_cart" android:textSize="10sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/></LinearLayout>
+        <View android:layout_width="20dp" android:layout_height="1dp" android:layout_gravity="center_vertical" android:background="@color/divider_gray"/>
+
+        <!-- Address Step (Active) -->
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:gravity="center" android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="2" android:textColor="@color/primary_green" android:textSize="12sp" android:textStyle="bold" tools:ignore="SmallSp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="@string/step_address" android:textSize="10sp" android:textColor="@color/primary_green" android:textStyle="bold" tools:ignore="SmallSp"/></LinearLayout>
+        <View android:layout_width="20dp" android:layout_height="1dp" android:layout_gravity="center_vertical" android:background="@color/divider_gray"/>
+
+        <!-- Payment Step -->
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="horizontal">
+            <TextView android:layout_width="18dp" android:layout_height="18dp" android:background="@drawable/bg_badge" android:backgroundTint="@color/divider_gray" android:gravity="center" android:text="3" android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold" tools:ignore="SmallSp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/step_payment" android:textSize="10sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/></LinearLayout>
+        <View android:layout_width="20dp" android:layout_height="1dp" android:layout_gravity="center_vertical" android:background="@color/divider_gray"/>
+
+        <!-- Confirm Step -->
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="horizontal">
+            <TextView android:layout_width="18dp" android:layout_height="18dp" android:background="@drawable/bg_badge" android:backgroundTint="@color/divider_gray" android:gravity="center" android:text="4" android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold" tools:ignore="SmallSp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="Confirm" android:textSize="10sp" android:textColor="@color/text_gray" tools:ignore="SmallSp"/></LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:paddingBottom="16dp"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toTopOf="@id/bottomBar"
+        app:layout_constraintTop_toBottomOf="@id/llSteps">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- Secure Checkout Banner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingVertical="12dp">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_secure" app:tint="@color/text_green" /><LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:orientation="vertical"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/secure_checkout" android:textColor="@color/black" android:textStyle="bold" android:textSize="12sp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/data_safe_encrypted" android:textColor="@color/text_gray" android:textSize="10sp" tools:ignore="SmallSp"/></LinearLayout></LinearLayout>
+
+            <!-- Delivery Address Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"><LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="1" android:textColor="@color/primary_green" android:textSize="14sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/delivery_address" android:textColor="@color/black" android:textStyle="bold" android:textSize="14sp"/></LinearLayout></RelativeLayout>
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        app:cardCornerRadius="8dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="@color/primary_green"
+                        app:strokeWidth="1dp">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                            <RadioButton
+                                android:id="@+id/rbDefaultAddress"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="true"
+                                app:buttonTint="@color/text_green"
+                                android:layout_centerVertical="true"/>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_toEndOf="@id/rbDefaultAddress"
+                                android:layout_marginStart="8dp"
+                                android:orientation="vertical"
+                                android:layout_centerVertical="true">
+                                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                                    <TextView android:id="@+id/tvCustomerName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rajendra Das" android:textColor="@color/black" android:textStyle="bold" android:textSize="14sp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_status_pill" android:backgroundTint="#E8F5E9" android:text="DEFAULT" android:textColor="@color/text_green" android:textSize="9sp" android:textStyle="bold" tools:ignore="SmallSp"/>
+                                </LinearLayout>
+                                <TextView android:id="@+id/tvCustomerAddress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Plot No. 1234, Near KIIT University, Patia,\nBhubaneswar, Odisha - 751024\n+91 98765 43210" android:textColor="@color/text_gray" android:textSize="12sp"/>
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/btnEditAddress"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:background="@drawable/bg_button_outlined"
+                                android:paddingHorizontal="12dp"
+                                android:paddingVertical="4dp"
+                                android:text="@string/edit"
+                                android:textColor="@color/black"
+                                android:textSize="11sp"
+                                tools:ignore="SmallSp"/>
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+                    <TextView android:id="@+id/btnAddNewAddress" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="12dp" android:background="@drawable/bg_button_outlined" android:gravity="center" android:text="@string/add_new_address" android:textColor="@color/black" android:textSize="13sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Order Items Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"><LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="2" android:textColor="@color/primary_green" android:textSize="14sp" android:textStyle="bold"/><TextView android:id="@+id/tvOrderItemsTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Order Items (4 items)" android:textColor="@color/black" android:textStyle="bold" android:textSize="14sp"/></LinearLayout><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="@string/edit_cart" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="12sp"/></RelativeLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvCheckoutItems" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:nestedScrollingEnabled="false" tools:listitem="@layout/item_checkout"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Payment Method Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="3" android:textColor="@color/primary_green" android:textSize="14sp" android:textStyle="bold"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/payment_method" android:textColor="@color/black" android:textStyle="bold" android:textSize="14sp"/></LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical">
+                        <!-- UPI -->
+                        <RelativeLayout android:id="@+id/rowUpi" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_cart_success" android:padding="12dp" android:clickable="true" android:focusable="true">
+                            <RadioButton android:id="@+id/rbUpi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" app:buttonTint="@color/text_green" android:clickable="false" android:layout_centerVertical="true"/>
+                            <ImageView android:id="@+id/ivUpiLogo" android:layout_width="35dp" android:layout_height="15dp" android:layout_toEndOf="@id/rbUpi" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_upi" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivUpiLogo" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upi" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upi_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            </LinearLayout>
+                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_greather_than" app:tint="@color/divider_gray" tools:ignore="ContentDescription"/>
+                        </RelativeLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_gray"/>
+
+                        <!-- Card -->
+                        <RelativeLayout android:id="@+id/rowCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:clickable="true" android:focusable="true">
+                            <RadioButton android:id="@+id/rbCard" android:layout_width="wrap_content" android:layout_height="wrap_content" app:buttonTint="@color/text_gray" android:clickable="false" android:layout_centerVertical="true"/>
+                            <ImageView android:id="@+id/ivCardIcon" android:layout_width="22dp" android:layout_height="22dp" android:layout_toEndOf="@id/rbCard" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_credit_card" app:tint="@color/text_gray" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivCardIcon" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/card" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/card_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            </LinearLayout>
+                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_greather_than" app:tint="@color/divider_gray" tools:ignore="ContentDescription"/>
+                        </RelativeLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_gray"/>
+
+                        <!-- Net Banking -->
+                        <RelativeLayout android:id="@+id/rowNetBanking" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:clickable="true" android:focusable="true">
+                            <RadioButton android:id="@+id/rbNetBanking" android:layout_width="wrap_content" android:layout_height="wrap_content" app:buttonTint="@color/text_gray" android:clickable="false" android:layout_centerVertical="true"/>
+                            <ImageView android:id="@+id/ivBankIcon" android:layout_width="22dp" android:layout_height="22dp" android:layout_toEndOf="@id/rbNetBanking" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_account_balance" app:tint="@color/text_gray" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivBankIcon" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/net_banking" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/net_banking_desc_alt" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            </LinearLayout>
+                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_greather_than" app:tint="@color/black" tools:ignore="ContentDescription"/>
+                        </RelativeLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_gray"/>
+
+                        <!-- Wallet -->
+                        <RelativeLayout android:id="@+id/rowWallet" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:clickable="true" android:focusable="true">
+                            <RadioButton android:id="@+id/rbWallet" android:layout_width="wrap_content" android:layout_height="wrap_content" app:buttonTint="@color/text_gray" android:clickable="false" android:layout_centerVertical="true"/>
+                            <ImageView android:id="@+id/ivWalletIcon" android:layout_width="22dp" android:layout_height="22dp" android:layout_toEndOf="@id/rbWallet" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_account_balance_wallet" app:tint="@color/text_gray" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivWalletIcon" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wallet_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            </LinearLayout>
+                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_greather_than" app:tint="@color/divider_gray" tools:ignore="ContentDescription"/>
+                        </RelativeLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_gray"/>
+
+                        <!-- COD -->
+                        <RelativeLayout android:id="@+id/rowCod" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:clickable="true" android:focusable="true">
+                            <RadioButton android:id="@+id/rbCod" android:layout_width="wrap_content" android:layout_height="wrap_content" app:buttonTint="@color/text_gray" android:clickable="false" android:layout_centerVertical="true"/>
+                            <ImageView android:id="@+id/ivCodIcon" android:layout_width="22dp" android:layout_height="22dp" android:layout_toEndOf="@id/rbCod" android:layout_marginStart="8dp" android:layout_centerVertical="true" android:src="@drawable/ic_payments" app:tint="@color/save_green" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/ivCodIcon" android:layout_marginStart="12dp" android:orientation="vertical" android:layout_centerVertical="true">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cod" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cod_desc" android:textColor="@color/text_gray" android:textSize="11sp" tools:ignore="SmallSp"/>
+                            </LinearLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:text="₹60" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Coupon Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coupon_code_q" android:textColor="@color/black" android:textStyle="bold" android:textSize="13sp"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="12dp" android:orientation="horizontal">
+                        <EditText android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_button_outlined" android:hint="@string/coupon_hint" android:paddingHorizontal="12dp" android:textSize="13sp"/><TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="8dp" android:background="@drawable/bg_button_outlined" android:gravity="center" android:paddingHorizontal="16dp" android:text="@string/apply" android:textColor="@color/primary_green" android:textStyle="bold" android:textSize="13sp"/></LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Order Summary Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/order_summary" android:textColor="@color/black" android:textSize="15sp" android:textStyle="bold" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:id="@+id/tvSummaryItemTotalLabel"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Item Total (4 Items)"
+                            android:textColor="@color/text_gray"
+                            android:textSize="13sp" />
+                        <TextView
+                            android:id="@+id/tvSummaryItemTotalValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₹1,460"
+                            android:textColor="@color/black"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/discount_on_products"
+                            android:textColor="@color/text_gray"
+                            android:textSize="13sp" />
+                        <TextView
+                            android:id="@+id/tvSummaryDiscountValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="- ₹204"
+                            android:textColor="@color/text_green"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/delivery_charges"
+                            android:textColor="@color/text_gray"
+                            android:textSize="13sp" />
+                        <TextView
+                            android:id="@+id/tvSummaryDeliveryValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="FREE"
+                            android:textColor="@color/text_green"
+                            android:textStyle="bold"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="12dp" android:background="@color/divider_gray" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/total_amount"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:id="@+id/tvSummaryTotalValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₹220"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <TextView android:id="@+id/tvSummarySaveMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_cart_success" android:drawableStart="@drawable/ic_original" android:drawablePadding="8dp" android:padding="8dp" android:text="You save ₹204 on this order" android:textColor="@color/text_green" android:textSize="12sp" app:drawableTint="@color/text_green" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Trust Markers Block -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/divider_gray"
+                app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                    <!-- FREE Delivery -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingVertical="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_delivery" app:tint="@color/text_green"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FREE Delivery" android:textColor="@color/black" android:textStyle="bold" android:textSize="11sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="On orders above ₹499" android:textColor="@color/text_gray" android:textSize="10sp" tools:ignore="SmallSp"/></LinearLayout></LinearLayout>
+                    <!-- Returns -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingVertical="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_original" app:tint="@color/text_green"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="7 Days Easy Returns" android:textColor="@color/black" android:textStyle="bold" android:textSize="11sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No questions asked" android:textColor="@color/text_gray" android:textSize="10sp" tools:ignore="SmallSp"/></LinearLayout></LinearLayout>
+                    <!-- Secure -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingVertical="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_secure" app:tint="@color/text_green"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Secure Payments" android:textColor="@color/black" android:textStyle="bold" android:textSize="11sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100% safe &amp; trusted" android:textColor="@color/text_gray" android:textSize="10sp" tools:ignore="SmallSp"/></LinearLayout></LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Support Footer (Inside Scrollable UI) -->
+            <include
+                android:id="@+id/llNeedHelp"
+                layout="@layout/layout_help_footer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Bar (Pinned) -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:layout_marginBottom="0dp"
+        android:background="#F9F9F9"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:gravity="center_vertical"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_gravity="center_vertical"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Amount" android:textColor="@color/text_gray" android:textSize="15sp"/><TextView android:id="@+id/tvBottomTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹220" android:textColor="@color/black" android:textStyle="bold" android:textSize="18sp"/><TextView android:id="@+id/tvBottomSave" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="You save ₹24 on this order" android:textColor="@color/text_green" android:textSize="10sp" tools:ignore="SmallSp"/></LinearLayout>
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPlaceOrder"
+                android:layout_width="135dp"
+                android:layout_height="54dp"
+                android:backgroundTint="@color/primary_green"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                android:paddingHorizontal="32dp"
+                android:text="Place Order →"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:cornerRadius="12dp" />
+
+            <ProgressBar
+                android:id="@+id/progressBarPlaceOrder"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center"
+                android:elevation="4dp"
+                android:indeterminateTint="@color/white"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

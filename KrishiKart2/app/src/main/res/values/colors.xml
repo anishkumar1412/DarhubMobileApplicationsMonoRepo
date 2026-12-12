@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_green">#006837</color>
+    <color name="bg_light">#F8F9FA</color>
+    <color name="text_gray">#757575</color>
+    <color name="divider_gray">#E0E0E0</color>
+    <color name="rating_orange">#FF9800</color>
+    <color name="badge_red">#ED1C24</color>
+    <color name="badge_green">#004D40</color>
+    <color name="bg_light_green">#E8F5E9</color>
+    <color name="text_green">#006837</color>
+    <color name="border_gray">#CCCCCC</color>
+    <color name="save_green">#1B5E20</color>
+    <color name="remove_red">#D32F2F</color>
+    <color name="light_gray_bg">#F5F5F5</color>
+    <color name="trust_green">#E8F5E9</color>
+    <color name="invoice_green">#006837</color>
+    <color name="invoice_light_bg">#F9F9F9</color>
+
+    <!-- Notification Colors -->
+    <color name="notification_bg_green">#E8F5E9</color>
+    <color name="notification_text_green">#006837</color>
+    <color name="notification_border_green">#C8E6C9</color>
+
+    <!-- Benefits Colors -->
+    <color name="benefits_dark_green">#0C4520</color>
+    <color name="benefits_card_bg">#F6FAF7</color>
+    <color name="benefits_icon_bg">#E2F2E6</color>
+    <color name="benefits_border_green">#E0EFE5</color>
+    <color name="benefits_subtitle_gray">#555555</color>
+
+
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorHint">#9E9E9E</color>
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="screen_background">#F5F7FA</color>
+    <color name="colorSurface">#F9F9F9</color>
+    <color name="colorPrimary">#006837</color>
+    <color name="colorTrustBadgeBg">#EEF7F0</color>
+    <color name="brand_green_dark">#004D28</color>
+    <color name="bg_light_green_tint">#F1F8E9</color>
+    <color name="bg_screen_light">#F5F5F5</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#757575</color>
+    <color name="brand_green">#006837</color>
+    <color name="border_card_default">#E0E0E0</color>
+    <color name="text_facebook_blue">#1877F2</color>
+    <color name="success_green">#006837</color>
+
+    <!-- Order Status Colors -->
+    <color name="status_shipped_bg">#E8F5E9</color>
+    <color name="status_shipped_text">#006837</color>
+    <color name="status_delivered_bg">#E8F5E9</color>
+    <color name="status_delivered_text">#006837</color>
+    <color name="status_processing_bg">#FFF3E0</color>
+    <color name="status_processing_text">#EF6C00</color>
+    <color name="status_cancelled_bg">#FFEBEE</color>
+    <color name="status_cancelled_text">#C62828</color>
+    <color name="status_topay_bg">#E3F2FD</color>
+    <color name="status_topay_text">#1565C0</color>
+    <color name="status_pending_bg">#FFF3E0</color>
+    <color name="status_pending_text">#EF6C00</color>
+    <color name="timer_bg">#FFF5F2</color>
+    <color name="timer_text">#D32F2F</color>
+    <color name="rating_yellow">#FFC107</color>
+    <color name="bg_banner_delivered">#F1F8E9</color>
+    <color name="bg_banner_cancelled">#FFFFFFFF</color>
+    <color name="bg_summary_delivered">#F5F5F5</color>
+    <color name="bg_coupon_tint">#F5F9F6</color>
+
+    <!-- Notification Specific Colors -->
+    <color name="notif_unread_dot">#006837</color>
+    <color name="notif_shipped_bg">#E8F5E9</color>
+    <color name="notif_shipped_icon">#006837</color>
+    <color name="notif_offer_bg">#FFF3E0</color>
+    <color name="notif_offer_icon">#EF6C00</color>
+    <color name="notif_delivered_bg">#E3F2FD</color>
+    <color name="notif_delivered_icon">#1565C0</color>
+    <color name="notif_price_drop_bg">#F1F8E9</color>
+    <color name="notif_price_drop_icon">#006837</color>
+    <color name="notif_welcome_bg">#FFFDE7</color>
+    <color name="notif_welcome_icon">#FBC02D</color>
+    <color name="notif_out_for_delivery_bg">#F1F8E9</color>
+    <color name="notif_out_for_delivery_icon">#006837</color>
+    <color name="notif_confirmed_bg">#FFF3E0</color>
+    <color name="notif_confirmed_icon">#EF6C00</color>
+    <color name="notif_help_bg">#F8F9F8</color>
+
+    <!-- Offer Specific Colors -->
+    <color name="offer_purple_bg">#F3E5F5</color>
+    <color name="offer_purple_icon">#7B1FA2</color>
+    <color name="offer_blue_bg">#E3F2FD</color>
+    <color name="offer_blue_icon">#1976D2</color>
+    <color name="offer_yellow_bg">#FFF8E1</color>
+    <color name="offer_yellow_icon">#FFA000</color>
+    <color name="offer_pink_bg">#FCE4EC</color>
+    <color name="offer_pink_icon">#C2185B</color>
+    <color name="offer_green_bg">#E8F5E9</color>
+    <color name="offer_green_icon">#006837</color>
+
+    <color name="brand_dark_blue">#0D1B2A</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="icon_tint_gray">#999999</color>
+    <color name="error_red">#F44336</color>
+
+    <!-- Brand Colors -->
+    <color name="brand_green_primary">#006837</color>
+    <color name="brand_green_light">#F0F8F3</color>
+    <color name="brand_green_fade">#E0F2E9</color>
+
+    <!-- Chat Colors -->
+    <color name="chat_incoming_bg">#F2F8F4</color>
+    <color name="chat_outgoing_bg">#006837</color>
+    <color name="chat_text_dark">#1E1E1E</color>
+    <color name="chat_text_light">#FFFFFF</color>
+    <color name="chat_time_text">#757575</color>
+
+    <!-- UI Elements -->
+    <color name="bg_screen_white">#FFFFFF</color>
+    <color name="border_light_gray">#E0E0E0</color>
+    <color name="text_hint_gray">#9E9E9E</color>
+    <color name="main_bg_dark_green">#09351F</color>
+
+    <!-- Bottom Navigation Colors -->
+    <color name="nav_item_unselected">#383742</color>
+    <color name="nav_item_selected_bg">#EFEEF4</color>
+</resources>
