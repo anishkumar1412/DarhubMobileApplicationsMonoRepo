@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/bg_screen_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="@color/white">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="120dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_logo_text"
+                    app:tint="@color/brand_green"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/title_create_account"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:fontFamily="sans-serif-bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/subtitle_join_darhub"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="24dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_shutter"
+                tools:ignore="ContentDescription" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/border_card_default"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_person_filled" app:tint="@color/brand_green"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_personal_info" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:textSize="14sp"/>
+                    </LinearLayout>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/label_full_name" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+                    <EditText android:id="@+id/etFormFullName" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" android:hint="@string/hint_full_name" android:inputType="textPersonName" android:paddingHorizontal="12dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/label_pilot_id_opt" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+                    <EditText android:id="@+id/etFormPilotId" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" android:hint="@string/hint_pilot_id" android:inputType="text" android:paddingHorizontal="12dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/hint_mobile" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:orientation="horizontal">
+                        <TextView android:layout_width="60dp" android:layout_height="match_parent" android:background="@drawable/bg_searched_outlined" android:text="+91 ▼" android:gravity="center" android:textSize="13sp" android:textColor="@color/text_primary"/>
+                        <EditText android:id="@+id/etFormPhone" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@drawable/bg_searched_outlined" android:hint="@string/hint_mobile" android:inputType="phone" android:maxLength="10" android:paddingHorizontal="12dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+                    </LinearLayout>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/email_hint" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+                    <EditText android:id="@+id/etFormEmail" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" android:hint="@string/email_placeholder" android:inputType="textEmailAddress" android:paddingHorizontal="12dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal" android:weightSum="2">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_dob" android:textSize="11sp" android:textColor="@color/text_secondary"/>
+                            <EditText android:id="@+id/etFormDob" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" android:hint="@string/hint_dob" android:focusable="false" android:clickable="true" android:paddingHorizontal="12dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_experience" android:textSize="11sp" android:textColor="@color/text_secondary"/>
+                            <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" android:background="@drawable/bg_searched_outlined">
+                                <AutoCompleteTextView android:id="@+id/spinFormExperience" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingTop="0dp" android:paddingBottom="0dp" android:background="@null" android:hint="@string/hint_experience" android:inputType="none" android:textSize="13sp"/>
+                            </com.google.android.material.textfield.TextInputLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/border_card_default"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_wallet" app:tint="@color/brand_green"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_security_info" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:textSize="14sp"/>
+                    </LinearLayout>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/label_create_password" android:textSize="11sp" android:textColor="@color/text_secondary"/>
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp">
+                        <EditText android:id="@+id/etFormPassword" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_searched_outlined" android:hint="@string/hint_create_password" android:inputType="textPassword" android:paddingStart="12dp" android:paddingEnd="48dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+                        <ImageView android:id="@+id/btnTogglePasswordVisibility" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="end|center_vertical" android:layout_marginEnd="12dp" android:src="@drawable/ic_visibility_off" app:tint="@color/text_secondary" android:clickable="true" android:focusable="true"/>
+                    </FrameLayout>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/hint_confirm_password" android:textSize="11sp" android:textColor="@color/text_secondary"/>
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp">
+                        <EditText android:id="@+id/etFormConfirmPassword" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_searched_outlined" android:hint="@string/hint_confirm_password" android:inputType="textPassword" android:paddingStart="12dp" android:paddingEnd="48dp" android:textSize="13sp" android:textColor="@color/text_primary"/>
+                        <ImageView android:id="@+id/btnToggleConfirmPasswordVisibility" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="end|center_vertical" android:layout_marginEnd="12dp" android:src="@drawable/ic_visibility_off" app:tint="@color/text_secondary" android:clickable="true" android:focusable="true"/>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:background="#F9FAFB"
+                        android:orientation="vertical"
+                        android:padding="12dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/msg_password_must_contain" android:textSize="11sp" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary"/>
+                        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:columnCount="2" android:rowCount="2">
+                            <TextView android:id="@+id/tvRule8Chars" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="○ At least 8 characters" android:textSize="11sp" android:textColor="@color/text_secondary" android:layout_columnWeight="1" android:layout_marginBottom="4dp"/>
+                            <TextView android:id="@+id/tvRuleNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="○ One number" android:textSize="11sp" android:textColor="@color/text_secondary" android:layout_columnWeight="1" android:layout_marginBottom="4dp"/>
+                            <TextView android:id="@+id/tvRuleUpper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="○ One uppercase letter" android:textSize="11sp" android:textColor="@color/text_secondary" android:layout_columnWeight="1"/>
+                            <TextView android:id="@+id/tvRuleSpecial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="○ One special character" android:textSize="11sp" android:textColor="@color/text_secondary" android:layout_columnWeight="1"/>
+                        </GridLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <CheckBox android:id="@+id/cbFormTerms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/msg_agree_terms" android:textSize="12sp" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFormCreateAccount"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="20dp"
+                android:text="@string/status_next"
+                android:textColor="@color/white"
+                android:fontFamily="sans-serif-bold"
+                app:backgroundTint="#4CAF50"
+                app:cornerRadius="8dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/label_or_sign_up_with" android:textAlignment="center" android:textSize="11sp" android:textColor="@color/text_secondary"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="12dp" android:orientation="horizontal" android:weightSum="3">
+                <com.google.android.material.button.MaterialButton style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="@string/social_google" android:textColor="@color/text_primary" android:textSize="12sp" app:strokeColor="@color/border_card_default" app:cornerRadius="8dp"/>
+                <com.google.android.material.button.MaterialButton style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginHorizontal="4dp" android:text="@string/social_apple" android:textColor="@color/text_primary" android:textSize="12sp" app:strokeColor="@color/border_card_default" app:cornerRadius="8dp"/>
+                <com.google.android.material.button.MaterialButton style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="4dp" android:text="@string/social_facebook" android:textColor="@color/text_facebook_blue" android:textSize="12sp" app:strokeColor="@color/border_card_default" app:cornerRadius="8dp"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/btnFormLoginFooter" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:layout_marginBottom="16dp" android:text="@string/login_no_account" android:textAlignment="center" android:textSize="13sp" android:textColor="@color/text_primary"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

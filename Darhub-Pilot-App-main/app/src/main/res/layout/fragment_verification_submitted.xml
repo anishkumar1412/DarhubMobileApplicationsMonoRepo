@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/bg_screen_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Big Success Icon -->
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/ic_check"
+            app:tint="@color/white"
+            android:background="@drawable/bg_step_completed"
+            android:padding="16dp"
+            tools:ignore="ContentDescription"/>
+
+        <!-- Success Headers -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/header_docs_submitted"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif-bold"
+            android:textSize="20sp"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/desc_docs_submitted"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:textAlignment="center"
+            android:lineSpacingExtra="4dp"/>
+
+        <!-- Application Details Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            app:cardBackgroundColor="@color/white"
+            app:strokeColor="@color/border_card_default"
+            app:strokeWidth="1dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/header_application_details"
+                    android:textColor="@color/text_primary"
+                    android:fontFamily="sans-serif-bold"
+                    android:textSize="14sp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/label_application_id"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="#APP-998412"
+                        android:textColor="@color/text_primary"
+                        android:fontFamily="sans-serif-bold"
+                        android:textSize="12sp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/label_submitted_on"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"/>
+                    <TextView
+                        android:id="@+id/tvSubmittedDate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Just Now"
+                        android:textColor="@color/text_primary"
+                        android:fontFamily="sans-serif-bold"
+                        android:textSize="12sp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- What Happens Next Timeline -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/header_what_happens_next"
+                android:textColor="@color/text_primary"
+                android:fontFamily="sans-serif-bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Step 1: Done -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <LinearLayout android:layout_width="24dp" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_horizontal">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/presence_online" app:tint="@color/white" android:background="@drawable/bg_step_completed" android:padding="4dp" tools:ignore="ContentDescription"/>
+                    <View android:layout_width="2dp" android:layout_height="30dp" android:background="@color/stepper_active_green"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="16dp" android:paddingBottom="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timeline_under_review" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:textSize="14sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timeline_under_review_desc" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Step 2: In Progress -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <LinearLayout android:layout_width="24dp" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_horizontal">
+                    <!-- Rotating or distinct icon for "In Progress" -->
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_popup_sync" app:tint="@color/brand_blue_bright" android:background="@drawable/bg_step_completed" android:backgroundTint="@color/bg_light_blue_tint" android:padding="2dp" tools:ignore="ContentDescription"/>
+                    <View android:layout_width="2dp" android:layout_height="30dp" android:background="@color/stepper_inactive_gray"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="16dp" android:paddingBottom="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timeline_verif_progress" android:textColor="@color/brand_blue_bright" android:fontFamily="sans-serif-bold" android:textSize="14sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timeline_verif_progress_desc" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Step 3: Pending -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <LinearLayout android:layout_width="24dp" android:layout_height="match_parent" android:orientation="vertical" android:gravity="top|center_horizontal">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:background="@drawable/bg_step_pending" tools:ignore="ContentDescription"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timeline_acct_approved" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-bold" android:textSize="14sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timeline_acct_approved_desc" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Spacer -->
+        <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:minHeight="32dp"/>
+
+        <!-- Finish / Go to Dashboard Action Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFinishSignup"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_go_dashboard"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif-bold"
+            app:backgroundTint="@color/brand_dark_blue"
+            app:cornerRadius="8dp"/>
+
+        <View android:layout_width="match_parent" android:layout_height="30dp"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

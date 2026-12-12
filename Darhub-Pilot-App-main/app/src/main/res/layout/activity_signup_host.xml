@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_screen_light"
+    android:fitsSystemWindows="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/appBarSignup"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/white"
+        android:elevation="4dp"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btnBackSignup"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/text_primary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvSignupTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_create_account"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/btnSupportSignup"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_dialog_email"
+            app:tint="@color/text_primary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutStepper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="16dp"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="32dp"
+            android:weightSum="3">
+
+            <ImageView android:id="@+id/step1Circle" android:layout_width="24dp" android:layout_height="24dp" android:background="@drawable/bg_step_completed" android:src="@drawable/ic_check" app:tint="@color/white" android:padding="4dp" tools:ignore="ContentDescription"/>
+            <View android:id="@+id/stepLine1" android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="@color/stepper_inactive_gray"/>
+
+            <ImageView android:id="@+id/step2Circle" android:layout_width="24dp" android:layout_height="24dp" android:background="@drawable/bg_step_pending" app:tint="@color/white" android:padding="4dp" tools:ignore="ContentDescription"/>
+            <View android:id="@+id/stepLine2" android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="@color/stepper_inactive_gray"/>
+
+            <ImageView android:id="@+id/step3Circle" android:layout_width="24dp" android:layout_height="24dp" android:background="@drawable/bg_step_pending" app:tint="@color/white" android:padding="4dp" tools:ignore="ContentDescription"/>
+            <View android:id="@+id/stepLine3" android:layout_width="0dp" android:layout_height="2dp" android:layout_weight="1" android:background="@color/stepper_inactive_gray"/>
+
+            <ImageView android:id="@+id/step4Circle" android:layout_width="24dp" android:layout_height="24dp" android:background="@drawable/bg_step_pending" app:tint="@color/white" android:padding="4dp" tools:ignore="ContentDescription"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:paddingHorizontal="12dp"
+            android:weightSum="4">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/step_account_created" android:textAlignment="center" android:textSize="10sp" android:textColor="@color/text_primary"/>
+            <TextView android:id="@+id/tvStep2Label" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/step_documents_upload" android:textAlignment="center" android:textSize="10sp" android:textColor="@color/text_secondary" />
+            <TextView android:id="@+id/tvStep3Label" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/step_bank_verification" android:textAlignment="center" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+            <TextView android:id="@+id/tvStep4Label" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/step_approval" android:textAlignment="center" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentContainerSignup"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

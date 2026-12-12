@@ -1,0 +1,2728 @@
+<resources>
+    <string name="app_name">Darhub Farmer</string>
+
+    <!-- Login Screen Strings -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Log in to access your farm, bookings and account.</string>
+
+    <string name="email_or_mobile_label">Email or Mobile Number</string>
+    <string name="email_or_mobile_hint">Enter email or mobile number</string>
+
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <string name="btn_login">Log In</string>
+    <string name="or_continue_with">or continue with</string>
+
+    <string name="social_google">Google</string>
+    <string name="social_apple">Apple</string>
+    <string name="social_mobile_otp">OTP</string>
+
+    <string name="trust_badge_title">Your data is safe with us</string>
+    <string name="trust_badge_desc">We use secure encryption to protect your personal information.</string>
+
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="error_login_identifier_required">Enter your email or mobile number</string>
+    <string name="error_login_identifier_invalid">Enter a valid email or 10-digit mobile number</string>
+    <string name="error_login_password_required">Enter your password</string>
+
+    <!-- Forgot Password Strings -->
+    <string name="btn_back">Back</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_subtitle">Reset your password to access your account</string>
+
+    <string name="lets_reset_title">Let\'s reset your password</string>
+    <string name="lets_reset_subtitle">Enter your registered email address or mobile number.\nWe\'ll send you a link to reset your password.</string>
+
+
+    <string name="reset_instructions">We will send password reset instructions to this email or mobile number.</string>
+
+    <string name="btn_send_reset_link">Send Reset Link</string>
+    <string name="text_or">or</string>
+    <string name="btn_reset_via_sms">Reset via SMS</string>
+
+
+    <string name="remember_password">Remember your password?</string>
+
+    <!-- Reset via SMS Screen Strings -->
+    <string name="reset_sms_top_title">Reset via SMS</string>
+    <string name="reset_sms_top_subtitle">We\'ll send a verification code to your mobile number</string>
+    <string name="reset_sms_mid_subtitle">Enter your registered mobile number.\nWe\'ll send you a 6-digit verification code\nto reset your password.</string>
+    <string name="mobile_number_label">Mobile Number</string>
+    <string name="country_code_default">+91</string>
+    <string name="mobile_number_hint">Enter your mobile number</string>
+    <string name="sms_code_notice">We will send a 6-digit code to this number</string>
+    <string name="btn_send_code">Send Code</string>
+    <string name="btn_reset_via_email_instead">Reset via Email Instead</string>
+
+    <!-- Verify OTP Screen Strings -->
+    <string name="verify_otp_top_title">Verify OTP</string>
+    <string name="verify_otp_top_subtitle">Enter the 6-digit code sent to your mobile number</string>
+    <string name="we_sent_code">We\'ve sent you a code</string>
+    <string name="code_sent_to">A 6-digit verification code has been sent to\n%1$s</string>
+
+    <string name="enter_6_digit_code">Enter 6-digit code</string>
+    <string name="didnt_receive_code">Didn\'t receive the code?</string>
+    <string name="resend_code_timer">Resend Code (%1$s)</string>
+    <string name="resend_code">Resend Code</string>
+
+    <string name="security_badge_title">For your security</string>
+    <string name="security_badge_desc">Do not share this code with anyone.</string>
+
+    <string name="btn_verify_continue">Verify &amp; Continue</string>
+    <string name="btn_change_mobile_number">Change Mobile Number</string>
+
+    <string name="help_msg_title">Didn\'t receive the code?</string>
+    <string name="help_msg_desc">Check your messages, spam folder, or\nrequest a new code.</string>
+    <string name="need_help">Need Help?</string>
+    <string name="content_otp_description">OTP digits</string>
+
+    <string name="reset_password_top_title">Reset Password</string>
+    <string name="reset_password_top_subtitle">Create a new password for your account</string>
+
+    <string name="create_new_password_title">Create New Password</string>
+    <string name="create_new_password_subtitle">Your new password must be different from\nyour previous password.</string>
+
+    <string name="new_password_label">New Password</string>
+    <string name="new_password_hint">Enter new password</string>
+
+    <string name="rule_8_chars">At least 8 characters long</string>
+    <string name="rule_uppercase">One uppercase letter (A-Z)</string>
+    <string name="rule_lowercase">One lowercase letter (a-z)</string>
+    <string name="rule_number">One number (0-9)</string>
+    <string name="rule_special">One special character (!@#$%^&amp;*)</string>
+
+    <string name="confirm_new_password_label">Confirm New Password</string>
+    <string name="confirm_new_password_hint">Confirm new password</string>
+
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="password_requirements">Your password must contain:</string>
+    <string name="password_req_1">○ At least 8 characters</string>
+    <string name="password_req_2">○ One number</string>
+    <string name="password_req_3">○ One uppercase letter</string>
+    <string name="password_req_4">○ One special character</string>
+
+    <string name="keep_account_safe_title">Keep your account safe</string>
+    <string name="keep_account_safe_desc">Choose a strong password that you don\'t use\non other websites.</string>
+
+    <!-- Password Reset Success Screen -->
+    <string name="password_reset_success_title">Password Reset Successful!</string>
+    <string name="password_reset_success_desc">Your password has been reset successfully.\nYou can now log in to your account\nusing your new password.</string>
+
+    <string name="info_secure_title">Your account is secure</string>
+    <string name="info_secure_desc">Your password has been updated successfully.</string>
+
+    <string name="info_keep_safe_title">Keep your password safe</string>
+    <string name="info_keep_safe_desc">For your security, avoid sharing your password\nwith anyone.</string>
+
+    <string name="info_can_login_title">You can now login</string>
+    <string name="info_can_login_desc">Login with your new password to access\nyour account.</string>
+
+    <string name="btn_go_to_login">Go to Login</string>
+    <string name="btn_need_help">Need Help?</string>
+
+    <string name="default_location">Pending Location</string>
+    <string name="default_user_name">Farmer</string>
+    <string name="unknown_number">Unknown Number</string>
+    <string name="splash_tagline">Smart Drone Technology</string>
+
+    <!-- ============================================== -->
+    <!-- SIGN UP / CREATE ACCOUNT SCREEN                -->
+    <!-- ============================================== -->
+
+    <!-- Header -->
+    <string name="title_create_account">Create your account</string>
+    <string name="subtitle_join_darhub">Join us today! It\'s quick and easy.</string>
+
+    <!-- Personal Information Card -->
+    <string name="header_personal_info">Personal Information</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Enter your full name</string>
+    <string name="label_farmer_id_opt">Farmer ID / KCC No. (Optional)</string>
+    <string name="hint_farmer_id">Enter Farmer ID / KCC No.</string>
+    <string name="hint_mobile">Enter your mobile number</string>
+    <string name="email_hint">Email Address (Optional)</string>
+    <string name="email_placeholder">Enter your email address</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="hint_dob">DD/MM/YYYY</string>
+    <string name="label_farming_experience">Farming Experience</string>
+    <string name="hint_farming_experience">Select experience</string>
+
+    <!--OTP Verification -->
+    <string name="action_send_otp_both">Send OTP to Both</string>
+    <string name="msg_send_otp_desc">We will send OTP to your email and mobile number</string>
+    <string name="msg_enter_6_digit_otp">Enter the 6-digit OTP sent to your email and mobile number</string>
+    <string name="label_email_otp">Email OTP</string>
+    <string name="label_mobile_otp">Mobile OTP</string>
+    <string name="msg_resend_otp_timer">Resend OTP in 00:25</string>
+    <string name="action_verify_otp">Verify OTP</string>
+    <string name="msg_email_verified_after">Email will be verified after OTP verification</string>
+    <string name="msg_mobile_verified_after">Mobile will be verified after OTP verification</string>
+    <string name="msg_both_verified_success">Both Email &amp; Mobile will be verified after successful OTP verification</string>
+
+    <!-- Address Details Card -->
+    <string name="header_address_details">Address Details</string>
+    <string name="label_country">Country</string>
+    <string name="hint_select_country">India</string>
+    <string name="label_state">State</string>
+    <string name="hint_select_state">Select state</string>
+    <string name="label_district">District</string>
+    <string name="hint_select_district">Select district</string>
+    <string name="label_block">Block / Taluka</string>
+    <string name="hint_select_block">Select block</string>
+    <string name="label_panchayat">Panchayat / Village</string>
+    <string name="hint_select_panchayat">Select village</string>
+    <string name="hint_pincode">6-digit pincode</string>
+    <string name="msg_locations_loading">Loading locations…</string>
+    <string name="msg_pick_state">Please select your state.</string>
+    <string name="msg_pick_district">Please select your district.</string>
+    <string name="msg_pick_block">Please select your block / taluka.</string>
+    <string name="msg_pick_panchayat">Please select your village.</string>
+    <string name="msg_creating_booking">Creating your booking…</string>
+    <string name="msg_confirming_booking">Confirming…</string>
+    <string name="msg_loading_crops">Loading crops…</string>
+    <string name="msg_crops_failed_retry">Could not load the crops. Tap to try again.</string>
+    <string name="msg_logging_in">Logging in…</string>
+    <string name="msg_locations_failed">Could not load the list of locations. Check your connection and try again.</string>
+    <string name="msg_select_location">Please select your state, district, block and panchayat.</string>
+    <string name="msg_invalid_pincode">Enter a valid 6-digit pincode.</string>
+    <string name="msg_address_line_required">Please enter your address line 1.</string>
+    <string name="msg_verify_to_continue">Please verify the OTP first.</string>
+    <string name="msg_email_otp_only">Mobile OTP by SMS is not available right now. Verify with the email OTP only.</string>
+
+    <!-- Security Info Card -->
+    <string name="header_security_info">Security Setup</string>
+    <string name="label_create_password">Create a Password</string>
+    <string name="hint_create_password">Create a password</string>
+    <string name="hint_confirm_password">Confirm your password</string>
+
+    <!-- Password Rules -->
+    <string name="msg_password_must_contain">Your password must contain:</string>
+
+
+    <!-- Footer Actions -->
+    <string name="msg_agree_terms">I agree to the Terms of Service and Privacy Policy</string>
+    <string name="label_or_sign_up_with">or continue with</string>
+    <string name="social_facebook">Facebook</string>
+    <string name="login_no_account">Already have an account? Login</string>
+
+    <string-array name="array_countries">
+        <item>India</item>
+    </string-array>
+
+    <string-array name="array_states">
+        <item>Maharashtra</item>
+        <item>Karnataka</item>
+        <item>Telangana</item>
+    </string-array>
+
+    <string-array name="array_districts">
+        <item>Chhatrapati Sambhajinagar</item>
+        <item>Beed</item>
+        <item>Pune</item>
+    </string-array>
+
+    <string-array name="array_blocks">
+        <item>Georai</item>
+        <item>Haveli</item>
+    </string-array>
+
+    <string-array name="array_panchayats">
+        <item>Panchayat A</item>
+        <item>Panchayat B</item>
+    </string-array>
+
+    <!-- Bottom Nav Bar -->
+    <string name="home_title">Home</string>
+    <string name="bookings_title">Book</string>
+    <string name="orders_title">Orders</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="profile_title">Profile</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Booking Stepper -->
+    <string name="step_1_label">Farm &amp; Area</string>
+    <string name="step_2_label">Crop, Date &amp; Time</string>
+    <string name="step_3_label">Review &amp; Confirm</string>
+    <string name="step_4_label">Confirmed</string>
+
+
+    <string name="step_1_number">1</string>
+    <string name="step_2_number">2</string>
+    <string name="step_3_number">3</string>
+    <string name="step_4_number">4</string>
+
+    <!-- Book Fragment Step 1 -->
+    <string name="title_for_book_top_bar">Book Drone Spraying</string>
+    <string name="title_where_is_farm">Where is your farm?</string>
+    <string name="subtitle_select_add_farm">Select or add your farm location</string>
+
+    <string name="title_use_location">Use My Location</string>
+    <string name="subtitle_detect_location">Detect my farm location</string>
+
+    <string name="title_saved_farms">My Saved Farms</string>
+    <string name="subtitle_select_saved">Select from my saved farms</string>
+
+    <string name="text_or_divider">OR</string>
+
+    <string name="header_farm_basic_info">Farm Basic Information</string>
+    <string name="label_farm_name_opt">Farm Name (Optional)</string>
+    <string name="hint_farm_name">e.g., Jirina Rice Field</string>
+    <string name="char_count_zero_fifty">0/50</string>
+
+    <string name="label_state_req">State *</string>
+    <string name="label_district_req">District *</string>
+    <string name="label_block_req">Block *</string>
+    <string name="label_panchayat_req">Gram Panchayat</string>
+    <string name="label_village_req">Village *</string>
+
+    <string name="label_farm_area_req">Farm Area (Acre) *</string>
+    <string name="unit_acre">Acre</string>
+
+    <string name="header_booking_summary">Booking Summary (From Step 1)</string>
+    <string name="label_summary_crop">Crop</string>
+    <string name="label_summary_date">Date</string>
+    <string name="label_summary_time">Time Slot</string>
+    <string name="label_summary_cost">Estimated Cost</string>
+
+
+    <string name="trust_safe_secure" formatted="false">100% Safe\n&amp; Secure</string>
+    <string name="trust_no_advance">No Advance\nPayment</string>
+    <string name="trust_support">24/7 Support\nAvailable</string>
+    <string name="trust_farmers">Trusted by\n10,000+ Farmers</string>
+    <string name="btn_next_crop_date_time">Next: Crop, Date &amp; Time</string>
+    <string name="char_count_format">%1$d/%2$d</string>
+
+    <!-- Book Fragment Step 2 -->
+    <string name="step_indicator_2_of_4">Step 2 of 4</string>
+    <string name="title_what_sprayed">What do you want sprayed?</string>
+    <string name="subtitle_select_crop_date_time">Select crop, date and time</string>
+
+    <string name="header_select_crop">1. Select Crop</string>
+    <string name="desc_select_crop">Choose the crop you want to spray</string>
+    <string name="crop_rice">Rice</string>
+    <string name="crop_sugarcane">Sugarcane</string>
+    <string name="crop_cotton">Cotton</string>
+    <string name="crop_corn">Corn</string>
+    <string name="crop_groundnut">Groundnut</string>
+    <string name="rate_per_acre">₹%1$d / Acre</string>
+
+    <string name="header_pick_date">2. Pick Spraying Date</string>
+    <string name="desc_pick_date">Select the date you want the service</string>
+
+    <string name="header_select_time">3. Select Time Slot</string>
+    <string name="desc_select_time">Choose the time slot for spraying</string>
+    <string name="msg_same_day_closed">Same-day booking closes at %1$s. Earliest available date is tomorrow.</string>
+    <string name="time_slot_early">Early Morning</string>
+    <string name="time_desc_early">06:00 AM - 09:00 AM</string>
+    <string name="time_slot_morning">Morning</string>
+    <string name="time_desc_morning">09:00 AM - 12:00 PM</string>
+    <string name="time_slot_afternoon">Afternoon</string>
+    <string name="time_desc_afternoon">03:00 PM - 06:00 PM</string>
+
+    <string name="header_cost_calculator">Live Cost Calculator</string>
+    <string name="desc_cost_calculator">Price may vary based on location and service</string>
+    <string name="label_calc_area">Selected Area</string>
+    <string name="label_calc_rate">Rate (%1$s)</string>
+    <string name="label_calc_total">Total Cost</string>
+    <string name="format_calc_area">%1$s Acre</string>
+    <string name="format_calc_currency">₹%1$s</string>
+
+    <string name="btn_next_review_confirm">Next: Review &amp; Confirm</string>
+
+    <!-- Book Drone Spraying: Step 3 (Review & Confirm) -->
+    <string name="step_indicator_3_of_4">Step 3 of 4</string>
+    <string name="title_review_confirm">Review &amp; Confirm</string>
+    <string name="subtitle_verify_details">Please verify your booking details before confirming.</string>
+
+    <!-- Card Headers -->
+    <string name="header_crop_info">Crop Information</string>
+    <string name="header_farm_location">Farm Location</string>
+    <string name="header_schedule">Schedule</string>
+    <string name="header_cost_summary">Cost Summary</string>
+
+    <!-- Key-Value Labels -->
+    <string name="label_crop">Crop</string>
+    <string name="label_rate">Rate</string>
+    <string name="label_farm_area">Farm Area</string>
+    <string name="label_farm_name">Farm Name</string>
+    <string name="label_village">Village</string>
+    <string name="label_gram_panchayat">Gram Panchayat</string>
+    <string name="label_date">Date</string>
+    <string name="label_time_slot">Time Slot</string>
+    <string name="label_time">Time</string>
+
+    <!-- Cost Summary Labels -->
+    <string name="label_service_cost">Service Cost</string>
+    <string name="label_booking_fee">Booking Fee</string>
+    <string name="label_gst">GST</string>
+    <string name="msg_price_loading">Getting the price… please wait a moment.</string>
+    <string name="value_included">Included</string>
+    <string name="label_total_payable">Total Payable</string>
+
+    <!-- Banners & Features -->
+    <string name="msg_pilot_assignment">A pilot will be assigned by our team\nafter you confirm the booking.</string>
+    <string name="feature_no_advance">No Advance\nPayment</string>
+    <string name="feature_pay_after">Pay After\nService</string>
+    <string name="feature_gps_verified">GPS Verified\nLocation</string>
+    <string name="feature_customer_support">Customer\nSupport</string>
+
+    <!-- Checkboxes -->
+    <string name="check_confirm_details">I confirm that the farm details are correct.</string>
+    <string name="check_terms_conditions"><![CDATA[I agree to the <font color="#0A7C38">Terms & Conditions</font>.]]></string>
+
+    <!-- Buttons -->
+    <string name="btn_edit_booking">Edit Booking</string>
+    <string name="btn_confirm_booking">Confirm Booking</string>
+
+    <!-- Custom Dialog for Confirm Booking -->
+    <string name="dialog_title_confirming">Confirming Your Booking</string>
+    <string name="dialog_desc_confirming">Please wait while we confirm your booking...</string>
+
+    <!-- Book Drone Spraying: Step 4 (Booking Confirmed) -->
+    <string name="title_booking_confirmed">Booking Confirmed!</string>
+    <string name="subtitle_booking_success">Your drone spraying booking has been\nconfirmed successfully.</string>
+
+    <string name="label_booking_id">Booking ID</string>
+    <string name="msg_booking_id_copied">Booking ID copied to clipboard</string>
+
+    <string name="title_whats_next">What\'s Next?</string>
+    <string name="next_step_1">✓ You will get an SMS update on your registered mobile number</string>
+    <string name="next_step_2">✓ Booking details will be sent to your email</string>
+    <string name="next_step_3">✓ Pilot will be assigned for your service</string>
+    <string name="next_step_4">✓ Our team will contact you before the spraying time</string>
+
+    <string name="title_booking_details">Booking Details</string>
+    <string name="label_total_cost">Total Cost</string>
+
+    <string name="action_view_bookings">View My Bookings</string>
+    <string name="action_share_booking">Share Booking</string>
+    <string name="action_back_home">Back to Home</string>
+
+    <!-- My Saved Farms -->
+    <string name="title_my_saved_farms">My Saved Farms</string>
+    <string name="subtitle_select_saved_farm">Select a farm for drone spraying</string>
+    <string name="title_add_new_farm">Add New Farm</string>
+    <string name="subtitle_add_new_farm">Enter your farm details once. Use it for future bookings.</string>
+
+    <string name="header_saved_farms_count">Saved Farms (%1$d)</string>
+    <string name="header_quick_actions">Quick Actions</string>
+    <string name="action_add_new_farm">Add New Farm</string>
+    <string name="action_use_current_location">Use Current Location</string>
+
+    <string name="label_farm_name_optional">Farm Name (Optional)</string>
+    <string name="hint_enter_farm_name">e.g. My Rice Farm</string>
+    <string name="label_last_used">Last Used: %1$s</string>
+    <string name="label_selected">Selected ✓</string>
+
+    <string name="title_preview">Preview</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save_farm">Save Farm</string>
+    <string name="action_continue">Continue</string>
+    <string name="msg_farm_added_success">Farm added successfully!</string>
+
+    <string name="header_farm_information">Farm Information</string>
+    <string name="header_location_details">Location Details</string>
+    <string name="header_location_options">Location Options</string>
+
+    <string name="action_select_map">Select on Map</string>
+    <string name="action_speak_details">Speak Farm\nDetails</string>
+    <string name="check_save_future">Save this farm for future bookings</string>
+    <string name="label_preview_area">Area</string>
+    <string name="label_preview_location">Location</string>
+    <string name="label_preview_name">Farm Name</string>
+
+    <string name="hint_search_farm">Search farm name, village or area...</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_sort_recent">Recently Used</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="label_selected_farm_summary">Selected Farm</string>
+
+    <!-- Agricultural Area Units -->
+    <string-array name="array_area_units">
+        <item>Acre</item>
+        <item>Hectare</item>
+        <item>Bigha</item>
+        <item>Guntha</item>
+        <item>Sq. Meter</item>
+    </string-array>
+
+    <!-- Farm Saved Succesfully -->
+    <string name="title_farm_added_success">Farm Added Successfully!</string>
+    <string name="subtitle_farm_added">Your farm has been saved and\nselected for this booking.</string>
+    <string name="badge_newly_added">Newly Added</string>
+
+    <string name="check_saved_future">Farm saved for future bookings</string>
+    <string name="check_added_list">Added to your saved farms</string>
+    <string name="check_selected_current">Selected for current booking</string>
+
+    <string name="action_add_another_farm">+ Add Another Farm</string>
+    <string name="action_continue_booking">Continue Booking</string>
+
+    <!-- Dialog Cancel Add Farm -->
+    <string name="dialog_title_discard">Discard changes?</string>
+    <string name="dialog_desc_discard">If you cancel now, the farm details you entered will be lost.</string>
+    <string name="action_stay_here">Stay Here</string>
+    <string name="action_yes_cancel">Yes, Cancel</string>
+
+    <string name="dialog_title_cancelling">Cancelling...</string>
+    <string name="dialog_desc_cancelling">Please wait while we discard your changes.</string>
+
+    <string name="title_cancelled">Cancelled</string>
+    <string name="subtitle_cancelled">No changes were saved.</string>
+    <string name="info_continue_booking">You can continue booking\nanytime.</string>
+
+    <!-- Orders Fragment Screen -->
+    <string name="title_my_bookings">My Bookings</string>
+    <string name="subtitle_my_bookings">View and manage all your bookings</string>
+
+    <string name="action_search_orders">Search</string>
+    <string name="action_filter_orders">Filter</string>
+
+    <!-- Order Tabs -->
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_ongoing">Ongoing</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_cancelled">Cancelled</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_all">All</string>
+
+    <!-- Upcoming Card Specifics -->
+    <string name="badge_upcoming">Upcoming</string>
+    <string name="status_confirmed">Confirmed</string>
+    <string name="label_total_amount">Total Amount</string>
+    <string name="label_paid_online">Paid Online</string>
+    <string name="label_payment">Payment</string>
+    <string name="status_paid">Paid</string>
+    <string name="action_view_details">View Details \></string>
+    <string name="action_reschedule">Reschedule</string>
+
+    <!-- Placeholder Strings for Card UI (To be replaced dynamically in Kotlin) -->
+    <string name="placeholder_pilot_name">Pilot: %s</string>
+    <string name="placeholder_drone_name">Drone: %s</string>
+
+    <string name="desc_support_team">Our support team is here to help you.</string>
+    <string name="action_call_support">Call Support</string>
+    <string name="action_chat_support">Chat Support</string>
+
+    <!-- Upcoming Order Details Page -->
+    <string name="subtitle_booking_details">View complete details of your booking</string>
+    <string name="action_support">Support</string>
+
+    <string name="status_booking_confirmed">Confirmed</string>
+    <string name="desc_booking_confirmed">Your booking is confirmed</string>
+    <string name="header_pilot_details">Pilot Details</string>
+    <string name="format_ratings">%1$s (%2$s Ratings)</string>
+    <string name="format_experience">%1$s+ Years Experience</string>
+    <string name="action_call_pilot">Call Pilot</string>
+    <string name="action_chat">Chat</string>
+
+    <string name="header_live_tracking">Live Tracking</string>
+    <string name="format_eta">ETA: %1$s mins</string>
+    <string name="label_pilot_location">Pilot Location</string>
+    <string name="format_distance">%1$s km away</string>
+    <string name="desc_on_the_way">On the way to field</string>
+
+    <string name="header_service_timeline">Service Timeline</string>
+    <string name="timeline_booking_confirmed">Booking Confirmed</string>
+    <string name="timeline_pilot_assigned">Pilot Assigned</string>
+    <string name="timeline_pilot_on_way">Pilot On The Way</string>
+    <string name="timeline_spraying_started">Spraying Started</string>
+    <string name="timeline_service_completed">Service Completed</string>
+    <string name="label_current_step">Current Step</string>
+    <string name="status_yet_to_start">Yet to start</string>
+
+    <string name="header_payment_details">Payment Details</string>
+    <string name="label_service_amount">Service Amount</string>
+    <string name="label_payment_method">Payment Method</string>
+    <string name="label_invoice_status">Invoice Status</string>
+    <string name="action_view_price_breakdown">View Price Breakdown</string>
+    <string name="action_download_invoice">Download Invoice</string>
+
+    <string name="action_cancel_booking">Cancel Booking</string>
+    <string name="msg_notify_before_start">We\'ll notify you before the pilot starts the service.</string>
+
+    <string name="dummy_date_confirmed">20 May 2026, 11:20 AM</string>
+    <string name="dummy_date_assigned">20 May 2026, 11:30 AM</string>
+    <string name="dummy_date_on_way">22 May 2026, 07:55 AM</string>
+
+    <!-- Reschedule Booking Screen -->
+    <string name="title_reschedule_booking">Reschedule Booking</string>
+    <string name="subtitle_reschedule_booking">Choose a new date and time for your service</string>
+
+    <string name="header_step_select_date">1. Select New Date</string>
+    <string name="header_step_select_time">2. Select New Time</string>
+    <string name="subtitle_all_times_local">All times are local</string>
+
+    <string name="policy_reschedule_title">Reschedule Policy</string>
+    <string name="policy_reschedule_1">✓ You can reschedule your booking up to 24 hours before the scheduled time for free.</string>
+    <string name="policy_reschedule_2">✓ If you reschedule within 24 hours, a late fee may apply.</string>
+
+    <string name="label_current_booking">Current Booking</string>
+    <string name="label_rescheduled_to">Rescheduled To</string>
+    <string name="value_not_selected">Not Selected</string>
+    <string name="action_confirm_reschedule">Confirm Reschedule</string>
+
+    <!-- Reschedule Confirmed Screen -->
+    <string name="title_reschedule_confirmed">Reschedule Confirmed!</string>
+    <string name="msg_reschedule_success">Your booking has been successfully rescheduled.</string>
+
+    <string name="label_previous_schedule">Previous Schedule</string>
+    <string name="label_new_schedule">New Schedule</string>
+
+    <string name="msg_whats_next">We\'ll notify the pilot and you will receive an updated confirmation shortly.</string>
+
+    <string name="action_view_updated_booking">View Updated Booking</string>
+    <string name="action_back_to_bookings">Back to My Bookings</string>
+
+    <!-- Order Ongoing Tab -->
+    <string name="badge_ongoing">Ongoing</string>
+    <string name="label_est_completion">Est. Completion</string>
+    <string name="format_mins">%1$s mins</string>
+    <string name="label_progress">Progress</string>
+    <string name="format_percentage">%1$s%%</string>
+
+    <string name="status_spraying_progress">Spraying in Progress</string>
+    <string name="desc_spraying_progress">Spraying in progress. Please wait...</string>
+
+    <string name="status_pilot_on_field">Pilot On Field</string>
+    <string name="desc_pilot_on_field">Pilot on field. Starting soon...</string>
+
+    <string name="action_live_tracking">Live Tracking</string>
+    <string name="msg_past_date_error">Past date selected. Please select an upcoming date.</string>
+
+    <!-- Ongoing Live Tracking Screen -->
+    <string name="title_live_tracking">Live Tracking</string>
+    <string name="subtitle_live_tracking">Track your service in real time</string>
+    <string name="action_help">Help</string>
+
+    <string name="label_drone_location">Drone Location</string>
+    <string name="value_distance_away">%1$s m away\nfrom field</string>
+    <string name="label_speed">Speed</string>
+    <string name="value_speed">%1$s km/h</string>
+
+    <string name="label_area_completed">Area Completed</string>
+    <string name="value_area_completed">%1$s / %2$s Acres</string>
+    <string name="label_spray_coverage">Spray Coverage</string>
+    <string name="label_remaining_area">Remaining Area</string>
+    <string name="value_remaining_area_acres">%1$s Acres</string>
+
+    <string name="timeline_pilot_reached">Pilot Reached</string>
+    <string name="timeline_finalizing">Finalizing</string>
+    <string name="msg_safety_warning">Spraying in progress. Please avoid entering the field for safety.</string>
+
+    <string name="action_zoom_in">+</string>
+    <string name="action_zoom_out">-</string>
+    <string name="label_pilot_prefix">Pilot: </string>
+
+    <!-- ============================================== -->
+    <!-- ONGOING ORDER DETAILS SCREEN                   -->
+    <!-- ============================================== -->
+    <string name="status_title_progress">Spraying In Progress</string>
+    <string name="status_subtitle_progress">Your service is currently in progress</string>
+
+    <string name="label_area">Area</string>
+    <string name="value_acres_simple">%1$s Acres</string>
+    <string name="label_completed_area">Completed Area</string>
+    <string name="label_altitude">Altitude</string>
+    <string name="value_altitude">%1$s m</string>
+    <string name="label_last_updated">Last updated: %1$s</string>
+
+    <string name="title_service_timeline">Service Timeline</string>
+    <string name="action_view_all_updates">View All Updates ></string>
+    <string name="badge_current_step">Current Step</string>
+    <string name="timeline_remaining_work">Remaining Work</string>
+
+    <string name="title_payment_summary">Payment Summary</string>
+    <string name="label_payment_status">Payment Status</string>
+    <string name="value_paid_online">Paid Online</string>
+    <string name="action_emergency_support">Emergency Support</string>
+
+    <string name="format_field_location">%1$s • %2$s Acres</string>
+    <string name="format_date_time_bullet">%1$s • %2$s</string>
+    <string name="format_date_time_comma">%1$s, %2$s</string>
+
+    <string name="format_distance_start">%1$s m away\nfrom start point</string>
+    <string name="format_speed">%1$s km/h</string>
+    <string name="format_rupee">₹%1$s</string>
+
+    <!-- ============================================== -->
+    <!-- Completed ORDER SCREEN                   -->
+    <!-- ============================================== -->
+
+    <string name="badge_completed">Completed</string>
+    <string name="format_completed_on">Completed on %1$s</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_via_method">via %1$s</string>
+
+    <!-- ============================================== -->
+    <!-- COMPLETED ORDER DETAILS SCREEN                 -->
+    <!-- ============================================== -->
+    <string name="status_title_completed">Service Completed</string>
+    <string name="status_subtitle_completed">This booking has been successfully completed.</string>
+
+    <string name="action_download_report">Download Report</string>
+    <string name="action_view_invoice">View Invoice</string>
+    <string name="action_book_again">Book Again</string>
+
+    <string name="header_service_summary">Service Summary</string>
+    <string name="label_area_covered">Area Covered</string>
+    <string name="label_start_time">Start Time</string>
+    <string name="label_end_time">End Time</string>
+
+    <string name="header_before_after">Before &amp; After</string>
+    <string name="label_before_spraying">Before Spraying</string>
+    <string name="label_after_spraying">After Spraying</string>
+
+    <string name="header_fertilizer_usage">Fertilizer &amp; Pesticide Usage</string>
+    <string name="table_type">Type</string>
+    <string name="table_product">Product Name</string>
+    <string name="table_qty_acre">Quantity / Acre</string>
+    <string name="table_total_qty">Total Quantity</string>
+    <string name="table_unit">Unit</string>
+    <string name="table_bottles">Bottles Used</string>
+    <string name="table_tank_mix">Tank Mix</string>
+    <string name="msg_tank_mix_note">All products are mixed in drone tank and applied uniformly.</string>
+
+    <string name="badge_fertilizer">Fertilizer</string>
+    <string name="badge_pesticide">Pesticide</string>
+
+    <string name="header_daily_track">Daily Operation &amp; Track Record</string>
+    <string name="label_all_records">All Records</string>
+    <string name="table_date">Date</string>
+    <string name="table_crop">Crop</string>
+    <string name="table_acres_covered">Acres\nCovered</string>
+    <string name="table_fert_used">Fertilizer Used (Qty)</string>
+    <string name="table_pest_used">Pesticide Used (Qty)</string>
+    <string name="table_water_used">Water Used\n(Liters)</string>
+    <string name="table_tank_refill">Tank\nRefill</string>
+    <string name="table_payment">Payment\n(₹)</string>
+    <string name="table_status">Status</string>
+
+    <string name="label_total_acres">Total Acres</string>
+    <string name="label_total_fert">Total Fertilizer Used</string>
+    <string name="label_total_pest">Total Pesticide Used</string>
+    <string name="label_total_water">Total Water Used</string>
+    <string name="label_total_payment">Total Payment</string>
+
+    <string name="header_feedback">Great Job!</string>
+    <string name="desc_feedback">Your field has been sprayed successfully.</string>
+    <string name="msg_thank_you">Thank you for choosing our service.</string>
+
+    <string name="header_need_help">Need Help?</string>
+    <string name="desc_need_help">Our support team is here to help you.</string>
+
+    <string name="format_liters">%1$s L</string>
+    <string name="format_kg_ltr">%1$s Kg/Ltr</string>
+    <string name="format_kg">%1$s Kg</string>
+
+    <!-- Timeline Additions -->
+    <string name="timeline_pilot_reached_field">Pilot Reached at Field</string>
+    <string name="timeline_spraying_completed">Spraying Completed</string>
+
+    <!-- Pilot Details Additions -->
+    <string name="header_pilot_details_card">Pilot Details</string>
+    <string name="format_years_experience">%1$s+ Years Experience</string>
+
+    <!-- Invoice -->
+    <string name="title_invoice">Invoice</string>
+    <string name="subtitle_invoice">Download and share your invoice</string>
+    <string name="action_share">Share</string>
+
+    <string name="company_name">Darhub</string>
+    <string name="company_tagline">Smart Farming. Better Tomorrow.</string>
+    <string name="tagline_better_harvest">Smart Farming. Better Harvest.</string>
+    <string name="company_full_name">Darubrahma Automation &amp; Robotics</string>
+    <string name="company_address">123, Green Tech Park, Science City Road,\nBhubaneshwar, Odissa - 380060</string>
+    <string name="company_gstin">GSTIN: 24AABCA1234C1Z5</string>
+    <string name="company_phone_label">Phone: %1$s</string>
+    <string name="company_email_label">Email: %1$s</string>
+
+    <string name="label_tax_invoice">TAX INVOICE</string>
+    <string name="label_invoice_date">Invoice Date</string>
+
+    <string name="label_bill_to">BILL TO</string>
+    <string name="label_booking_details">BOOKING DETAILS</string>
+    <string name="label_service_type">Service Type</string>
+    <string name="label_service_date">Service Date</string>
+    <string name="label_service_time">Service Time</string>
+    <string name="label_field">Field</string>
+
+    <string name="table_hash">#</string>
+    <string name="table_description">Description</string>
+    <string name="table_area">Area (Acres)</string>
+    <string name="table_rate">Rate (₹/Acre)</string>
+    <string name="table_amount">Amount (₹)</string>
+
+    <string name="label_subtotal">Subtotal</string>
+    <string name="label_discount">Discount</string>
+    <string name="label_cgst">CGST (0%)</string>
+    <string name="label_sgst">SGST (0%)</string>
+
+    <string name="msg_thank_you_invoice">Thank You!</string>
+    <string name="msg_appreciation_invoice">Thank you for choosing Darhub.\nWe appreciate your trust in our services.</string>
+    <string name="label_auth_signatory">Authorised Signatory</string>
+    <string name="msg_need_help_invoice">Need Help? We\'re here for you.</string>
+
+    <string name="action_download_pdf">Download PDF</string>
+    <string name="action_print_invoice">Print Invoice</string>
+
+    <!-- ============================================== -->
+    <!-- CANCELLED ORDER CARD                           -->
+    <!-- ============================================== -->
+    <string name="badge_cancelled">Cancelled</string>
+    <string name="format_cancelled_on">Cancelled on %1$s</string>
+    <string name="format_cancel_reason">Reason: %1$s</string>
+    <string name="action_view_more_details">View More Details \></string>
+
+    <string name="status_title_cancelled">Booking Cancelled</string>
+    <string name="status_subtitle_cancelled">This booking has been cancelled.</string>
+
+    <string name="label_refunded_amount">Refunded Amount</string>
+    <string name="status_refunded">Refunded</string>
+
+    <string name="header_cancellation_details">Cancellation Details</string>
+    <string name="label_cancelled_on">Cancelled On</string>
+    <string name="label_reason">Reason</string>
+    <string name="label_refund_status_format">Refund Status: %1$s</string>
+    <string name="desc_refund_processed">The amount has been refunded to your original payment method.</string>
+
+    <string name="badge_scheduled">Scheduled</string>
+    <string name="header_before_after_cancel">Before &amp; After</string>
+
+    <string name="action_contact_support">Contact Support</string>
+    <string name="desc_support_questions">We\'re here to assist you with any questions or concerns.</string>
+
+    <!-- Pending Order Screen -->
+    <string name="badge_pending">Pending</string>
+    <string name="format_requested_on">Requested on %1$s</string>
+
+    <string name="header_pending_confirmation">Pending Confirmation</string>
+    <string name="desc_pending_confirmation">Your booking is pending confirmation from the admin.</string>
+
+    <string name="action_view_on_map">View on Map</string>
+    <string name="label_est_duration">Est. Duration</string>
+
+    <!-- Pending View Details Screen -->
+    <string name="subtitle_pending_booking">View details of your pending booking</string>
+    <string name="desc_waiting_pilot">Waiting for pilot to accept your booking. We\'ll notify you once confirmed.</string>
+
+    <string name="status_not_assigned">To be assigned</string>
+    <string name="label_pilot_status">Pilot: %1$s</string>
+    <string name="label_drone_status">Drone: %1$s</string>
+
+    <string name="action_edit_booking">Edit Booking</string>
+
+    <string name="header_what_happens_next">What Happens Next?</string>
+    <string name="desc_next_1">We are finding the best pilot for your booking.</string>
+    <string name="desc_next_2">You will receive a confirmation within 30 minutes.</string>
+    <string name="desc_next_3">You can cancel without any charges before confirmation.</string>
+
+    <string name="label_requested_schedule">Requested Schedule</string>
+    <string name="label_est_confirmation_time">Estimated Confirmation Time</string>
+    <string name="value_est_time">Within 15 - 30 mins</string>
+    <string name="desc_notify_confirmed">We\'ll notify you once confirmed.</string>
+
+    <string name="timeline_booking_created">Booking Created</string>
+    <string name="timeline_pilot_confirmed">Pilot Confirmed</string>
+
+    <string name="header_track_status">Track Status</string>
+    <string name="desc_track_status">You will get notified once the pilot accepts your booking.</string>
+
+    <!-- Home Screen -->
+    <string name="greeting_morning">Good Morning 🌿</string>
+    <string name="greeting_afternoon">Good Afternoon ☀️</string>
+    <string name="greeting_evening">Good Evening 🌅</string>
+    <string name="greeting_night">Good Night 🌙</string>
+
+    <string name="label_wallet_balance">Wallet Balance</string>
+    <string name="dummy_wallet_amount">₹2,450</string>
+
+    <string name="nav_book_spraying">Book\nSpraying</string>
+    <string name="nav_my_bookings">My\nBookings</string>
+    <string name="nav_crop_advisory">Crop\nAdvisory</string>
+    <string name="nav_payment_history">Payment\nHistory</string>
+
+    <string name="banner_offer_title">Flat 10% OFF on First Booking!</string>
+    <string name="banner_offer_code">Use Code: FIRST10</string>
+    <string name="action_know_more">Know More \></string>
+    <string name="title_farm_overview">My Farm Overview</string>
+    <string name="action_view_all">View All</string>
+
+    <string name="stat_total_acres">Total Acres\nRegistered</string>
+    <string name="stat_active_crops">Active Crops</string>
+    <string name="stat_upcoming">Upcoming\nBookings</string>
+    <string name="stat_completed">Completed\nBookings</string>
+
+    <string name="title_upcoming_service">Upcoming Service</string>
+    <string name="title_crop_advisory">Crop Advisory</string>
+    <string name="action_view_advisory">View Advisory \></string>
+    <string name="dummy_advisory_desc">Best time for fertilizer application this week.</string>
+
+    <string name="title_weather_update">Weather Update</string>
+    <string name="action_view_forecast">View full forecast \></string>
+    <string name="weather_state_locating">Locating...</string>
+    <string name="weather_state_off">Location is OFF</string>
+    <string name="weather_state_enable">Tap to enable GPS</string>
+    <string name="weather_state_denied">Permission Denied</string>
+    <string name="weather_state_allow">Tap to allow location</string>
+    <string name="weather_label_humidity">Humidity</string>
+    <string name="weather_label_wind">Wind</string>
+    <string name="format_temp">%1$s°C</string>
+    <string name="format_percent">%1$s%%</string>
+    <string name="format_wind_speed">%1$s km/h</string>
+
+    <!-- Hero Slider Overlay -->
+    <string name="hero_title_smart">Smart Farming</string>
+    <string name="hero_title_starts">Starts Here</string>
+    <string name="hero_desc_precision">Precision spraying for\nbetter yield and\nhealthy crops.</string>
+    <string name="action_book_service_btn">Book a Service  \></string>
+
+    <!-- Contact Card -->
+    <string name="action_contact_us">Contact Us</string>
+    <string name="action_view_advisory_arrow">View Advisory \></string>
+
+    <string name="section_products">Our Drone Products</string>
+    <string name="price_header">Spray Service Price / Acre</string>
+    <string name="price_rice">₹350</string>
+    <string name="price_cotton">₹400</string>
+    <string name="product_1_name">DarDrone X1</string>
+    <string name="product_1_tag">High Efficiency</string>
+    <string name="product_2_name">DarDrone Pro</string>
+    <string name="product_2_tag">Precision Sensors</string>
+
+    <string name="section_partners">Partners &amp; Collaborations</string>
+    <string name="title_easy_steps">Easy Steps to Book</string>
+    <string name="step_login">Log In</string>
+    <string name="step_select">Select Service</string>
+    <string name="step_booking">Complete Booking</string>
+    <string name="step_track">Track Order</string>
+
+    <string name="title_video_guides">Video Guides</string>
+    <string name="video_main_title">Kisan Drone Operator\nE-Learning Video</string>
+    <string name="video_sub_1">How to Use the App</string>
+    <string name="video_sub_2">Drone Spraying Action</string>
+
+    <string name="title_blogs">Company Blogs</string>
+    <string name="text_view_all">View All \></string>
+    <string name="blog_1_title">Drone Mission: Transforming Indian Agriculture</string>
+    <string name="blog_2_title">Precision Agriculture: The Future of Farming</string>
+
+    <string name="title_video_gallery">Video Gallery</string>
+    <string name="video_gal_1">Spraying Demo</string>
+    <string name="video_gal_2">Farmer Testimonial</string>
+
+    <string name="title_testimonials">User Testimonials</string>
+    <string name="testi_1_quote">Increased my yield\nby 20%!</string>
+    <string name="testi_2_quote">Smooth booking,\ngreat service!</string>
+
+    <string name="contact_footer_title">Company Contact</string>
+    <string name="btn_call_support">Call Support</string>
+    <string name="btn_email_us">Email Us</string>
+
+    <!-- Contact Form -->
+    <string name="contact_title">Get in Touch</string>
+    <string name="contact_subtitle">We\'d love to hear from you. Our team is always here to chat.</string>
+    <string name="contact_office_label">Head Office: Darubrahma Automation Robotics, Flat No 207, Uma Parbati Enclave, Chhatrapati Sambhajinagar, MH - 431001</string>
+    <string name="contact_social_follow">Follow us on social media</string>
+
+    <string name="hint_company_name">Company Name</string>
+    <string name="hint_mobile_number">Mobile Number</string>
+    <string name="hint_email">Email Address*</string>
+    <string name="hint_message">Message*</string>
+    <string name="contact_privacy_policy">You agree to our friendly privacy policy.</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="btn_submit">Submit</string>
+
+    <string name="error_name_required">Name is required</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_message_required">Message cannot be empty</string>
+    <string name="error_privacy_required">Please accept the privacy policy</string>
+    <string name="error_no_email_app">No email app found on this device</string>
+    <string name="error_no_dialer">No dialer app found on this device</string>
+    <string name="error_no_browser">No browser app found on this device</string>
+    <string name="success_message_sent">Message sent successfully!</string>
+
+    <!-- Payment History Screen -->
+    <string name="title_payment_history">Payment History</string>
+    <string name="subtitle_payment_history">View all your payments and transactions</string>
+    <string name="action_add_money">Add Money</string>
+    <string name="title_100_secure" formatted="false">100% Secure</string>
+    <string name="desc_secure_payments">Your payments are safe</string>
+    <string name="hint_search_transactions">Search by service or transaction ID...</string>
+
+    <!-- Payment Chips -->
+    <string name="chip_all_transactions">All Transactions</string>
+    <string name="chip_successful">Successful</string>
+    <string name="chip_pending">Pending</string>
+    <string name="chip_refunded">Refunded</string>
+    <string name="chip_cancelled">Cancelled</string>
+
+    <!-- Transaction Items -->
+    <string name="format_booking_id">Booking ID: %1$s</string>
+    <string name="format_transaction_id">Transaction ID: %1$s</string>
+    <string name="status_success">Success</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- Payment Summary -->
+    <string name="title_summary">Summary</string>
+    <string name="label_total_transactions">Total Transactions</string>
+    <string name="label_total_spent">Total Spent</string>
+    <string name="label_total_refunded">Total Refunded</string>
+    <string name="label_pending_amount">Pending Amount</string>
+
+    <!-- Successful Transactions -->
+    <string name="title_successful_payments">Successful Payments</string>
+    <string name="subtitle_successful_payments">View all your successful transactions</string>
+
+    <string name="label_total_successful">Total Successful</string>
+    <string name="label_transactions_count">Transactions</string>
+    <string name="label_total_amount_paid">Total Amount Paid</string>
+    <string name="label_amount_text">Amount</string>
+
+    <string name="action_download_receipt">Download Receipt</string>
+
+    <string name="trust_100_secure_payments" formatted="false">100% Secure Payments</string>
+    <string name="trust_secure_desc">All your payments are secured and encrypted.</string>
+    <string name="trust_powered_by">Powered by</string>
+
+    <string name="status_paid_successfully">Paid Successfully</string>
+    <string name="chip_all">All</string>
+
+    <!-- Pending Transactions -->
+    <string name="title_pending_payments">Pending Payments</string>
+    <string name="subtitle_pending_payments">View all payments awaiting confirmation</string>
+
+    <string name="alert_pending_title">Payments are being processed</string>
+    <string name="alert_pending_desc">Your payment will be confirmed soon. You will receive a notification once it\'s completed.</string>
+
+    <string name="msg_waiting_confirmation">We are waiting for payment confirmation.</string>
+    <string name="label_payment_processing">Payment Processing</string>
+    <string name="action_complete_payment">Complete Payment</string>
+
+    <string name="footer_pending_help_desc">If your payment is taking longer than usual,\nplease contact our support team.</string>
+
+    <!-- Refund Transaction -->
+    <string name="title_refund_history">Refund History</string>
+    <string name="subtitle_refund_history">View all your refunded payments</string>
+
+    <string name="label_amount_refunded">Amount Refunded</string>
+    <string name="label_refund_count">Refund Count</string>
+
+    <string name="label_original_amount">Original Amount</string>
+    <string name="label_refund_date">Refund Date</string>
+    <string name="label_refund_method">Refund Method</string>
+
+    <string name="timeline_requested">Requested</string>
+    <string name="timeline_approved">Approved</string>
+    <string name="timeline_refunded">Refunded</string>
+
+    <string name="action_view_refund_details">View Refund Details</string>
+
+    <string name="footer_refund_help_desc">If you have any questions about your refund, please\ncontact our support team.</string>
+
+    <!-- Cancelled Transaction -->
+    <string name="alert_cancelled_title">These payments were cancelled</string>
+    <string name="alert_cancelled_desc">You cancelled the booking or the payment was declined before completion.</string>
+
+    <string name="label_cancellation_fee">Cancellation Fee</string>
+    <string name="label_refund_amount">Refund Amount</string>
+
+    <string name="action_rebook_service">Rebook Service</string>
+
+    <string name="footer_cancelled_help_desc">If you have any issues with a cancellation\nor refund, please contact our support team.</string>
+
+    <!-- Dashboard Fragment Screen -->
+    <string name="title_dashboard_overview">Dashboard Overview</string>
+    <string name="label_total_acres_dash">Total Acres</string>
+    <string name="label_active_crops_dash">Active Crops</string>
+    <string name="label_upcoming_bookings_dash">Upcoming\nBookings</string>
+    <string name="label_completed_bookings_dash">Completed\nBookings</string>
+    <string name="label_no_change">No change</string>
+    <string name="label_this_month_plus">+2.5 this month</string>
+    <string name="label_this_week_plus">1 this week</string>
+    <string name="label_this_month_plus_three">+3 this month</string>
+
+    <string name="title_acres_sprayed">Acres Sprayed per Crop</string>
+    <string name="filter_this_month">This Month</string>
+    <string name="label_total_acres_sprayed">Total 5.6 Acres Sprayed</string>
+
+    <string name="title_payment_overview">Payment Overview</string>
+    <string name="label_total_transactions_dash">Total Transactions : 18</string>
+
+    <string name="title_fertilizer_usage">Fertilizer &amp; Chemical Usage</string>
+    <string name="label_weekly_usage">Weekly Usage (kg)</string>
+    <string name="filter_this_week">This Week</string>
+    <string name="label_monthly_usage">Monthly Usage (kg)</string>
+    <string name="label_yearly_usage">Yearly Usage (kg)</string>
+    <string name="filter_this_year">This Year</string>
+    <string name="label_urea">Urea</string>
+    <string name="label_npk">NPK</string>
+    <string name="label_pesticide">Pesticide</string>
+
+    <string name="title_crop_health">Crop Health Status</string>
+    <string name="label_health_good">Good</string>
+    <string name="label_health_moderate">Moderate</string>
+    <string name="label_health_poor">Poor</string>
+
+    <string name="title_farm_activity">Farm Activity Trend</string>
+
+    <string name="title_top_activities">Top Activities</string>
+    <string name="label_spraying_act">Spraying\n15.6 Acres</string>
+    <string name="label_fertilizing_act">Fertilizing\n12.4 Acres</string>
+    <string name="label_irrigation_act">Irrigation\n8.2 Acres</string>
+    <string name="label_weeding_act">Weeding\n4.6 Acres</string>
+
+    <string name="title_weather_trend">Weather Trend</string>
+    <string name="dummy_dashboard_date">20 May 2026</string>
+
+    <string name="dummy_val_total_acres">35.6</string>
+    <string name="dummy_val_active_crops">4</string>
+    <string name="dummy_val_upcoming">2</string>
+    <string name="dummy_val_completed">12</string>
+
+    <string name="action_view_details_dash">View Details</string>
+    <string name="action_view_all_dash">View All</string>
+
+    <string name="health_good_stats">● Good         3 (60%)</string>
+    <string name="health_moderate_stats">● Moderate   1 (20%)</string>
+    <string name="health_poor_stats">● Poor          1 (20%)</string>
+
+    <string name="activity_spraying">Spraying</string>
+    <string name="activity_spraying_val">15.6 Acres</string>
+    <string name="activity_fertilizing">Fertilizing</string>
+    <string name="activity_fertilizing_val">12.4 Acres</string>
+    <string name="activity_irrigation">Irrigation</string>
+    <string name="activity_irrigation_val">8.2 Acres</string>
+    <string name="activity_weeding">Weeding</string>
+    <string name="activity_weeding_val">4.6 Acres</string>
+
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+
+    <string name="date_may_18">18 May</string>
+    <string name="date_may_19">19 May</string>
+    <string name="date_may_20">20 May</string>
+    <string name="date_may_21">21 May</string>
+    <string name="date_may_22">22 May</string>
+
+    <string name="temp_28">28°</string>
+    <string name="temp_18">18°</string>
+    <string name="temp_30">30°</string>
+    <string name="temp_19">19°</string>
+    <string name="temp_27">27°</string>
+    <string name="temp_17">17°</string>
+    <string name="temp_29">29°</string>
+
+    <string name="rain_10">10%</string>
+    <string name="rain_30">30%</string>
+
+    <string name="nav_soil_test">Soil Test</string>
+    <string name="nav_pest_report">Pest Report</string>
+
+    <!-- Successful Payment Order Details Scren -->
+    <string name="title_transaction_details">Transaction Details</string>
+    <string name="subtitle_transaction_details">View detailed information about this transaction</string>
+
+    <string name="status_completed">Completed</string>
+
+    <string name="label_total_paid">Total Paid</string>
+    <string name="label_payment_method_nav">Payment Method</string>
+    <string name="label_paid_on">Paid on</string>
+
+    <string name="title_service_details">Service Details</string>
+    <string name="label_service">Service</string>
+    <string name="label_drone_type">Drone Type</string>
+    <string name="label_spray_solution">Spray Solution</string>
+    <string name="label_pilot">Pilot</string>
+    <string name="label_images_captured">Images Captured</string>
+
+    <string name="action_view_spraying_report">View Spraying Report</string>
+
+    <string name="header_need_help_transaction">Need Help?</string>
+    <string name="desc_need_help_transaction">Need help with this transaction?\nOur support team is here to assist you.</string>
+
+    <string name="title_bill_invoice">Bill / Invoice</string>
+    <string name="desc_bill_invoice">Download invoice for this transaction.</string>
+
+    <!-- Spraying Report Screen -->
+    <string name="title_spraying_report">Spraying Report</string>
+    <string name="subtitle_spraying_report">Detailed report of your rice spraying service</string>
+
+    <string name="title_spraying_summary">Spraying Summary</string>
+
+    <string name="label_acres_covered">Acres Covered</string>
+    <string name="label_solution_used">Solution Used</string>
+    <string name="label_duration_min">Duration</string>
+    <string name="label_distance_covered">Distance Covered</string>
+    <string name="label_coverage">Coverage</string>
+
+    <string name="title_spray_details">Spray Details</string>
+    <string name="label_application_rate">Application Rate</string>
+    <string name="label_nozzle_type">Nozzle Type</string>
+    <string name="label_flight_height">Flight Height</string>
+    <string name="label_flight_speed">Flight Speed</string>
+    <string name="label_weather_condition">Weather Condition</string>
+    <string name="label_temperature">Temperature</string>
+    <string name="label_wind_speed">Wind Speed</string>
+
+    <string name="title_field_coverage_map">Field Coverage Map</string>
+    <string name="legend_covered">Covered</string>
+    <string name="legend_partial">Partial</string>
+    <string name="legend_not_covered">Not Covered</string>
+
+    <string name="title_photos_captured">Photos Captured (%1$s)</string>
+    <string name="title_pilot_details">Pilot Details</string>
+    <string name="label_certified_pilot">Certified Pilot</string>
+    <string name="title_equipment_used">Equipment Used</string>
+    <string name="label_drone">Drone</string>
+    <string name="label_battery">Battery</string>
+
+    <string name="title_spraying_completed">Spraying Completed Successfully</string>
+    <string name="desc_spraying_completed">The field has been sprayed as per the recommended parameters.\nThank you for using our service!</string>
+    <string name="header_need_help_service">Need Help?</string>
+    <string name="desc_need_help_service">If you have any questions about this service, our support team is here to help.</string>
+
+    <!-- Pending Transaction Details -->
+    <string name="title_order_details">Order Details</string>
+    <string name="subtitle_order_details_cancelled">View details of your cancelled payment order</string>
+
+    <string name="status_payment_cancelled">Payment Cancelled</string>
+    <string name="desc_payment_cancelled_alert">This payment order has been cancelled. You can book the service again if required.</string>
+
+    <string name="label_refunded_to_wallet">Refunded to Wallet</string>
+    <string name="label_cancellation_date_time">Cancellation Date &amp; Time</string>
+
+    <string name="title_cancellation_details">Cancellation Details</string>
+    <string name="label_cancelled_by">Cancelled By</string>
+    <string name="label_refund_status">Refund Status</string>
+
+    <string name="title_order_service_details">Order &amp; Service Details</string>
+    <string name="label_scheduled_date_time">Scheduled Date &amp; Time</string>
+
+    <string name="title_refund_info">Refund Information</string>
+    <string name="desc_refund_info">The amount has been refunded to your wallet.</string>
+    <string name="label_refunded_to">Refunded To</string>
+    <string name="value_wallet_balance">Wallet Balance</string>
+    <string name="label_transaction_id">Transaction ID</string>
+
+    <string name="title_customer_details">Customer Details</string>
+
+    <!-- Refund Details Screen -->
+    <string name="title_refund_details">Refund Details</string>
+    <string name="subtitle_refund_details">View details of your refunded payment order</string>
+
+    <string name="status_payment_refunded">Payment Refunded</string>
+    <string name="desc_payment_refunded_alert">The amount has been successfully refunded to your wallet.</string>
+
+    <string name="title_refund_summary">Refund Summary</string>
+    <string name="label_paid_amount">Paid Amount</string>
+    <string name="label_refunded_amount_summary">Refunded Amount</string>
+
+    <string name="title_refund_information">Refund Information</string>
+    <string name="label_refund_initiated_by">Refund Initiated By</string>
+    <string name="label_refund_reason">Refund Reason</string>
+    <string name="label_refund_status_info">Refund Status</string>
+    <string name="label_refund_completed_on">Refund Completed On</string>
+    <string name="label_refund_mode">Refund Mode</string>
+
+    <string name="title_refund_note">Refund Note</string>
+    <string name="desc_refund_note">The payment for this order has\nbeen refunded to your wallet\nas per the cancellation.</string>
+    <string name="label_wallet_balance_info">Wallet Balance</string>
+
+    <string name="footer_refund_help_desc_specific">If you have any questions about this refund,\nour support team is here to help you.</string>
+
+    <!-- Pending Transaction Details Screen -->
+    <string name="subtitle_order_details_pending">View details of your pending payment order</string>
+    <string name="status_payment_pending">Payment Pending</string>
+    <string name="desc_payment_pending_alert">Complete your payment to confirm this booking and process the service.</string>
+    <string name="action_pay_now">Pay Now</string>
+
+    <string name="title_apply_coupon">Apply Coupon</string>
+    <string name="desc_apply_coupon">Get discount on your order</string>
+    <string name="hint_coupon_code">Enter coupon code</string>
+    <string name="action_apply">Apply</string>
+
+    <string name="label_amount_due">Amount Due</string>
+
+    <string name="title_payment_information">Payment Information</string>
+    <string name="action_change">Change</string>
+    <string name="action_cancel_order">Cancel Order</string>
+    <string name="secure_payment_lock">Secure Payment</string>
+
+    <!-- Apply Coupon -->
+    <string name="msg_coupon_applied_success">Coupon Applied Successfully!</string>
+    <string name="msg_coupon_saved">You saved %1$s on this order.</string>
+    <string name="action_remove_coupon">Remove</string>
+    <string name="msg_saving_green_text">You are saving %1$s with this coupon</string>
+    <string name="label_discount_applied">Discount (%1$s)</string>
+
+    <string name="dynamic_rupee_format">₹%,d</string>
+    <string name="dynamic_discount_format">- ₹%,d</string>
+    <string name="action_pay_now_amount">Pay %1$s Now</string>
+
+
+    <string name="mock_field_area">Field A • 12.5 Acres</string>
+    <string name="mock_drone_type">Aero Mark X100</string>
+    <string name="mock_spray_solution">Recommended Mix</string>
+    <string name="mock_app_rate">0.8 L/acre</string>
+    <string name="mock_pilot_name">Ramesh Kumar</string>
+    <string name="mock_duration">25 Minutes</string>
+    <string name="mock_customer_name">Ramesh Yadav</string>
+    <string name="mock_customer_phone">+91 98765 43210</string>
+    <string name="mock_customer_loc">Gondal, Rajkot, Gujarat</string>
+
+    <!-- Make Payment -->
+    <string name="title_make_payment">Make Payment</string>
+    <string name="subtitle_make_payment">Choose how you want to pay for your service</string>
+
+    <string name="title_payment_breakup">Payment Breakup</string>
+    <string name="title_online_payment">Online Payment</string>
+    <string name="subtitle_select_payment_method">Select Payment Method</string>
+
+    <string name="mode_full_online">Pay Full Amount Online</string>
+    <string name="mode_full_cash">Pay Full Amount in Cash (To Pilot)</string>
+    <string name="mode_split_payment">Split Payment (Online + Cash)</string>
+    <string name="hint_enter_online_amount">Enter amount to pay online</string>
+    <string name="msg_invalid_amount">Amount cannot exceed total payable</string>
+    <string name="msg_cash_remaining_alert">Remaining %1$s to be paid in cash</string>
+
+    <string name="method_upi">UPI</string>
+    <string name="desc_upi">Pay using any UPI app (GPay, PhonePe, Paytm)</string>
+    <string name="method_card">Credit / Debit Card</string>
+    <string name="desc_card">Visa, Mastercard, Rupay</string>
+    <string name="method_net_banking">Net Banking</string>
+    <string name="desc_net_banking">All major banks supported</string>
+    <string name="method_wallets">Other Wallets</string>
+    <string name="desc_wallets">Paytm, Amazon Pay, Mobikwik &amp; more</string>
+
+    <string name="msg_paying_online_secure">You are paying %1$s online</string>
+    <string name="action_pay_online_btn">Pay %1$s Online</string>
+
+    <string name="title_cash_payment_pilot">Cash Payment to Pilot</string>
+    <string name="desc_cash_payment_pilot">Pay %1$s in cash to the pilot after the service is completed.</string>
+    <string name="label_enter_confirmation_code">Enter Confirmation Code</string>
+    <string name="action_scan_qr_code">Scan QR / Code</string>
+    <string name="info_ask_pilot_code">Ask the pilot to provide the 6-digit confirmation code.</string>
+    <string name="action_confirm_cash_payment">Confirm Cash Payment</string>
+    <string name="msg_payment_protected" formatted="false">Your payment is 100% secure and protected</string>
+
+    <!-- Processing Payment -->
+    <string name="title_processing_payment">Processing Payment</string>
+    <string name="subtitle_processing_payment">Please do not close this screen or press back</string>
+
+    <string name="title_dev_qr_mock">Simulating UPI Payment</string>
+    <string name="desc_dev_qr_mock">Scan this QR code with any UPI app to pay %1$s.\n(Development Phase Mock)</string>
+    <string name="timer_waiting_payment">Waiting for payment confirmation... %1$ds</string>
+
+    <string name="status_processing_title">Processing Your Payment</string>
+    <string name="status_processing_desc">Please wait while we confirm your payment securely</string>
+
+    <string name="step_initiated">Initiated</string>
+    <string name="step_processing">Processing</string>
+    <string name="step_verifying">Verifying</string>
+    <string name="step_completed">Completed</string>
+
+    <string name="msg_payment_encrypted" formatted="false">Your payment is 100% secure and encrypted</string>
+
+    <string name="title_payment_method">Payment Method</string>
+    <string name="label_amount">Amount</string>
+    <string name="msg_warning_do_not_close">This may take a few seconds.\nPlease don\'t go back or close the app.\nWe will notify you once the payment is completed.</string>
+    <string name="label_powered_by">Powered by</string>
+    <string name="title_payment_details_split">Payment Details</string>
+
+    <string name="label_online_amount">Online Amount</string>
+    <string name="label_upi_payment">UPI Payment</string>
+    <string name="desc_paid_securely_online">Paid securely online</string>
+
+    <!-- Online Payment Success Screen -->
+    <string name="title_payment_success_nav">Payment Successful</string>
+    <string name="subtitle_payment_success_nav">Your payment has been completed successfully</string>
+
+    <string name="title_payment_success_main">Payment Successful!</string>
+    <string name="desc_payment_success_main">Your payment of %1$s has been completed.</string>
+    <string name="label_transaction_id_box">Transaction ID: %1$s</string>
+
+    <string name="title_payment_details">Payment Details</string>
+
+    <string name="label_paid_via">Paid via %1$s</string>
+    <string name="action_view_wallet">View Wallet</string>
+
+    <string name="label_payment_date_time">Payment Date &amp; Time</string>
+    <string name="label_payment_method_grid">Payment Method</string>
+    <string name="label_payment_status_grid">Payment Status</string>
+
+    <string name="msg_thank_you_service">Thank you for using our service!</string>
+    <string name="msg_notify_completion">We will notify you once the service is completed.</string>
+
+    <string name="action_back_to_home">Back to Home</string>
+    <string name="action_continue_to_cash">Continue to Pay Cash (%1$s)</string>
+
+    <!-- Cash Payment Screens -->
+    <string name="title_payment_in_progress">Payment In Progress</string>
+    <string name="subtitle_payment_in_progress">Online payment successful. Pay remaining amount to the pilot.</string>
+
+    <string name="title_online_success_banner">Online Payment Successful!</string>
+    <string name="desc_online_success_banner">You have paid %1$s online.</string>
+
+    <string name="title_payment_status">Payment Status</string>
+    <string name="desc_paid_online_securely">Paid securely using online payment</string>
+    <string name="desc_cash_remaining_pilot">Pay remaining amount in cash to the pilot</string>
+
+    <string name="info_please_pay_cash">Please pay %1$s in cash to the pilot after the service is completed.\nAfter paying, collect the 6-digit confirmation code from the pilot.</string>
+    <string name="info_after_paying_collect">After paying %1$s to the pilot, collect the confirmation code to complete your payment.</string>
+
+    <string name="label_paid_online_summary">Paid Online</string>
+    <string name="label_to_be_paid_cash_summary">To be paid to Pilot (Cash)</string>
+    <string name="label_remaining_summary">Remaining</string>
+
+    <!-- Cash Payment Success -->
+    <string name="title_payment_completed">Payment Completed</string>
+    <string name="subtitle_payment_completed">Thank you! Your full payment of %1$s is completed.</string>
+
+    <string name="title_payment_completed_success">Payment Completed Successfully!</string>
+    <string name="desc_payment_completed_success">%1$s has been paid in full.</string>
+
+    <string name="badge_confirmed">Confirmed</string>
+    <string name="label_paid_in_cash_pilot">Paid in cash to the pilot</string>
+
+    <string name="desc_cash_payment_confirmed">Cash payment of %1$s confirmed by pilot.\nConfirmation Code: %2$s</string>
+
+    <string name="title_pilot_confirmation_details">Pilot Confirmation Details</string>
+    <string name="label_pilot_name">Pilot Name</string>
+    <string name="label_confirmation_code">Confirmation Code</string>
+    <string name="label_confirmed_at">Confirmed At</string>
+
+    <string name="msg_payment_completed_notify">Thank you! Your payment is completed.\nWe will notify you once the service is completed.</string>
+
+    <!-- Invoice Screen (New Design) -->
+    <string name="title_invoice_main">INVOICE</string>
+    <string name="label_invoice_no">Invoice No.</string>
+    <string name="label_payment_date">Payment Date</string>
+    <string name="status_paid_in_full">Paid in Full</string>
+
+    <string name="title_bill_to">BILL TO</string>
+    <string name="title_invoice_details">INVOICE DETAILS</string>
+
+    <string name="title_service_details_invoice">SERVICE DETAILS</string>
+    <string name="table_rate_acre">Rate (per acre)</string>
+    <string name="label_spray_solution_val">Spray Solution: %1$s</string>
+    <string name="label_application_rate_val">Application Rate: %1$s</string>
+
+    <string name="title_payment_breakup_invoice">PAYMENT BREAKUP</string>
+    <string name="label_txn_id_breakup">Transaction ID\n%1$s</string>
+    <string name="label_confirm_code_breakup">Confirmation Code\n%1$s</string>
+    <string name="info_cash_confirmed_by_pilot">Cash payment of %1$s confirmed by pilot.</string>
+    <string name="info_pilot_contact_details">Pilot Name: %1$s   |   Contact: %2$s   |   Confirmed At: %3$s</string>
+
+    <string name="title_company_details">COMPANY DETAILS</string>
+    <string name="title_thank_you_invoice">THANK YOU!</string>
+    <string name="desc_thank_you_invoice">Thank you for choosing\n%1$s.\n\nWe appreciate your trust in\nour services.</string>
+    <string name="title_scan_booking">SCAN TO VIEW BOOKING</string>
+    <string name="label_booking_id_qr">Booking ID: %1$s</string>
+    <string name="msg_computer_generated">This is a computer generated invoice and does not require a signature.</string>
+
+    <string name="company_website">www.darhub.in</string>
+    <string name="colon_format">%1$s  :  %2$s</string>
+
+    <!-- Special Offer Fragment -->
+    <string name="title_special_offer">Special Offer</string>
+    <string name="subtitle_special_offer_nav">Flat 10% OFF on your first booking</string>
+
+    <string name="tag_limited_time">Limited Time Offer</string>
+    <string name="title_hero_offer">Flat 10% OFF\non Your First Booking!</string>
+    <string name="desc_hero_offer">Book your first service and get\n10% instant discount.</string>
+    <string name="label_use_code">Use Code</string>
+
+    <string name="title_offer_details">Offer Details</string>
+    <string name="offer_detail_1_title">Flat 10% instant discount</string>
+    <string name="offer_detail_1_sub">On your first service booking</string>
+    <string name="offer_detail_2_title">Valid for first booking only</string>
+    <string name="offer_detail_2_sub">One time use per user</string>
+    <string name="offer_detail_3_title">Limited period offer</string>
+    <string name="offer_detail_3_sub">Offer valid till %1$s</string>
+
+    <string name="title_how_to_redeem">How to Redeem</string>
+    <string name="redeem_step_1_title">Book any service</string>
+    <string name="redeem_step_1_sub">Choose any service\nfrom our list</string>
+    <string name="redeem_step_2_title">Apply coupon code</string>
+    <string name="redeem_step_2_sub">Use code %1$s\nat checkout</string>
+    <string name="redeem_step_3_title">Get 10% OFF</string>
+    <string name="redeem_step_3_sub">Enjoy instant 10%\ndiscount</string>
+
+    <string name="title_applicable_services">Applicable on All Services</string>
+    <string name="action_view_services">View Services</string>
+    <string name="tag_10_percent_off">10% OFF</string>
+
+    <string name="info_auto_apply">This offer will be applied automatically at checkout when you use the code %1$s.</string>
+    <string name="action_book_service_now">Book a Service Now</string>
+    <string name="msg_code_copied">Coupon code %1$s copied to clipboard!</string>
+
+    <!-- Rate Pilot Fragment -->
+    <string name="title_rate_pilot">Rate Pilot Service</string>
+    <string name="subtitle_rate_pilot">Your feedback helps us improve our service</string>
+
+    <string name="status_service_completed_success">Service Completed Successfully!</string>
+    <string name="desc_booking_completed_on">Your booking has been completed on</string>
+
+    <string name="label_total_amount_rate">Total Amount</string>
+
+    <string name="header_how_was_experience">How was your experience with the pilot?</string>
+    <string name="label_pilot_role">Pilot</string>
+    <string name="label_rate_pilot_service">Rate the pilot\'s service</string>
+
+    <!-- Rating Text States -->
+    <string name="rating_poor">Poor</string>
+    <string name="rating_fair">Fair</string>
+    <string name="rating_good">Good</string>
+    <string name="rating_very_good">Very Good</string>
+    <string name="rating_excellent">Excellent!</string>
+
+    <string name="header_share_feedback">Share your feedback (optional)</string>
+    <string name="hint_feedback_box">Great service! Very professional and completed the work on time.</string>
+    <string name="label_char_count">%1$d/%2$d</string>
+
+    <string name="header_what_did_you_like">What did you like about the service? (Select all that apply)</string>
+    <string name="chip_punctuality">Punctuality</string>
+    <string name="chip_professionalism">Professionalism</string>
+    <string name="chip_spraying_quality">Spraying Quality</string>
+    <string name="chip_communication">Communication</string>
+    <string name="chip_overall_experience">Overall Experience</string>
+
+    <string name="msg_feedback_secure">Your feedback is secure and will help us maintain high service quality.</string>
+
+    <string name="action_submit_rating">Submit Rating</string>
+    <string name="action_skip_for_now">Skip for Now</string>
+
+    <string name="title_share_feedback">Share your feedback (optional)</string>
+    <string name="hint_share_feedback">Write your feedback here...</string>
+    <string name="title_what_liked">What did you like about the service? (Select all that apply)</string>
+
+    <string name="format_char_counter">%1$d/%2$d</string>
+    <string name="banner_desc_service_completed">Your booking has been completed on\n%1$s</string>
+
+    <string name="rating_1">Terrible</string>
+    <string name="rating_2">Bad</string>
+    <string name="rating_3">Okay</string>
+    <string name="rating_4">Good</string>
+    <string name="rating_5">Excellent</string>
+
+    <!-- Profile Fragment -->
+    <string name="title_my_profile">My Profile</string>
+    <string name="subtitle_my_profile">Manage your account and farm details</string>
+
+    <string name="badge_verified_farmer">Verified Farmer</string>
+    <string name="label_member_since">Member Since</string>
+    <string name="label_account_type">Account Type</string>
+    <string name="value_account_type_farmer">Farmer</string>
+
+    <string name="title_my_farm_details">My Farm Details</string>
+    <string name="action_view_all_fields">View All Fields</string>
+    <string name="label_total_acres_stat">Total Acres</string>
+    <string name="label_active_crops_stat">Active Crops</string>
+    <string name="label_total_fields_stat">Total Fields</string>
+    <string name="label_upcoming_bookings_stat">Upcoming Bookings</string>
+
+    <string name="title_account_settings">Account &amp; Settings</string>
+    <string name="menu_personal_info">Personal Information</string>
+    <string name="menu_personal_info_sub">Manage your personal details</string>
+    <string name="menu_farm_info">Farm Information</string>
+    <string name="menu_farm_info_sub">View and edit your farm details</string>
+    <string name="menu_address_mgmt">Personal Address</string>
+    <string name="menu_address_mgmt_sub">Manage your addresses</string>
+    <string name="menu_bank_payment">Bank &amp; Payment Details</string>
+    <string name="menu_bank_payment_sub">Manage bank accounts and payment methods</string>
+    <string name="menu_notifications">Notification Preferences</string>
+    <string name="menu_notifications_sub">Manage notification and alert settings</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_language_sub">Choose your preferred language</string>
+    <string name="menu_privacy">Privacy &amp; Security</string>
+    <string name="menu_privacy_sub">Manage your privacy and security</string>
+
+    <string name="title_support_help">Support &amp; Help</string>
+    <string name="menu_help_center">Help Center</string>
+    <string name="menu_help_center_sub">Get help and support</string>
+    <string name="menu_contact_support">Contact Support</string>
+    <string name="menu_contact_support_sub">Talk to our support team</string>
+    <string name="menu_about_us">About Us</string>
+    <string name="menu_about_us_sub">Learn more about our services</string>
+
+    <string name="action_logout">Logout</string>
+    <string name="desc_logout">Sign out from your account</string>
+
+    <!-- Notification Preferences Screen -->
+    <string name="title_notification_pref">Notification Preferences</string>
+    <string name="subtitle_notification_pref">Manage how you want to receive notifications</string>
+    <string name="banner_notif_pref">Stay updated with important alerts about your farm and bookings.</string>
+
+    <string name="header_notif_channels">Notification Channels</string>
+    <string name="desc_notif_channels">Choose how you want to receive notifications.</string>
+    <string name="label_push_notif">Push Notifications</string>
+    <string name="sub_push_notif">Receive notifications on your device</string>
+    <string name="label_email_notif">Email Notifications</string>
+    <string name="sub_email_notif">Receive notifications on your email</string>
+    <string name="label_sms_notif">SMS Notifications</string>
+    <string name="sub_sms_notif">Receive notifications on your mobile number</string>
+
+    <string name="header_notif_categories">Notification Categories</string>
+    <string name="desc_notif_categories">Choose what you want to be notified about.</string>
+    <string name="label_booking_updates">Booking Updates</string>
+    <string name="sub_booking_updates">Confirmations, reschedules, cancellations</string>
+    <string name="label_spraying_reminders">Spraying Reminders</string>
+    <string name="sub_spraying_reminders">Reminders for upcoming spraying services</string>
+    <string name="label_order_updates">Order Updates</string>
+    <string name="sub_order_updates">Updates about your orders and deliveries</string>
+    <string name="label_payment_notif">Payment Notifications</string>
+    <string name="sub_payment_notif">Payment confirmations, failures, refunds</string>
+    <string name="label_weather_alerts">Weather Alerts</string>
+    <string name="sub_weather_alerts">Important weather updates and warnings</string>
+    <string name="label_crop_advisory_notif">Crop Advisory</string>
+    <string name="sub_crop_advisory_notif">New crop advice and recommendations</string>
+    <string name="label_offers_promotions">Offers &amp; Promotions</string>
+    <string name="sub_offers_promotions">Exclusive offers and discounts</string>
+    <string name="label_system_updates">System Updates</string>
+    <string name="sub_system_updates">App updates and maintenance information</string>
+
+    <string name="header_quiet_hours">Quiet Hours</string>
+    <string name="desc_quiet_hours">Set time when you don\'t want to receive non-urgent notifications</string>
+
+    <string name="header_important_note_notif">Important Note</string>
+    <string name="desc_important_note_notif">Urgent notifications like booking confirmations, payment alerts, and critical weather warnings will always be delivered.</string>
+
+    <string name="action_save_preferences">Save Preferences</string>
+    <string name="action_reset_default">Reset to Default</string>
+
+    <!-- Notification Success Screen -->
+    <string name="title_notif_saved">Notification Preferences Saved</string>
+    <string name="msg_pref_saved_title">Preferences Saved Successfully!</string>
+    <string name="msg_pref_saved_desc">Your notification preferences have been updated.\nYou will now receive notifications as per your settings.</string>
+    <string name="header_notif_summary">Your Notification Summary</string>
+    <string name="label_active_categories">Active Categories</string>
+    <string name="value_active_categories_format">%1$d out of 8 categories enabled</string>
+    <string name="label_quiet_hours_summary">Quiet Hours</string>
+    <string name="label_stay_updated_title">Stay Updated</string>
+    <string name="label_stay_updated_desc">You can change these preferences anytime from Notification Preferences.</string>
+    <string name="action_great">Great!</string>
+    <string name="action_go_to_profile">Go to Profile</string>
+
+    <!-- Personal Information Screen -->
+    <string name="title_personal_info">Personal Information</string>
+    <string name="subtitle_personal_info">Manage your personal details</string>
+
+    <string name="msg_info_secure">Your information is secure and used only to improve your farming experience.</string>
+
+    <string name="title_profile_photo">Profile Photo</string>
+    <string name="desc_photo_format">JPG, PNG or WEBP. Max size 2MB.</string>
+    <string name="action_change_photo">Change Photo</string>
+
+    <string name="title_personal_details">Personal Details</string>
+    <string name="label_mobile_number">Mobile Number</string>
+    <string name="label_email_address">Email Address</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_marital_status">Marital Status</string>
+    <string name="label_education">Education</string>
+    <string name="label_occupation">Occupation</string>
+
+    <string name="title_address_details">Address Details</string>
+    <string name="label_address">Address</string>
+    <string name="msg_invalid_email">Enter a valid email address, or leave it empty.</string>
+    <string name="msg_phone_required">Enter your 10-digit mobile number first.</string>
+    <string name="label_address_line1">Address Line 1</string>
+    <string name="hint_address_line1">House no., Building, Street name</string>
+    <string name="label_address_line2">Address Line 2 (Optional)</string>
+    <string name="hint_address_line2">Area, Landmark, Nearby place</string>
+    <string name="action_send_otp">Send OTP</string>
+    <string name="otp_title_mobile">Verify your mobile number</string>
+    <string name="otp_desc_mobile">We will send an OTP to your mobile number</string>
+    <string name="otp_instruction_mobile">Enter the 6-digit OTP sent to your mobile number</string>
+    <string name="otp_title_email">Verify your email</string>
+    <string name="otp_desc_email">We will send an OTP to your email address</string>
+    <string name="otp_instruction_email">Enter the 6-digit OTP sent to your email address</string>
+    <string name="hint_loading">Loading…</string>
+    <string name="hint_none_found">None found</string>
+    <string name="hint_tap_to_retry">Tap to retry</string>
+    <string name="msg_mobile_verified_success">Your mobile number will be verified after successful OTP verification</string>
+    <string name="msg_email_verified_success">Your email will be verified after successful OTP verification</string>
+    <string name="otp_empty" translatable="false"></string>
+    <string name="otp_resend_in">Resend OTP in %1$s</string>
+    <string name="otp_try_again_in">Try again in %1$s</string>
+    <string name="otp_resend_ready">Didn\'t get the code? You can resend it now.</string>
+    <string name="action_resend_otp">Resend OTP</string>
+    <string name="otp_send_first">Tap \"Send OTP\" first.</string>
+    <string name="otp_details_changed">You changed your mobile number or email, so please request a new code.</string>
+    <string name="otp_verified">Verified Successfully</string>
+    <string name="otp_verification_complete">Verification Complete</string>
+    <string name="label_pincode">Pincode</string>
+    <string name="label_village_city">Village / City</string>
+    <string name="label_taluka">Taluka</string>
+
+    <string name="action_save_changes">Save Changes</string>
+    <string name="msg_profile_saved">Profile updated successfully!</string>
+
+    <!-- Farm Information Screen -->
+    <string name="title_farm_info_screen">Farm Information</string>
+    <string name="subtitle_farm_info_screen">View and edit your farm details</string>
+
+    <string name="action_edit_farm">Edit Farm</string>
+    <string name="badge_primary_farm">Primary Farm</string>
+    <string name="label_established">Established: %1$s</string>
+    <string name="label_farm_type_overview">Farm Type: %1$s</string>
+
+    <string name="title_farm_details_card">Farm Details</string>
+    <string name="label_farm_type">Farm Type</string>
+    <string name="label_total_land_owned">Total Land Owned (Acres)</string>
+    <string name="label_irrigation_type">Irrigation Type</string>
+    <string name="label_primary_soil">Primary Soil Type</string>
+    <string name="label_water_source">Water Source</string>
+    <string name="label_description">Description</string>
+
+    <string name="title_farm_fields">Farm Fields</string>
+
+    <string name="format_soil_irrigation">Soil Type: %1$s  •  Irrigation: %2$s</string>
+    <string name="format_acres_field">%1$s Acres</string>
+
+    <!-- Address Management Screen -->
+    <string name="title_address_management">Personal Address</string>
+    <string name="subtitle_address_management">Manage your saved addresses</string>
+    <string name="action_add_new_address">Add New Address</string>
+    <string name="msg_address_banner">Add and manage all your farm, home, and office addresses.</string>
+
+    <string name="badge_primary_address">Primary Address</string>
+    <string name="badge_home_address">Home Address</string>
+    <string name="badge_office_address">Office Address</string>
+    <string name="badge_warehouse_address">Storage / Warehouse</string>
+
+    <string name="action_set_primary">Set as Primary</string>
+    <string name="action_set_default">Set as Default</string>
+    <string name="msg_is_primary_address">This is your primary address</string>
+
+    <string name="note_address_warning">Note: You can set only one primary address. This address will be used for bookings, services and important communication.</string>
+
+    <!-- Bank & Payment Details -->
+    <string name="title_bank_payment">Bank &amp; Payment Details</string>
+    <string name="subtitle_bank_payment">Manage your bank accounts and payment methods</string>
+    <string name="msg_payment_info_secure">Your payment information is secure and encrypted.</string>
+    <string name="header_bank_accounts">Bank Accounts</string>
+    <string name="action_add_new_bank">+ Add New Bank Account</string>
+    <string name="badge_primary_account">Primary Account</string>
+    <string name="status_active">Active</string>
+    <string name="label_account_type_list">Account Type</string>
+    <string name="label_ifsc_code_list">IFSC Code</string>
+    <string name="label_upi_id_list">UPI ID</string>
+    <string name="action_default_for_payouts">Default for Payouts</string>
+    <string name="header_payment_methods">Payment Methods</string>
+    <string name="label_upi">UPI</string>
+    <string name="label_debit_card">Debit Card</string>
+    <string name="label_net_banking">Net Banking</string>
+    <string name="header_transaction_history">Transaction History</string>
+    <string name="subtitle_transaction_history">View your recent transactions and payment history</string>
+    <string name="msg_payment_help">For any payment related issues, contact our support team.</string>
+
+    <!-- Add Bank Account -->
+    <string name="title_add_bank_account">Add New Bank Account</string>
+    <string name="subtitle_add_bank_account">Enter your bank account details securely</string>
+    <string name="header_account_info">Account Information</string>
+    <string name="label_select_bank">Select Bank</string>
+    <string name="hint_select_bank">Search your bank</string>
+    <string name="label_account_holder">Account Holder Name</string>
+    <string name="hint_account_holder">Enter account holder name</string>
+    <string name="label_account_number">Account Number</string>
+    <string name="hint_account_number">Enter account number</string>
+    <string name="label_confirm_account_number">Confirm Account Number</string>
+    <string name="hint_confirm_account_number">Re-enter account number</string>
+    <string name="label_ifsc_code">IFSC Code</string>
+    <string name="hint_ifsc_code">Enter IFSC code</string>
+    <string name="action_find_ifsc">Find IFSC</string>
+    <string name="label_account_type_form">Account Type</string>
+    <string name="type_savings">Savings</string>
+    <string name="type_current">Current</string>
+    <string name="type_salary">Salary</string>
+    <string name="header_branch_info">Branch Information</string>
+    <string name="label_branch_name">Branch Name</string>
+    <string name="hint_branch_name">Enter branch name</string>
+    <string name="label_branch_address">Branch Address</string>
+    <string name="hint_branch_address">Enter branch address</string>
+    <string name="header_upi_info">UPI Information (Optional)</string>
+    <string name="label_upi_id">UPI ID</string>
+    <string name="hint_upi_id">Enter UPI ID (e.g. name@upi)</string>
+    <string name="msg_upi_usage">This will be used for refunds and easy transactions.</string>
+    <string name="label_upload_passbook">Upload Passbook / Cancelled Cheque (Optional)</string>
+    <string name="desc_upload_passbook">Upload clear image for account verification</string>
+    <string name="action_tap_to_upload">Tap to upload</string>
+    <string name="msg_upload_formats">JPG, PNG or PDF (Max size 5MB)</string>
+    <string name="header_important_note">Important Note</string>
+    <string name="note_bank_1">Ensure account number and IFSC code are correct.</string>
+    <string name="note_bank_2">This account will be used for payouts and refunds.</string>
+    <string name="note_bank_3">You can set this account as primary after adding.</string>
+    <string name="action_save_bank_account">Save Bank Account</string>
+
+    <!-- Bank Success -->
+    <string name="title_bank_success">Bank Account Added Successfully</string>
+    <string name="msg_bank_added_title">Bank Account Added!</string>
+    <string name="msg_bank_added_desc">Your bank account has been added successfully.</string>
+    <string name="msg_account_secure">Your Account is Secure</string>
+    <string name="msg_security_desc">We use bank-level security to protect your information. You can manage your accounts anytime from Bank &amp; Payment Details.</string>
+    <string name="action_go_to_bank_details">Go to Bank &amp; Payment Details</string>
+    <string name="action_back_to_profile">Back to Profile</string>
+
+    <!-- Language Selection Strings -->
+    <string name="title_language">Language</string>
+    <string name="subtitle_language">Choose your preferred language</string>
+    <string name="banner_select_language">Select the language you want to use in the app.</string>
+    <string name="header_app_language">App Language</string>
+    <string name="header_about_language">About Language</string>
+    <string name="desc_about_language">Changing the language will update the app experience. Some content may still appear in English.</string>
+    <string name="action_save_language">Save Language</string>
+
+    <string name="lang_english">English (US)</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="lang_hindi_sub">हिंदी</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+    <string name="lang_gujarati_sub">ગુજરાતી</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_marathi_sub">मराठी</string>
+    <string name="lang_punjabi">ਪੰਜਾਬી (Punjabi)</string>
+    <string name="lang_punjabi_sub">ਪੰਜਾਬੀ</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_tamil_sub">தமிழ்</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_telugu_sub">తెలుగు</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_kannada_sub">ಕನ್ನಡ</string>
+    <string name="lang_bengali">বাংলা (Bengali)</string>
+    <string name="lang_bengali_sub">বাংলা</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_malayalam_sub">മലയാളം</string>
+
+    <string name="title_language_updated">Language Updated</string>
+    <string name="msg_lang_updated_title">Language Updated Successfully!</string>
+    <string name="msg_lang_updated_desc">Your app language has been changed.\nYou can update it anytime from settings.</string>
+    <string name="header_selected_language">Selected Language</string>
+    <string name="badge_active">Active</string>
+    <string name="label_changes_reflect">Changes will reflect across the app.</string>
+    <string name="action_continue_btn">Continue</string>
+
+    <!-- Help Center Strings -->
+    <string name="title_help_center">Help Center</string>
+    <string name="subtitle_help_center">Find answers to your questions and get the help you need</string>
+    <string name="hint_search_help">Search for help topics...</string>
+
+    <string name="header_immediate_help">Need immediate help?</string>
+    <string name="desc_immediate_help">Our support team is here for you.</string>
+    <string name="action_contact_support_outline">Contact Support</string>
+
+    <string name="header_popular_topics">Popular Topics</string>
+    <string name="action_view_all_help">View All</string>
+
+    <string name="topic_my_account">My Account</string>
+    <string name="desc_my_account">Update profile, change password, and more</string>
+    <string name="topic_farm_mgmt">Farm Management</string>
+    <string name="desc_farm_mgmt">Manage farms, fields, and crop details</string>
+    <string name="topic_bookings">Bookings</string>
+    <string name="desc_bookings">How to book services and view your bookings</string>
+    <string name="topic_payments">Payments &amp; Refunds</string>
+    <string name="desc_payments">Payment methods, transactions, and refunds</string>
+    <string name="topic_notif_pref">Notifications</string>
+    <string name="desc_notif_pref">Manage alerts and notification preferences</string>
+    <string name="topic_privacy">Privacy &amp; Security</string>
+    <string name="desc_privacy">Keep your account and data secure</string>
+
+    <string name="header_top_questions">Top Questions</string>
+    <string name="faq_prefix">Q. </string>
+    <string name="q_update_profile">How do I update my profile information?</string>
+    <string name="q_add_farm">How can I add a new farm?</string>
+    <string name="q_book_service">How do I book a service?</string>
+    <string name="q_payment_methods">What payment methods are accepted?</string>
+    <string name="q_reset_password">How can I reset my password?</string>
+
+    <string name="header_still_need_help">Still need help?</string>
+    <string name="desc_still_need_help">Can\'t find the answer you\'re looking for?\nOur support team is ready to assist you.</string>
+    <string name="action_contact_support_filled">Contact Support</string>
+
+    <!-- Contact Support Screen Strings -->
+    <string name="title_contact_support">Contact Support</string>
+    <string name="subtitle_contact_support">We\'re here to help you</string>
+
+    <string name="header_message_away">Need help? We\'re just a message away!</string>
+    <string name="desc_message_away">Our support team is ready to assist you with any questions or issues.</string>
+
+    <string name="header_how_to_contact">How would you like to contact us?</string>
+
+    <string name="option_live_chat">Live Chat</string>
+    <string name="desc_live_chat">Chat with our support team</string>
+    <string name="status_available">Available 24/7</string>
+
+    <string name="option_email_support">Email Support</string>
+    <string name="desc_email_support">Send us an email and we\'ll respond</string>
+    <string name="status_response_time">Within 24 hours</string>
+
+    <string name="option_call_support">Call Support</string>
+    <string name="desc_call_support">Speak with our support team</string>
+    <string name="status_call_hours">9:00 AM - 6:00 PM</string>
+
+    <string name="header_send_message">Send us a message</string>
+    <string name="label_subject">Subject</string>
+    <string name="hint_select_subject">Select a subject</string>
+    <string name="label_your_message">Your Message</string>
+    <string name="hint_message_issue">Describe your issue or question...</string>
+    <string name="label_attach_screenshot">Attach Screenshot (Optional)</string>
+    <string name="action_upload_file">Upload File</string>
+    <string name="desc_upload_limit">JPG, PNG or PDF (Max. 5MB)</string>
+    <string name="action_send_message">Send Message</string>
+
+    <string name="header_support_info">Support Information</string>
+    <string name="label_support_hours">Support Hours</string>
+    <string name="value_support_hours">9:00 AM - 6:00 PM (Mon - Sat)</string>
+    <string name="label_response_time">Response Time</string>
+    <string name="value_response_time">We usually respond within a few minutes.</string>
+
+    <string name="header_satisfaction_priority">Your satisfaction is our priority.</string>
+    <string name="desc_satisfaction">We\'re committed to providing you with the best support experience.</string>
+
+    <!-- Message Sent Screen Strings -->
+    <string name="title_message_sent">Message Sent</string>
+    <string name="msg_sent_headline">Your message has been sent!</string>
+    <string name="msg_sent_desc">Thank you for reaching out to us.\nOur support team has received your message and\nwill get back to you shortly.</string>
+
+    <string name="header_whats_next">What happens next?</string>
+    <string name="step_received_title">We\'ve received your message</string>
+    <string name="step_received_desc">Our team will review your message.</string>
+    <string name="step_respond_title">We\'ll respond soon</string>
+    <string name="step_respond_desc">You\'ll receive a reply via email.</string>
+    <string name="step_update_title">Stay updated</string>
+    <string name="step_update_desc">You can track the status in your support history.</string>
+
+    <string name="label_support_ref_id">Support Reference ID</string>
+    <string name="desc_support_ref_id">Use this ID for any future communication.</string>
+    <string name="dummy_ref_id">SR-250518-0001</string>
+    <string name="msg_id_copied">Reference ID copied to clipboard</string>
+
+    <string name="header_immediate_help_chat">Need immediate help?</string>
+    <string name="desc_immediate_help_chat">Our support team is available 24/7 via live chat.</string>
+    <string name="action_start_live_chat">Start Live Chat</string>
+
+    <string name="action_go_to_history">Go to Support History</string>
+
+    <!-- About Us Screen Strings -->
+    <string name="title_about_us">About Us</string>
+    <string name="subtitle_about_us">Learn more about our mission, values, and the team behind the app</string>
+
+    <string name="header_about_hero">Empowering Farmers, Growing Together</string>
+    <string name="desc_about_hero">We\'re dedicated to simplifying farm management and connecting farmers with the right tools, services, and opportunities to grow sustainably.</string>
+
+    <string name="header_mission_vision">Our Mission, Vision &amp; Values</string>
+    <string name="title_mission">Our Mission</string>
+    <string name="desc_mission">To empower farmers with technology and resources that make farming more productive, profitable, and sustainable.</string>
+    <string name="title_vision">Our Vision</string>
+    <string name="desc_vision">To build a digital ecosystem that transforms agriculture and improves the lives of farmers across the country.</string>
+    <string name="title_values">Our Values</string>
+    <string name="desc_values">We believe in trust, integrity, innovation, and putting farmers first in everything we do.</string>
+
+    <string name="header_what_we_do">What We Do</string>
+    <string name="feature_farm_mgmt">Farm Management</string>
+    <string name="desc_feature_farm_mgmt">Manage your farms, crops, fields and operations easily.</string>
+    <string name="feature_service_booking">Service Booking</string>
+    <string name="desc_feature_service_booking">Book agricultural services and track bookings.</string>
+    <string name="feature_secure_payments">Secure Payments</string>
+    <string name="desc_feature_secure_payments">Make secure payments with multiple options.</string>
+    <string name="feature_smart_alerts">Smart Alerts</string>
+    <string name="desc_feature_smart_alerts">Get timely updates and important notifications.</string>
+
+    <string name="header_our_journey">Our Journey</string>
+    <string name="journey_2024">2024</string>
+    <string name="desc_journey_2024">Our journey began with a simple idea - to make farming easier and more connected through technology.</string>
+    <string name="journey_today">Today</string>
+    <string name="desc_journey_today">We are proud to support thousands of farmers by providing innovative solutions and trustworthy services.</string>
+    <string name="journey_future">The Future</string>
+    <string name="desc_journey_future">We continue to innovate and expand our offerings to build a stronger, smarter farming community.</string>
+
+    <string name="header_our_team">Our Team</string>
+    <string name="desc_our_team">A passionate team working for farmers and with farmers.</string>
+    <string name="action_meet_team">Meet the Team ></string>
+
+    <string name="header_here_for_you">We\'re here for you</string>
+    <string name="desc_here_for_you">Have questions or feedback? We\'d love to hear from you.</string>
+
+    <!-- Privacy & Security Screen Strings -->
+    <string name="title_privacy_security">Privacy &amp; Security</string>
+    <string name="subtitle_privacy_security">Manage your privacy preferences and keep your account secure</string>
+    <string name="banner_privacy_priority">We prioritize the security of your information and give you full control over your data.</string>
+
+    <string name="header_account_security">Account Security</string>
+    <string name="sub_account_security">Keep your account safe and secure</string>
+
+    <string name="menu_change_password">Change Password</string>
+    <string name="sub_change_password">Update your password regularly</string>
+    <string name="menu_two_factor">Two-Factor Authentication</string>
+    <string name="sub_two_factor">Add an extra layer of security</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="menu_trusted_devices">Trusted Devices</string>
+    <string name="sub_trusted_devices">Manage devices that have access to your account</string>
+    <string name="value_devices_count">2 Devices</string>
+
+    <string name="header_privacy_settings">Privacy Settings</string>
+    <string name="sub_privacy_settings">Control how your information is used</string>
+    <string name="menu_profile_visibility">Profile Visibility</string>
+    <string name="sub_profile_visibility">Choose who can see your profile information</string>
+    <string name="status_public">Public</string>
+    <string name="menu_data_sharing">Data Sharing</string>
+    <string name="sub_data_sharing">Manage how your data is shared</string>
+    <string name="status_limited">Limited</string>
+    <string name="menu_recommendations">Personalized Recommendations</string>
+    <string name="sub_recommendations">Manage personalized suggestions and offers</string>
+    <string name="menu_comm_pref">Communication Preferences</string>
+    <string name="sub_comm_pref">Choose how we communicate with you</string>
+
+    <string name="header_data_activity">Data &amp; Activity</string>
+    <string name="sub_data_activity">Review and manage your account data</string>
+    <string name="menu_download_data">Download My Data</string>
+    <string name="sub_download_data">Download a copy of your account data</string>
+    <string name="menu_delete_account">Delete Account</string>
+    <string name="sub_delete_account">Permanently delete your account and data</string>
+
+    <string name="banner_privacy_footer_title">Your privacy is important to us.</string>
+    <string name="banner_privacy_footer_desc">We never share your information without your permission.</string>
+
+    <!-- Blogs Screen Strings -->
+    <string name="title_company_blogs">Company Blogs</string>
+    <string name="subtitle_company_blogs">Latest updates, insights and news</string>
+    <string name="hint_search_blogs">Search blogs...</string>
+
+    <string name="cat_all">All</string>
+    <string name="cat_tech">Technology</string>
+    <string name="cat_farming_tips">Farming Tips</string>
+    <string name="cat_company_news">Company News</string>
+    <string name="cat_success_stories">Success Stories</string>
+
+    <string name="format_read_time">%1$d min read</string>
+    <string name="label_key_benefits">Key Benefits</string>
+
+    <!-- Video Guides Screen Strings -->
+    <string name="title_video_guides_screen">Video Guides</string>
+    <string name="subtitle_video_guides">Learn how to use our drone services</string>
+    <string name="hint_search_videos">Search videos...</string>
+
+    <string name="cat_all_videos">All Videos</string>
+    <string name="cat_how_to_use">How to Use the App</string>
+    <string name="cat_drone_spraying">Drone Spraying</string>
+    <string name="cat_safety_tips">Safety &amp; Tips</string>
+
+    <string name="badge_featured">Featured</string>
+    <string name="format_views">%1$s views</string>
+    <string name="format_duration_detail">%1$d min %2$d sec</string>
+    <string name="header_about_video">About this video</string>
+    <string name="header_what_you_learn">What you\'ll learn</string>
+    <string name="header_related_videos">Related Videos</string>
+
+    <!-- Daily Work / Multi-day Order Strings -->
+    <string name="title_daily_work_report">Daily Work Report</string>
+    <string name="subtitle_daily_work">Track progress and usage across multiple days</string>
+
+    <string name="msg_day_saved_format">Day %1$d Saved Successfully!</string>
+    <string name="msg_resume_tomorrow">You can resume this order tomorrow.</string>
+    <string name="msg_welcome_back">Welcome back!</string>
+    <string name="msg_resume_desc">Continue spraying the remaining area.</string>
+
+    <string name="header_todays_work">Today\'s Work Details</string>
+    <string name="header_overall_progress">Overall Progress</string>
+    <string name="header_order_control">Order Control</string>
+    <string name="header_day_wise_summary">Day Wise Summary</string>
+
+    <string name="label_target_area">Target Area</string>
+    <string name="label_completed_today">Completed Today</string>
+    <string name="label_remaining_total">Total Remaining</string>
+
+    <string name="action_pause_order">Pause Order</string>
+    <string name="desc_pause_order">Temporarily pause this order</string>
+    <string name="action_resume_order">Resume Order</string>
+    <string name="desc_resume_order">Continue spraying work</string>
+    <string name="action_complete_order">Complete Order</string>
+    <string name="desc_complete_order">Mark this order as complete</string>
+
+    <string name="action_save_day_finish">Save Day %1$d &amp; Finish for Today</string>
+    <string name="action_go_order_summary">Go to Order Summary</string>
+    <string name="action_complete_submit_report">Complete Order &amp; Submit Final Report</string>
+
+    <string name="msg_order_success_headline">Order Completed Successfully!</string>
+    <string name="msg_order_success_desc">You have completed the entire order.\nThank you for your excellent work.</string>
+
+    <string name="label_day_count_format">Day %1$d</string>
+    <string name="label_day_today_format">Day %1$d (Today)</string>
+
+    <string name="label_work_report">Work Report</string>
+    <string name="label_financial_summary">Financial Summary</string>
+    <string name="label_total_working_days">Total Working Days</string>
+    <string name="label_work_completion_time">Work Completion Time</string>
+
+    <string name="msg_final_report_submitted">Final Report Submitted Successfully!</string>
+    <string name="msg_final_report_desc">Your final report has been submitted and recorded.\nYou can download the report and invoice for your records.</string>
+    <string name="action_back_to_orders">Back to Orders</string>
+
+    <!-- Testimonials & Insights -->
+    <string name="title_testimonials_full">Farmer Testimonials</string>
+    <string name="subtitle_testimonials">See what farmers say about our drone services</string>
+    <string name="label_average_rating">Average Rating</string>
+    <string name="label_farmers_reviewed">Farmers Reviewed</string>
+    <string name="label_satisfaction_rate">Satisfaction Rate</string>
+    <string name="header_service_quality">Service Quality Overview</string>
+    <string name="quality_pilot_service">Pilot Service</string>
+    <string name="quality_crop_results">Crop Results</string>
+    <string name="quality_timeliness">Timeliness</string>
+    <string name="quality_support">Support</string>
+
+    <string name="filter_all_reviews">All Reviews</string>
+    <string name="filter_spraying">Spraying Service</string>
+    <string name="filter_pilot">Pilot Reviews</string>
+    <string name="header_farmer_reviews">Farmer Reviews</string>
+    <string name="action_load_more">Load More Reviews</string>
+    <string name="header_video_testimonials">Video Testimonials</string>
+    <string name="action_share_experience">Share Your Experience</string>
+    <string name="desc_share_experience">Help other farmers by sharing your feedback</string>
+
+    <string name="header_performance_insights">Performance Insights</string>
+    <string name="label_monthly_sat">Monthly Satisfaction</string>
+    <string name="label_happy_farmers">Happy Farmers</string>
+    <string name="label_acres_covered_total">Acres Covered</string>
+    <string name="label_yield_improvement">Yield Improvement</string>
+    <string name="header_ratings_by_crop">Ratings by Crop Type</string>
+    <string name="header_why_choose_us">Why Farmers Choose Our Service</string>
+    <string name="reason_time_saving">Time Saving</string>
+    <string name="reason_high_accuracy">High Accuracy</string>
+    <string name="reason_cost_effective">Cost Effective</string>
+    <string name="reason_better_yield">Better Yield</string>
+    <string name="reason_reliable_support">Reliable Support</string>
+
+    <string name="header_farmer_stories">More Farmer Stories</string>
+    <string name="header_submit_review">Submit Your Review</string>
+    <string name="desc_submit_review">Your feedback helps us improve and serve you better.</string>
+    <string name="action_write_review">Write a Review</string>
+
+    <string name="impact_acres_sprayed">1,25,000+ Acres Successfully Sprayed</string>
+    <string name="label_districts_covered">Districts Covered</string>
+    <string name="header_farmer_support">Farmer Support</string>
+    <string name="action_ask_expert">Ask an Expert</string>
+    <string name="action_report_issue">Report an Issue</string>
+    <string name="action_share_app">Share the App</string>
+    <string name="footer_trust_msg">Thank you for trusting our services!\nWe are committed to your success.</string>
+
+    <!-- Crop Advisory Logic (Merged) -->
+    <string name="title_crop_advisory_screen">Crop Advisory</string>
+    <string name="subtitle_crop_advisory_screen">Smart advice to improve your crop yield</string>
+
+    <string name="label_current_crop">Current Crop</string>
+    <string name="crop_name_rice">Rice</string>
+    <string name="crop_location">Field A • 12.5 Acres</string>
+    <string name="btn_change_crop">Change Crop</string>
+
+    <string name="tab_overview">Overview</string>
+    <string name="tab_crop_health">Crop Health</string>
+    <string name="tab_recommendations">Recommendations</string>
+    <string name="tab_pest_disease">Pest &amp; Disease</string>
+    <string name="tab_calendar">Calendar</string>
+
+    <string name="title_todays_advisory">Today\'s Advisory</string>
+    <string name="date_today">22 May 2026</string>
+    <string name="desc_todays_advisory">Your rice crop is in Tillering stage and overall condition is good. Follow the recommendations to maintain good yield.</string>
+    <string name="lbl_growth_stage">Growth Stage</string>
+    <string name="val_tillering">Tillering</string>
+    <string name="lbl_crop_health">Crop Health</string>
+    <string name="val_good">Good</string>
+    <string name="lbl_weather_risk">Weather Risk</string>
+    <string name="val_low">Low</string>
+
+    <string name="title_quick_tips">Quick Tips for Today</string>
+    <string name="tip_1_title">Irrigation</string>
+    <string name="tip_1_desc">Maintain 2–3 cm water level in the field.</string>
+    <string name="tip_2_title">Fertilizer</string>
+    <string name="tip_2_desc">Apply Urea 35 kg/acre in the field.</string>
+    <string name="tip_3_title">Weed Control</string>
+    <string name="tip_3_desc">Check for weeds and remove manually.</string>
+
+    <string name="title_weather_forecast">Weather Forecast</string>
+    <string name="action_full_forecast">View Full Forecast ></string>
+    <string name="weather_location">Rajkot, Gujarat</string>
+    <string name="weather_current_temp">28°C</string>
+    <string name="weather_condition">Partly Cloudy</string>
+    <string name="lbl_humidity">Humidity</string>
+    <string name="val_humidity">65%</string>
+    <string name="lbl_wind">Wind</string>
+    <string name="val_wind">12 km/h</string>
+    <string name="lbl_rain_chance">Rain Chance</string>
+    <string name="val_rain_chance">10%</string>
+
+    <string name="day_fri_adv">Fri</string>
+    <string name="day_sat_adv">Sat</string>
+    <string name="day_sun_adv">Sun</string>
+    <string name="day_mon_adv">Mon</string>
+    <string name="day_tue_adv">Tue</string>
+    <string name="date_22">22 May</string>
+    <string name="date_23">23 May</string>
+    <string name="date_24">24 May</string>
+    <string name="date_25">25 May</string>
+    <string name="date_26">26 May</string>
+
+    <string name="desc_ai_overview_banner">Based on current weather and crop condition, we recommend balanced fertilization and regular field monitoring.</string>
+
+    <string name="title_latest_advisory">Latest Advisory</string>
+    <string name="tag_nutrient_mgmt">Nutrient Management</string>
+    <string name="adv_1_title">Top Dressing at Tillering Stage</string>
+    <string name="adv_1_desc">Apply urea @ 35 kg/acre with sufficient irrigation for better tiller development.</string>
+    <string name="tag_pest_alert">Pest Alert</string>
+    <string name="adv_2_title">Stem Borer Monitoring</string>
+    <string name="adv_2_desc">Check for stem borer damage. Install pheromone traps and monitor regularly.</string>
+
+    <string name="title_ask_advisory">Ask for Advisory</string>
+    <string name="desc_ask_advisory">Upload clear images of your crop and describe your concern. Our experts will review and provide recommendations.</string>
+    <string name="label_upload_images">Upload Crop Images</string>
+    <string name="desc_upload_images">JPG, PNG up to 10 MB each</string>
+    <string name="btn_choose_images">Choose Images</string>
+
+    <string name="title_tips">Tips for better results</string>
+    <string name="tip_1">• Take clear photos in daylight</string>
+    <string name="tip_2">• Capture affected area closely</string>
+    <string name="tip_3">• Include multiple angles</string>
+    <string name="tip_4">• Show both leaves and overall crop</string>
+
+    <string name="label_describe_concern">Describe your concern (optional)</string>
+    <string name="hint_describe_concern">E.g. Leaves are turning yellow and dry, insects on the leaves...</string>
+    <string name="btn_submit_advisory">Submit to Advisory</string>
+
+    <string name="title_my_requests">My Advisory Requests</string>
+    <string name="status_under_review">Under Review</string>
+    <string name="desc_under_review">Our experts are analyzing your request.</string>
+    <string name="banner_expert_notify">You will be notified when our experts respond to your request.</string>
+
+    <string name="title_recent_feedback">Recent Advisory &amp; Feedback</string>
+    <string name="label_helpful">Helpful?</string>
+
+    <string name="title_need_help">Need Help?</string>
+    <string name="desc_need_help_advisory">Talk to our agriculture experts.</string>
+
+    <string name="request_id_1_adv">Request ID: ADV-2187</string>
+    <string name="request_date_1_adv">22 May 2026, 08:45 AM</string>
+    <string name="label_concern_adv">Concern</string>
+    <string name="concern_desc_1_adv">Yellow spots on leaves and slow growth.</string>
+    <string name="expected_response_adv">Expected response by\n22 May 2026, 06:00 PM</string>
+
+    <string name="request_id_2_adv">Request ID: ADV-2051</string>
+    <string name="request_date_2_adv">18 May 2026</string>
+    <string name="label_advice_adv">Advice:</string>
+    <string name="advice_desc_1_adv">Use balanced fertilizer and ensure proper irrigation.</string>
+
+    <string name="title_crop_health_screen">Crop Health</string>
+    <string name="subtitle_crop_health">Monitor and improve the health of your crops</string>
+    <string name="sowing_date">Sowing Date: 15 Mar 2026</string>
+
+    <string name="title_overall_health">Overall Crop Health</string>
+    <string name="health_percentage">78%</string>
+    <string name="health_status_good">Good</string>
+    <string name="desc_crop_healthy">Your crop is healthy.\nKeep following the recommended practices.</string>
+
+    <string name="title_health_factors">Health Factors</string>
+    <string name="factor_growth">Growth</string>
+    <string name="factor_nutrient">Nutrient Status</string>
+    <string name="factor_water">Water Management</string>
+    <string name="status_average_text">Average</string>
+    <string name="factor_pest">Pest &amp; Disease</string>
+
+    <string name="title_growth_stage">Growth Stage</string>
+    <string name="stage_sowing">Sowing</string>
+    <string name="stage_germination">Germination</string>
+    <string name="stage_vegetative">Vegetative</string>
+    <string name="stage_tillering">Tillering</string>
+    <string name="stage_panicle">Panicle Initiation</string>
+    <string name="stage_flowering">Flowering</string>
+    <string name="stage_maturity">Maturity</string>
+
+    <string name="title_field_observations">Field Observations</string>
+    <string name="obs_plant_height">Plant Height</string>
+    <string name="val_plant_height">56 cm</string>
+    <string name="obs_leaf_color">Leaf Color</string>
+    <string name="val_leaf_color">Good</string>
+    <string name="desc_healthy_green">Healthy green</string>
+    <string name="obs_leaf_area">Leaf Area Index</string>
+    <string name="val_leaf_area">3.2</string>
+    <string name="desc_optimal">Optimal</string>
+    <string name="obs_weed_count">Stand Count</string>
+    <string name="val_weed_count">320/m²</string>
+
+    <string name="title_last_visit">Last Field Visit</string>
+    <string name="visit_datetime">20 May 2026, 08:30 AM</string>
+    <string name="visit_by">by Mahesh Parmar</string>
+    <string name="btn_view_report">View Visit Report</string>
+
+    <string name="title_issue_detection">Issue Detection</string>
+    <string name="issue_1_title">Nutrient Deficiency</string>
+    <string name="issue_1_desc">Low Nitrogen</string>
+    <string name="issue_2_title">Disease Risk</string>
+    <string name="issue_2_desc">Blast Disease</string>
+    <string name="issue_3_title">Pest Risk</string>
+    <string name="issue_3_desc">Brown Planthopper</string>
+    <string name="issue_4_title">Weed Presence</string>
+    <string name="issue_4_desc">Low</string>
+    <string name="tag_moderate_risk">Moderate Risk</string>
+    <string name="tag_low_risk">Low Risk</string>
+    <string name="tag_pest_risk">Pest Risk</string>
+    <string name="tag_weed_risk">Weed Presence</string>
+
+    <string name="title_pro_tip">Pro Tip</string>
+    <string name="desc_pro_tip">Maintain proper water level and apply recommended nitrogen for better tillering and higher yield.</string>
+    <string name="action_all_tips">View All Tips ></string>
+
+    <string name="title_recommendations_screen">Recommendations</string>
+    <string name="subtitle_recommendations">Personalized recommendations for better yield</string>
+
+    <string name="title_recommended_today">Recommended for Today</string>
+    <string name="tag_nutrition">NUTRITION</string>
+    <string name="rec_1_title">Apply Urea</string>
+    <string name="rec_1_desc">Apply Urea @ 35 kg/acre to support healthy growth during tillering stage.</string>
+    <string name="best_time_evening">Best Time: Today evening</string>
+
+    <string name="tag_irrigation">IRRIGATION</string>
+    <string name="rec_2_title">Maintain Water Level</string>
+    <string name="rec_2_desc">Maintain 2–3 cm water level in the field for better tillering.</string>
+    <string name="best_time_today">Best Time: Today</string>
+
+    <string name="tag_pest_mgmt">PEST MANAGEMENT</string>
+    <string name="rec_3_title">Monitor Brown Planthopper</string>
+    <string name="rec_3_desc">Population is increasing. Regular monitoring recommended.</string>
+
+    <string name="title_upcoming">Upcoming Recommendations</string>
+    <string name="action_view_calendar">View Calendar ></string>
+
+    <string name="upc_1_date">25\nMay</string>
+    <string name="upc_1_title">Apply Potash</string>
+    <string name="upc_1_desc">Apply MOP @ 20 kg/acre to improve grain filling.</string>
+    <string name="in_3_days">In 3 days</string>
+
+    <string name="upc_2_date">28\nMay</string>
+    <string name="upc_2_title">Foliar Spray</string>
+    <string name="upc_2_desc">Use 2% Zinc Sulphate + 0.5% Urea for better yield.</string>
+    <string name="in_6_days">In 6 days</string>
+
+    <string name="upc_3_date">02\nJun</string>
+    <string name="upc_3_title">Weed Control</string>
+    <string name="upc_3_desc">Apply recommended herbicide for weed control.</string>
+    <string name="in_11_days">In 11 days</string>
+
+    <string name="title_smart_rec">Smart Recommendation</string>
+    <string name="tag_beta">Beta</string>
+    <string name="desc_smart_rec">These recommendations are generated using AI based on your field data, weather and crop condition.</string>
+
+    <string name="title_recommendation_details">Recommendation Details</string>
+    <string name="subtitle_recommendation_details">Detailed guidance for this recommendation</string>
+
+    <string name="tag_recommended">Recommended</string>
+    <string name="date_rec_details">Date: 22 May 2026</string>
+
+    <string name="title_why_recommended">Why this is recommended?</string>
+    <string name="desc_why_recommended">Soil nitrogen levels are low and crop is in tillering stage. Applying urea now will help in better tiller production, leaf growth and higher yield.</string>
+
+    <string name="title_rec_details_grid">Recommendation Details</string>
+    <string name="grid_val_urea">Urea (46% N)</string>
+    <string name="grid_lbl_fertilizer">Fertilizer</string>
+    <string name="grid_val_dosage">35 kg/acre</string>
+    <string name="grid_lbl_dosage">Dosage</string>
+    <string name="grid_val_broadcast">Broadcast</string>
+    <string name="grid_lbl_method">Method</string>
+    <string name="grid_val_today_eve">Today evening</string>
+    <string name="grid_lbl_best_time">Best Time</string>
+    <string name="grid_val_tillering">Tillering Stage</string>
+    <string name="grid_lbl_crop_stage">Crop Stage</string>
+
+    <string name="title_how_to_apply">How to Apply?</string>
+    <string name="rec_step_1">Ensure field is not under standing water.</string>
+    <string name="rec_step_2">Broadcast urea uniformly across the field.</string>
+    <string name="rec_step_3">Irrigate lightly after 1 day if no rainfall is expected.</string>
+    <string name="rec_step_4">Avoid applying urea before heavy rain.</string>
+
+    <string name="title_expected_benefits">Expected Benefits</string>
+    <string name="benefit_tillers">More tillers</string>
+    <string name="benefit_leaves">Greener leaves</string>
+    <string name="benefit_growth">Better growth</string>
+    <string name="benefit_yield">Higher yield</string>
+
+    <string name="title_precaution">Precaution</string>
+    <string name="desc_precaution">Do not over-apply urea. Follow the recommended dose for better results.</string>
+
+    <string name="lbl_source">Source</string>
+    <string name="val_source">Agri Expert System</string>
+    <string name="lbl_confidence">Confidence</string>
+    <string name="val_confidence">High</string>
+    <string name="btn_download_guide">Download Guide</string>
+    <string name="btn_add_to_calendar">Add to Calendar</string>
+
+    <string name="title_why_rec_irrigation">Why is this recommended?</string>
+    <string name="desc_why_rec_irrigation">Proper water level helps in nutrient uptake, weed suppression and promotes better tiller development in rice crops.</string>
+
+    <string name="grid_lbl_water_level">Water Level</string>
+    <string name="grid_val_water_level">2–3 cm</string>
+    <string name="grid_val_today">Today</string>
+    <string name="grid_val_irrigate_lightly">Irrigate Lightly</string>
+    <string name="grid_lbl_recheck">Recheck After</string>
+    <string name="grid_val_recheck_days">2–3 Days</string>
+
+    <string name="title_how_to_maintain">How to Maintain?</string>
+    <string name="irrigation_step_1">Keep 2–3 cm standing water in the field.</string>
+    <string name="irrigation_step_2">Irrigate lightly if water level goes below 2 cm.</string>
+    <string name="irrigation_step_3">Drain excess water if level exceeds 3 cm.</string>
+    <string name="irrigation_step_4">Recheck water level after 2–3 days.</string>
+
+    <string name="benefit_better_tillering">Better tillering</string>
+    <string name="benefit_nutrient_uptake">Improved nutrient\nuptake</string>
+    <string name="benefit_healthy_crop">Healthy crop\ngrowth</string>
+
+    <string name="desc_precaution_irrigation">Avoid water stagnation for more than 5–6 days. Ensure proper drainage.</string>
+
+    <string name="pest_rec_title">Monitor Brown Planthopper</string>
+    <string name="pest_rec_desc">Population is increasing. Regular monitoring recommended.</string>
+    <string name="pest_rec_action_prefix">Action:</string>
+    <string name="pest_rec_action_value">Monitor &amp; install light traps</string>
+
+    <string name="title_why_rec_pest">Why this is recommended?</string>
+    <string name="desc_why_rec_pest">Brown Planthopper (BPH) can cause significant yield loss by sucking sap from rice plants and transmitting viral diseases. Early monitoring helps in timely action and prevents severe infestation.</string>
+
+    <string name="grid_lbl_pest">Pest</string>
+    <string name="grid_val_bph">Brown Planthopper</string>
+    <string name="grid_lbl_action">Action</string>
+    <string name="grid_val_monitor_trap">Monitor &amp; Trap</string>
+    <string name="grid_val_this_week">This Week</string>
+
+    <string name="title_how_to_monitor">How to Monitor?</string>
+    <string name="pest_step_1">Inspect field randomly in 5–10 locations.</string>
+    <string name="pest_step_2">Check underside of leaves and leaf sheaths.</string>
+    <string name="pest_step_3">Count BPH per hill or per sweep (use sweep net).</string>
+    <string name="pest_step_4">If population is high, take action as advised.</string>
+
+    <string name="title_etl">Economic Threshold Level (ETL)</string>
+    <string name="desc_etl_val">10–15 BPH per hill or\n20–30 per sweep net</string>
+    <string name="desc_etl_note">If count is above ETL, control measures are recommended.</string>
+
+    <string name="title_recommended_action">Recommended Action</string>
+    <string name="action_1_title">Install Light Traps</string>
+    <string name="action_1_desc">Install 1 light trap per acre to attract and reduce adult planthopper population.</string>
+    <string name="action_2_title">Use Neem Extract</string>
+    <string name="tag_optional">(Optional)</string>
+    <string name="action_2_desc">Spray 5% neem seed kernel extract if early infestation is observed.</string>
+
+    <string name="title_signs_of_infestation">Signs of Infestation</string>
+    <string name="sign_1_title">Yellowing of leaves</string>
+    <string name="sign_1_desc">Early Sign</string>
+    <string name="sign_2_title">BPH on leaf sheath</string>
+    <string name="sign_2_desc">High Population</string>
+    <string name="sign_3_title">Nymphs on plant</string>
+    <string name="sign_3_desc">Active Feeding</string>
+    <string name="sign_4_title">Stunted growth</string>
+    <string name="sign_4_desc">Severe Damage</string>
+
+    <string name="desc_precaution_pest">Use control measures only if population exceeds ETL. Avoid unnecessary pesticide use.</string>
+    <string name="val_source_icar">ICAR - Rice Advisory</string>
+
+    <string name="title_pest_disease_screen">Pest &amp; Disease</string>
+    <string name="subtitle_pest_disease_screen">Monitor and improve the health of your crops</string>
+
+    <string name="title_ai_detected">AI Detected Problems</string>
+    <string name="desc_ai_detected">Based on field scan &amp; weather data</string>
+
+    <string name="tag_high">High</string>
+    <string name="tag_medium">Medium</string>
+    <string name="tag_low">Low</string>
+    <string name="prob_1_title">Brown Planthopper</string>
+    <string name="prob_1_action">Immediate action\nrequired</string>
+    <string name="prob_2_title">Leaf Blast</string>
+    <string name="prob_2_action">Monitor regularly</string>
+    <string name="prob_3_title">Stem Borer</string>
+    <string name="prob_3_action">Preventive spray\nrecommended</string>
+
+    <string name="title_problem_details">Problem Details: Brown Planthopper</string>
+    <string name="tag_high_severity">High Severity</string>
+    <string name="title_symptoms">Symptoms</string>
+    <string name="symp_1">Yellowing of leaves</string>
+    <string name="symp_2">Hopper burn</string>
+    <string name="symp_3">Stunted growth</string>
+    <string name="symp_4">Reduced tillering</string>
+    <string name="lbl_healthy_leaf">Healthy Leaf</string>
+    <string name="lbl_infected_leaf">Infected Leaf</string>
+    <string name="lbl_severe_infest">Severe Infestation</string>
+
+    <string name="title_recommended_solution">Recommended Solution</string>
+    <string name="lbl_recommended_product">Recommended Product</string>
+    <string name="tag_ai_recommended">AI Recommended</string>
+    <string name="product_pest_1_name">BISOLIT 200 EC</string>
+    <string name="product_pest_1_chem" formatted="false">(Imidacloprid 17.8% SL)</string>
+    <string name="lbl_dosage">Dosage: 100 ml / Acre</string>
+    <string name="lbl_water">Water: 200 L / Acre</string>
+    <string name="lbl_time">Best Time: Morning or Evening</string>
+    <string name="btn_buy_now">Buy Now</string>
+    <string name="btn_book_drone">Book Drone Spray</string>
+    <string name="action_view_all_pest">View All ></string>
+    <string name="action_view_history">View History ></string>
+    <string name="title_weather_adv">Weather Advisory</string>
+    <string name="weather_adv_main">Rain Expected\nTomorrow</string>
+    <string name="weather_adv_sub">Recommended to\nspray today</string>
+
+    <string name="title_alternative_products">Alternative Products</string>
+    <string name="alt_1_name">Confidor 200 SL</string>
+    <string name="alt_1_chem">(Imidacloprid)</string>
+    <string name="alt_1_price">₹850 / 100 ml</string>
+    <string name="alt_2_name">Chess 50 WDG</string>
+    <string name="alt_2_chem">(Pymetrozine)</string>
+    <string name="alt_2_price">₹780 / 100 gm</string>
+    <string name="alt_3_name">Osheen 20 SG</string>
+    <string name="alt_3_chem">(Dinotefuran)</string>
+    <string name="alt_3_price">₹950 / 100 gm</string>
+
+    <string name="title_ai_rec_grid">AI Recommendations</string>
+    <string name="ai_rec_1">Spray within 24 hours</string>
+    <string name="ai_rec_2">Maintain water level</string>
+    <string name="ai_rec_3">Avoid spraying before rain</string>
+    <string name="ai_rec_4">Repeat after 10 days if required</string>
+    <string name="desc_upload_image">JPG, PNG up to 10 MB each</string>
+    <string name="alert_main">Brown Planthopper\nreported in nearby fields</string>
+    <string name="alert_farmers">12 Farmers affected</string>
+    <string name="alert_distance">2.3 km away</string>
+
+    <string name="title_need_more_help">Need More Help?</string>
+    <string name="desc_need_more_help">Talk to our agriculture experts</string>
+    <string name="btn_call">Call</string>
+    <string name="btn_whatsapp">WhatsApp</string>
+    <string name="btn_video_call">Video Call</string>
+
+    <string name="title_upload_image">Upload Crop Image for AI Diagnosis</string>
+    <string name="btn_take_photo">Take Photo</string>
+    <string name="btn_upload_image">Upload Image</string>
+    <string name="btn_record_voice">Record Voice</string>
+
+    <string name="title_crop_advisory_screen_adv">Crop Advisory</string>
+    <string name="subtitle_crop_advisory_screen_adv">Smart advice to improve your crop yield</string>
+
+    <string name="title_todays_advisory_adv">Today\'s Advisory</string>
+    <string name="desc_todays_advisory_adv">Your rice crop is in Tillering stage and overall condition is good. Follow the recommendations to maintain good yield.</string>
+    <string name="lbl_growth_stage_adv">Growth Stage</string>
+    <string name="val_tillering_adv">Tillering</string>
+    <string name="lbl_crop_health_adv">Crop Health</string>
+    <string name="val_good_adv">Good</string>
+    <string name="lbl_weather_risk_adv">Weather Risk</string>
+    <string name="val_low_adv">Low</string>
+
+    <string name="title_quick_tips_adv">Quick Tips for Today</string>
+    <string name="tip_1_title_adv">Irrigation</string>
+    <string name="tip_1_desc_adv">Maintain 2–3 cm water level in the field.</string>
+    <string name="tip_2_title_adv">Fertilizer</string>
+    <string name="tip_2_desc_adv">Apply Urea 35 kg/acre in the field.</string>
+    <string name="tip_3_title_adv">Weed Control</string>
+    <string name="tip_3_desc_adv">Check for weeds and remove manually.</string>
+
+    <string name="title_weather_forecast_adv">Weather Forecast</string>
+    <string name="action_full_forecast_adv">View Full Forecast ></string>
+    <string name="weather_location_adv">Rajkot, Gujarat</string>
+    <string name="weather_current_temp_adv">28°C</string>
+    <string name="weather_condition_adv">Partly Cloudy</string>
+    <string name="lbl_humidity_adv">Humidity</string>
+    <string name="val_humidity_adv">65%</string>
+    <string name="lbl_wind_adv">Wind</string>
+    <string name="val_wind_adv">12 km/h</string>
+    <string name="lbl_rain_chance_adv">Rain Chance</string>
+    <string name="val_rain_chance_adv">10%</string>
+
+    <string name="title_calendar_screen">Calendar</string>
+    <string name="subtitle_calendar_screen">Plan and track your farming activities</string>
+
+    <string name="btn_today">Today</string>
+
+    <string name="legend_nutrition">Nutrition</string>
+    <string name="legend_irrigation">Irrigation</string>
+    <string name="legend_pest_mgmt">Pest Management</string>
+    <string name="legend_other">Other</string>
+
+    <string name="title_schedule_date">Schedule for 22 May 2026</string>
+
+    <string name="lbl_evening">Evening</string>
+    <string name="lbl_all_day">All Day</string>
+    <string name="lbl_morning">Morning</string>
+
+    <string name="title_sync_calendar">Sync this calendar with your device</string>
+    <string name="desc_sync_calendar">Get reminders and never miss an important task.</string>
+    <string name="btn_sync_calendar">Sync Calendar</string>
+
+    <string name="title_note_calendar">Note</string>
+    <string name="desc_note_calendar">Recommendations are based on field data, weather conditions and crop stage. Dates may change based on actual field conditions.</string>
+
+    <string name="btn_view_details_adv">View Details</string>
+    <string name="label_set_as_primary">Set as Primary</string>
+    <string name="value_yes">Yes</string>
+    <string name="value_no">No</string>
+
+    <!-- Logout Strings -->
+    <string name="title_logout">Logout</string>
+    <string name="subtitle_logout_confirm">You\'re about to sign out of your account</string>
+    <string name="msg_logout_question">Are you sure you want to logout?</string>
+    <string name="msg_logout_desc">You will be signed out of your account and need to log in again to access your data.</string>
+    <string name="info_account_secure_title">Your account is secure</string>
+    <string name="info_account_secure_desc">Logging out helps keep your account safe on this device.</string>
+    <string name="info_log_back_in_title">You can always log back in</string>
+    <string name="info_log_back_in_desc">All your data will be safe and accessible when you log in again.</string>
+    <string name="info_requires_confirmation_title">This action requires confirmation</string>
+    <string name="info_requires_confirmation_desc">Please confirm that you want to sign out of your account.</string>
+    <string name="action_yes_logout">Yes, Logout</string>
+    <string name="label_logged_in_as">Logged in as</string>
+    <string name="label_last_active">Last active: Today, 9:30 AM</string>
+
+    <string name="title_logged_out">You have been logged out</string>
+    <string name="subtitle_logged_out">You have successfully signed out of your account.\nThank you for using our app.</string>
+    <string name="info_logged_out_success_title">Logged out successfully</string>
+    <string name="info_logged_out_success_desc">You are now signed out of your account on this device.</string>
+    <string name="info_data_secure_title">Your data is secure</string>
+    <string name="info_data_secure_desc">Your information is safe and protected.</string>
+    <string name="info_see_you_soon_title">See you again soon!</string>
+    <string name="info_see_you_soon_desc">Log in anytime to access your farm,\nbookings, and account.</string>
+    <string name="action_log_in_again">Log In Again</string>
+    <string name="action_exit_app">Exit Application</string>
+
+    <!-- Crop Advisory Strings -->
+    <string name="subtitle_crop_advisory">Smart advice to improve your crop yield</string>
+    <string name="char_count_initial">0/250</string>
+
+    <!-- Advisory Requests -->
+    <string name="request_id_1">Request ID: ADV-2187</string>
+    <string name="request_date_1">22 May 2026, 08:45 AM</string>
+    <string name="label_concern">Concern</string>
+    <string name="concern_desc_1">Yellow spots on leaves and slow growth.</string>
+    <string name="expected_response">Expected response by\n22 May 2026, 06:00 PM</string>
+
+    <string name="request_id_2">Request ID: ADV-2051</string>
+    <string name="request_date_2">18 May 2026</string>
+    <string name="label_advice">Advice:</string>
+    <string name="advice_desc_1">Use balanced fertilizer and ensure proper irrigation.</string>
+
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+
+    <string name="action_monitor">Action: Monitor &amp; install light traps</string>
+    <string name="product_1_chem" formatted="false">(Imidacloprid 17.8% SL)</string>
+    <string name="title_nearby_alert">Nearby Pest Alert</string>
+    <string name="label_based_on_data">Based on field data &amp; weather</string>
+    <string name="step_1">Ensure field is not under standing water.</string>
+    <string name="step_2">Broadcast urea uniformly across the field.</string>
+    <string name="step_3">Irrigate lightly after 1 day if no rainfall is expected.</string>
+    <string name="step_4">Avoid applying urea before heavy rain.</string>
+
+    <!-- Chat Support Strings -->
+    <!-- Header -->
+    <string name="title_live_chat">Live Chat</string>
+    <string name="subtitle_live_chat">We\'re online and ready to help</string>
+
+    <!-- Support Banner -->
+    <string name="banner_support_title">Customer Support</string>
+    <string name="banner_support_status">Online Now</string>
+    <string name="banner_support_time">Average Response Time: 1 - 2 Minutes</string>
+
+    <!-- Chat Messages -->
+    <string name="chat_agent_name">Support Agent</string>
+    <string name="chat_user_name">You</string>
+    <string name="chat_bot_reply">Service comming soon..</string>
+
+    <!-- Quick Options -->
+    <string name="title_quick_options">Quick Options</string>
+    <string name="opt_booking">Booking Issue</string>
+    <string name="opt_payment">Payment Issue</string>
+    <string name="opt_drone">Drone Service</string>
+    <string name="opt_refund">Refund</string>
+    <string name="opt_tech">Technical Support</string>
+    <string name="opt_other">Other</string>
+
+    <!-- Attach Files -->
+    <string name="title_attach_files">Attach Files</string>
+    <string name="attach_image">Attach Image</string>
+    <string name="attach_pdf">Attach PDF</string>
+    <string name="attach_location">Share Location</string>
+
+    <!-- Input Box -->
+    <string name="hint_type_message">Type your message...</string>
+    <string name="btn_send">Send</string>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Booking screens: real data -->
+    <string name="label_no_ratings_yet">No ratings yet</string>
+    <string name="format_day_n">Day %1$d</string>
+    <string name="label_not_available">Not available</string>
+    <string name="msg_spraying_completed_title">Spraying Completed Successfully!</string>
+    <string name="msg_all_work_done">All work for this order is done.</string>
+    <string name="action_next_day">Next day</string>
+    <string name="label_all_days_summary">All Days Summary</string>
+    <string name="label_day_summary">Day %1$d Summary</string>
+    <string name="format_day_record">This is the Day %1$d record.</string>
+    <string name="title_no_internet">No internet connection</string>
+    <string name="msg_no_internet">You are not connected to the internet. Turn on Wi-Fi or mobile data and try again.</string>
+    <string name="title_server_slow">Server is taking too long</string>
+    <string name="msg_server_slow">The server may be waking up after being idle. Please wait a few seconds and try again.</string>
+    <string name="msg_waking_server">Starting the server, this can take up to a minute…</string>
+    <string name="title_server_unreachable">Unable to reach server</string>
+    <string name="msg_server_unreachable">We could not connect to the Darhub server. Please check your internet connection and try again.</string>
+    <string name="msg_server_error_try_later">The server is having trouble right now. Please try again in a moment.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close_app">Close app</string>
+    <string name="msg_session_expired_login">Your session has expired. Please sign in again.</string>
+    <string name="msg_login_failed_generic">Login failed. Please check your credentials.</string>
+    <string name="msg_account_created_welcome">Account created. Welcome to Darhub!</string>
+    <string name="msg_account_created_sign_in">Account created successfully. Please sign in.</string>
+    <string name="format_day_of">Day %1$d of %2$d</string>
+    <string name="label_reason_not_given">Not specified</string>
+
+    <!-- Cancel booking -->
+    <string name="dialog_title_cancel_booking">Cancel this booking?</string>
+    <string name="action_keep_booking">Keep Booking</string>
+    <string name="msg_booking_cancelled">Booking cancelled successfully</string>
+    <string name="msg_cancel_failed">Could not cancel the booking. Please try again.</string>
+    <string-array name="cancel_reasons">
+        <item>Change of plans</item>
+        <item>Bad weather</item>
+        <item>Booked by mistake</item>
+        <item>Found another option</item>
+        <item>Other</item>
+    </string-array>
+    <string name="action_back">Back</string>
+    <!-- "Use current location" (GPS) -->
+    <string name="msg_gps_finding">Finding your location…</string>
+    <string name="msg_gps_permission_denied">Location permission is off. Allow it in Settings, or choose your location from the lists.</string>
+    <string name="msg_gps_off">Turn on your phone\'s location (GPS) and try again.</string>
+    <string name="msg_gps_no_fix">Could not read your location. Try again outdoors, or choose it from the lists.</string>
+    <string name="msg_gps_no_address">Could not find the name of this place (check your internet connection), or choose it from the lists.</string>
+    <string name="msg_gps_found_all">Location set: %1$s</string>
+    <string name="msg_gps_partial">We found %1$s. Please choose the rest from the lists.</string>
+    <string name="msg_gps_not_matched">We could not match %1$s to our lists. Please choose your location.</string>
+    <string name="msg_gps_failed">Could not set your location. Please choose it from the lists.</string>
+    <string name="credit_location_data">State, district, block and panchayat names: Local Government Directory, Ministry of Panchayati Raj, Government of India (lgdirectory.gov.in), published by the India Data Portal under the Open Data Commons Attribution License (ODC-By).</string>
+
+    <!-- Push notifications -->
+    <string name="push_channel_booking">Booking updates</string>
+    <string name="push_channel_booking_desc">Confirmations, pilot assigned, spraying started and finished</string>
+    <string name="push_channel_work">Work for pilots</string>
+    <string name="push_channel_work_desc">New work, today\u2019s reminders and schedule changes</string>
+    <string name="push_channel_system">Announcements</string>
+    <string name="push_channel_system_desc">Messages from the Darhub team</string>
+    <string name="push_inbox_title">Notifications</string>
+    <string name="push_inbox_empty">No notifications yet</string>
+    <string name="push_inbox_error">Could not load notifications. Tap to retry.</string>
+    <string name="push_mark_all_read">Mark all read</string>
+    <string name="push_back">Back</string>
+</resources>

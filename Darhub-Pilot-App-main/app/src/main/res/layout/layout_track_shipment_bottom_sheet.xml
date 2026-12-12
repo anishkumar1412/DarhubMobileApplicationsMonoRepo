@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_top_rounded_corners"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="#E0E0E0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-bold"
+        android:text="@string/title_shipment_details"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="32dp">
+                <View android:id="@+id/line1Right" android:layout_width="match_parent" android:layout_height="2dp" android:layout_centerVertical="true" android:layout_toEndOf="@id/ivStep1" android:background="#4CAF50" />
+                <ImageView android:id="@+id/ivStep1" android:layout_width="24dp" android:layout_height="24dp" android:layout_centerInParent="true" android:background="@drawable/bg_circle_green" android:padding="4dp" android:src="@android:drawable/presence_online" app:tint="@color/white" tools:ignore="ContentDescription"/>
+            </RelativeLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif-medium" android:text="@string/step_order_placed" android:textColor="@color/text_secondary" android:textSize="9sp" />
+            <TextView android:id="@+id/tvSheetDate1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_primary" android:textSize="9sp" tools:text="May 15, 2025" />
+            <TextView android:id="@+id/tvSheetTime1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="9sp" tools:text="10:30 AM" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="32dp">
+                <View android:id="@+id/line2Left" android:layout_width="match_parent" android:layout_height="2dp" android:layout_centerVertical="true" android:layout_toStartOf="@id/ivStep2" android:background="#4CAF50" />
+                <View android:id="@+id/line2Right" android:layout_width="match_parent" android:layout_height="2dp" android:layout_centerVertical="true" android:layout_toEndOf="@id/ivStep2" android:background="#4CAF50" />
+                <ImageView android:id="@+id/ivStep2" android:layout_width="24dp" android:layout_height="24dp" android:layout_centerInParent="true" android:background="@drawable/bg_circle_green" android:padding="4dp" android:src="@android:drawable/presence_online" app:tint="@color/white" tools:ignore="ContentDescription"/>
+            </RelativeLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif-medium" android:text="@string/step_shipped" android:textColor="@color/text_secondary" android:textSize="9sp" />
+            <TextView android:id="@+id/tvSheetDate2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_primary" android:textSize="9sp" tools:text="May 15, 2025" />
+            <TextView android:id="@+id/tvSheetTime2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="9sp" tools:text="05:45 PM" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="32dp">
+                <View android:id="@+id/line3Left" android:layout_width="match_parent" android:layout_height="2dp" android:layout_centerVertical="true" android:layout_toStartOf="@id/ivStep3Ring" android:background="#4CAF50" />
+                <View android:id="@+id/line3Right" android:layout_width="match_parent" android:layout_height="2dp" android:layout_centerVertical="true" android:layout_toEndOf="@id/ivStep3Ring" android:background="#E0E0E0" />
+
+                <FrameLayout android:id="@+id/ivStep3Ring" android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:background="@drawable/bg_circle_blue_light" android:padding="4dp">
+                    <ImageView android:id="@+id/ivStep3" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_circle_blue" android:padding="4dp" android:src="@android:drawable/ic_dialog_map" app:tint="@color/white" tools:ignore="ContentDescription"/>
+                </FrameLayout>
+            </RelativeLayout>
+            <TextView android:id="@+id/tvSheetLabel3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif-bold" android:text="@string/step_in_transit" android:textColor="#1976D2" android:textSize="9sp" />
+            <TextView android:id="@+id/tvSheetDate3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_primary" android:textSize="9sp" tools:text="May 16, 2025" />
+            <TextView android:id="@+id/tvSheetTime3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="9sp" tools:text="09:20 AM" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="32dp">
+                <View android:id="@+id/line4Left" android:layout_width="match_parent" android:layout_height="2dp" android:layout_centerVertical="true" android:layout_toStartOf="@id/ivStep4" android:background="#E0E0E0" />
+                <ImageView android:id="@+id/ivStep4" android:layout_width="24dp" android:layout_height="24dp" android:layout_centerInParent="true" android:background="@drawable/bg_circle_gray" android:padding="5dp" android:src="@android:drawable/ic_menu_send" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </RelativeLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="sans-serif-medium" android:text="@string/step_delivered" android:textColor="@color/text_secondary" android:textSize="9sp" />
+            <TextView android:id="@+id/tvSheetDate4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_primary" android:textSize="9sp" tools:text="May 20, 2025" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/step_delivered_expected" android:textColor="@color/text_secondary" android:textSize="9sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="#F8FBFF"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="0dp"
+        app:strokeWidth="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:fontFamily="sans-serif-bold" android:text="@string/label_tracking_id" android:textColor="@color/text_primary" android:textSize="11sp" />
+                <TextView android:id="@+id/tvSheetAwb" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="BLR123456789" android:textColor="@color/text_primary" android:textSize="11sp" />
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_marginStart="6dp" android:src="@android:drawable/ic_menu_edit" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/label_courier_partner" android:textColor="@color/text_secondary" android:textSize="11sp" />
+                <TextView android:id="@+id/tvSheetCourier" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="BlueDart Express" android:textColor="@color/text_primary" android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/label_from" android:textColor="@color/text_secondary" android:textSize="11sp" />
+                <TextView android:id="@+id/tvSheetFrom" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Bengaluru, Karnataka" android:textColor="@color/text_primary" android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/label_to" android:textColor="@color/text_secondary" android:textSize="11sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Aisle 3, Rack C (Main Storage)" android:textColor="@color/text_primary" android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/label_total_items_inline" android:textColor="@color/text_secondary" android:textSize="11sp" />
+                <TextView android:id="@+id/tvSheetTotalItems" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="14 Units" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:textSize="11sp" />
+
+                <View android:layout_width="1dp" android:layout_height="12dp" android:layout_marginHorizontal="10dp" android:background="#B0BEC5"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_order_value_inline" android:textColor="@color/text_secondary" android:textSize="11sp" />
+                <TextView android:id="@+id/tvSheetValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" tools:text="₹32,200" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:textSize="11sp" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="20dp"
+                android:text="@string/btn_track_shipment"
+                android:textColor="#1976D2"
+                android:textSize="12sp"
+                app:cornerRadius="8dp"
+                app:icon="@android:drawable/ic_menu_directions"
+                app:iconGravity="textEnd"
+                app:iconTint="#1976D2"
+                app:strokeColor="#1976D2" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

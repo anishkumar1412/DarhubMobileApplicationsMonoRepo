@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="12dp">
+
+    <View
+        android:id="@+id/line_step1_to_2"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="@color/stepper_line_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/iv_step1"
+        app:layout_constraintEnd_toStartOf="@id/iv_step2"
+        app:layout_constraintStart_toEndOf="@id/iv_step1"
+        app:layout_constraintTop_toTopOf="@id/iv_step1" />
+
+    <View
+        android:id="@+id/line_step2_to_3"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="@color/stepper_line_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/iv_step2"
+        app:layout_constraintEnd_toStartOf="@id/iv_step3"
+        app:layout_constraintStart_toEndOf="@id/iv_step2"
+        app:layout_constraintTop_toTopOf="@id/iv_step2" />
+
+    <View
+        android:id="@+id/line_step3_to_4"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="@color/stepper_line_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/iv_step3"
+        app:layout_constraintEnd_toStartOf="@id/iv_step4"
+        app:layout_constraintStart_toEndOf="@id/iv_step3"
+        app:layout_constraintTop_toTopOf="@id/iv_step3" />
+
+    <TextView
+        android:id="@+id/iv_step1"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_circle_green"
+        android:gravity="center"
+        android:text="@string/step_1_number"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/iv_step2"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@+id/tv_step1_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/step_1_label"
+        android:textColor="@color/brand_green"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@id/iv_step1"
+        app:layout_constraintStart_toStartOf="@id/iv_step1"
+        app:layout_constraintTop_toBottomOf="@id/iv_step1" />
+
+    <TextView
+        android:id="@+id/iv_step2"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_circle_gray"
+        android:gravity="center"
+        android:text="@string/step_2_number"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/iv_step3"
+        app:layout_constraintStart_toEndOf="@+id/iv_step1"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_step2_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/step_2_label"
+        android:textColor="@color/text_secondary"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@id/iv_step2"
+        app:layout_constraintStart_toStartOf="@id/iv_step2"
+        app:layout_constraintTop_toBottomOf="@id/iv_step2" />
+
+    <TextView
+        android:id="@+id/iv_step3"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_circle_gray"
+        android:gravity="center"
+        android:text="@string/step_3_number"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/iv_step4"
+        app:layout_constraintStart_toEndOf="@+id/iv_step2"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_step3_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/step_3_label"
+        android:textColor="@color/text_secondary"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@id/iv_step3"
+        app:layout_constraintStart_toStartOf="@id/iv_step3"
+        app:layout_constraintTop_toBottomOf="@id/iv_step3" />
+
+    <TextView
+        android:id="@+id/iv_step4"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_circle_gray"
+        android:gravity="center"
+        android:text="@string/step_4_number"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/iv_step3"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_step4_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/step_4_label"
+        android:textColor="@color/text_secondary"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@id/iv_step4"
+        app:layout_constraintStart_toStartOf="@id/iv_step4"
+        app:layout_constraintTop_toBottomOf="@id/iv_step4" />
+</androidx.constraintlayout.widget.ConstraintLayout>

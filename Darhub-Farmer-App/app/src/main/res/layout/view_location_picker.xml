@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The shared location dropdowns (State, District, Block / Taluka, Panchayat / Village), used by LocationPickerView.
+  Same look as the sign-up page: two columns, labelled, 44dp outlined boxes.
+-->
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <!-- "Use current location": fills the lists below from the phone's GPS (see LocationPickerView.useCurrentLocation) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnUseLocation"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginBottom="12dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/action_use_current_location"
+        android:textAllCaps="false"
+        android:textColor="@color/colorPrimary"
+        android:textSize="13sp"
+        app:cornerRadius="8dp"
+        app:icon="@drawable/ic_target"
+        app:iconGravity="textStart"
+        app:iconSize="18dp"
+        app:iconTint="@color/colorPrimary"
+        app:strokeColor="@color/colorPrimary" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="2">
+        <LinearLayout android:id="@+id/colState" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="0dp" android:layout_marginEnd="6dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_state" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilState" style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" app:boxBackgroundMode="outline" app:boxBackgroundColor="@android:color/transparent" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintEnabled="false" app:endIconMode="dropdown_menu" app:endIconTint="@color/text_secondary">
+                <AutoCompleteTextView android:id="@+id/fieldState" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@null" android:paddingStart="12dp" android:paddingEnd="0dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:gravity="center_vertical" android:hint="@string/hint_select_state" android:inputType="none" android:cursorVisible="false" android:popupBackground="@drawable/bg_dropdown_popup" android:dropDownVerticalOffset="4dp" android:singleLine="true" android:ellipsize="end" android:textSize="13sp" android:textColor="@color/text_primary" android:importantForAutofill="no" tools:ignore="Autofill,LabelFor"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/colDistrict" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:layout_marginEnd="0dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_district" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDistrict" style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" app:boxBackgroundMode="outline" app:boxBackgroundColor="@android:color/transparent" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintEnabled="false" app:endIconMode="dropdown_menu" app:endIconTint="@color/text_secondary">
+                <AutoCompleteTextView android:id="@+id/fieldDistrict" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@null" android:paddingStart="12dp" android:paddingEnd="0dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:gravity="center_vertical" android:hint="@string/hint_select_district" android:inputType="none" android:cursorVisible="false" android:popupBackground="@drawable/bg_dropdown_popup" android:dropDownVerticalOffset="4dp" android:singleLine="true" android:ellipsize="end" android:textSize="13sp" android:textColor="@color/text_primary" android:importantForAutofill="no" tools:ignore="Autofill,LabelFor"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal" android:weightSum="2">
+        <LinearLayout android:id="@+id/colBlock" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="0dp" android:layout_marginEnd="6dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_block" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilBlock" style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" app:boxBackgroundMode="outline" app:boxBackgroundColor="@android:color/transparent" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintEnabled="false" app:endIconMode="dropdown_menu" app:endIconTint="@color/text_secondary">
+                <AutoCompleteTextView android:id="@+id/fieldBlock" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@null" android:paddingStart="12dp" android:paddingEnd="0dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:gravity="center_vertical" android:hint="@string/hint_select_block" android:inputType="none" android:cursorVisible="false" android:popupBackground="@drawable/bg_dropdown_popup" android:dropDownVerticalOffset="4dp" android:singleLine="true" android:ellipsize="end" android:textSize="13sp" android:textColor="@color/text_primary" android:importantForAutofill="no" tools:ignore="Autofill,LabelFor"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/colPanchayat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:layout_marginEnd="0dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_panchayat" android:textSize="11sp" android:textColor="@color/text_secondary" android:fontFamily="sans-serif-medium"/>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPanchayat" style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_searched_outlined" app:boxBackgroundMode="outline" app:boxBackgroundColor="@android:color/transparent" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintEnabled="false" app:endIconMode="dropdown_menu" app:endIconTint="@color/text_secondary">
+                <AutoCompleteTextView android:id="@+id/fieldPanchayat" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@null" android:paddingStart="12dp" android:paddingEnd="0dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:gravity="center_vertical" android:hint="@string/hint_select_panchayat" android:inputType="none" android:cursorVisible="false" android:popupBackground="@drawable/bg_dropdown_popup" android:dropDownVerticalOffset="4dp" android:singleLine="true" android:ellipsize="end" android:textSize="13sp" android:textColor="@color/text_primary" android:importantForAutofill="no" tools:ignore="Autofill,LabelFor"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </LinearLayout>
+</merge>

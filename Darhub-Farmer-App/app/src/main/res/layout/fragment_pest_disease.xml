@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    tools:ignore="SmallSp, contentDescription, UseCompoundDrawables">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Toolbar Area (Brand Dark Blue) -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/brand_dark_blue"
+                android:elevation="2dp"
+                android:padding="16dp">
+
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_arrow_back"
+                    app:tint="@color/text_white" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/btnBack"
+                    android:layout_toStartOf="@id/btnNotifications"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_centerVertical="true"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/title_pest_disease_screen"
+                        android:textColor="@color/text_white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/subtitle_pest_disease_screen"
+                        android:textColor="@color/text_white_secondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/btnNotifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_bell"
+                    app:tint="@color/text_white" />
+            </RelativeLayout>
+
+            <!-- Main Content Wrapper -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Current Crop Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_card"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="2dp"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivCropImage"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:scaleType="centerCrop"
+                            android:background="@color/bg_image_placeholder"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize50Percent" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginStart="12dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_current_crop" android:textColor="@color/text_secondary_gray" android:textSize="12sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crop_name_rice" android:textColor="@color/text_primary_dark" android:textSize="16sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crop_location" android:textColor="@color/text_secondary_gray" android:textSize="10sp"/>
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnChangeCrop"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/btn_change_crop"
+                            android:textColor="@color/primary_green"
+                            app:strokeColor="@color/primary_green" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Custom Tabs (Fixed to Screen Width, No Scrolling) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:weightSum="5"
+                    android:layout_marginBottom="16dp">
+
+                    <!-- Tab 1: Overview -->
+                    <LinearLayout
+                        android:id="@+id/tabOverview"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="12dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivTabOverview"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_marginBottom="4dp"
+                            android:src="@drawable/ic_overview"
+                            app:tint="@color/text_secondary_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvTabOverview"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/tab_overview"
+                            android:textColor="@color/text_secondary_gray"
+                            android:textSize="9sp"
+                            android:textAlignment="center"
+                            android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <!-- Tab 2: Crop Health -->
+                    <LinearLayout
+                        android:id="@+id/tabCropHealth"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="12dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivTabCropHealth"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_marginBottom="4dp"
+                            android:src="@drawable/ic_crop_health"
+                            app:tint="@color/text_secondary_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvTabCropHealth"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/tab_crop_health"
+                            android:textColor="@color/text_secondary_gray"
+                            android:textSize="9sp"
+                            android:textAlignment="center"
+                            android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <!-- Tab 3: Recommendations -->
+                    <LinearLayout
+                        android:id="@+id/tabRecommendations"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="12dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivTabRecommendations"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_marginBottom="4dp"
+                            android:src="@drawable/ic_recommendations"
+                            app:tint="@color/text_secondary_gray" />
+
+                        <TextView
+                            android:id="@+id/tvTabRecommendations"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/tab_recommendations"
+                            android:textColor="@color/text_secondary_gray"
+                            android:textSize="9sp"
+                            android:textAlignment="center"
+                            android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <!-- Tab 4: Pest & Disease (Selected) -->
+                    <LinearLayout
+                        android:id="@+id/tabPestDisease"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_tab_selected_adv"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="12dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivTabPestDisease"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_marginBottom="4dp"
+                            android:src="@drawable/ic_pest_disease"
+                            app:tint="@color/text_white"/>
+
+                        <TextView
+                            android:id="@+id/tvTabPestDisease"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/tab_pest_disease"
+                            android:textColor="@color/text_white"
+                            android:textStyle="bold"
+                            android:textSize="9sp"
+                            android:textAlignment="center"
+                            android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <!-- Tab 5: Calendar -->
+                    <LinearLayout
+                        android:id="@+id/tabCalendar"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="12dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/ivTabCalendar"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_marginBottom="4dp"
+                            android:src="@drawable/ic_calendar"
+                            app:tint="@color/text_secondary_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvTabCalendar"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/tab_calendar"
+                            android:textColor="@color/text_secondary_gray"
+                            android:textSize="9sp"
+                            android:textAlignment="center"
+                            android:maxLines="1"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- SECTION 1: AI Detected Problems -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_alignParentStart="true">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_ai_detected" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desc_ai_detected" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvViewHistory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_view_history" android:textColor="@color/primary_green" android:textSize="10sp" android:layout_alignParentEnd="true" android:layout_centerVertical="true"/>
+                </RelativeLayout>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none"
+                    android:clipToPadding="false"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="24dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+
+                        <!-- Problem 1 (High) -->
+                        <com.google.android.material.card.MaterialCardView android:layout_width="220dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="8dp" app:strokeWidth="1dp" app:strokeColor="@color/divider_color" app:cardElevation="0dp" android:layout_marginEnd="12dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/img_brown_planthoper" android:background="@color/bg_image_placeholder" android:scaleType="centerCrop"/>
+                                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_high" android:textColor="@color/severity_high_text" android:textSize="8sp" android:background="@drawable/bg_rounded_tag" app:backgroundTint="@color/severity_high_bg" android:paddingHorizontal="6dp" android:paddingVertical="2dp" android:layout_marginBottom="4dp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prob_1_title" android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_primary_dark"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prob_1_action" android:textSize="9sp" android:textColor="@color/severity_high_text"/>
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- Problem 2 (Medium) -->
+                        <com.google.android.material.card.MaterialCardView android:layout_width="200dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="8dp" app:strokeWidth="1dp" app:strokeColor="@color/divider_color" app:cardElevation="0dp" android:layout_marginEnd="12dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/img_leaf_blast" android:background="@color/bg_image_placeholder" android:scaleType="centerCrop"/>
+                                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_medium" android:textColor="@color/severity_medium_text" android:textSize="8sp" android:background="@drawable/bg_rounded_tag" app:backgroundTint="@color/severity_medium_bg" android:paddingHorizontal="6dp" android:paddingVertical="2dp" android:layout_marginBottom="4dp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prob_2_title" android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_primary_dark"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prob_2_action" android:textSize="9sp" android:textColor="@color/text_secondary_gray"/>
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- Problem 3 (Low) -->
+                        <com.google.android.material.card.MaterialCardView android:layout_width="200dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="8dp" app:strokeWidth="1dp" app:strokeColor="@color/divider_color" app:cardElevation="0dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                                <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/img_steam_borer" android:background="@color/bg_image_placeholder" android:scaleType="centerCrop"/>
+                                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_low" android:textColor="@color/severity_low_text" android:textSize="8sp" android:background="@drawable/bg_rounded_tag" app:backgroundTint="@color/severity_low_bg" android:paddingHorizontal="6dp" android:paddingVertical="2dp" android:layout_marginBottom="4dp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prob_3_title" android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_primary_dark"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prob_3_action" android:textSize="9sp" android:textColor="@color/text_secondary_gray"/>
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!-- SECTION 2: Problem Details -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_problem_details" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="14sp" android:layout_centerVertical="true"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_high_severity" android:textColor="@color/severity_high_text" android:textSize="10sp" android:background="@drawable/bg_rounded_tag" app:backgroundTint="@color/severity_high_bg" android:paddingHorizontal="8dp" android:paddingVertical="4dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true"/>
+                </RelativeLayout>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_card"
+                    app:cardCornerRadius="12dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/divider_color"
+                    app:cardElevation="0dp"
+                    android:layout_marginBottom="24dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_symptoms" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="12sp" android:layout_marginBottom="8dp"/>
+
+                        <!-- Symptoms List -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginBottom="12dp">
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/checkbox_on_background" app:tint="@color/primary_green"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/symp_1" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/checkbox_on_background" app:tint="@color/primary_green"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/symp_2" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/checkbox_on_background" app:tint="@color/primary_green"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/symp_3" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/checkbox_on_background" app:tint="@color/primary_green"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/symp_4" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <!-- Image Progression -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:weightSum="3">
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:layout_marginEnd="8dp">
+                                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="60dp" app:cardCornerRadius="4dp" app:cardElevation="0dp" android:layout_marginBottom="4dp">
+                                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_healthy_leaf" android:background="@color/bg_image_placeholder" android:scaleType="centerCrop"/>
+                                </com.google.android.material.card.MaterialCardView>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_healthy_leaf" android:textSize="9sp" android:textColor="@color/text_primary_dark"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:layout_marginEnd="8dp">
+                                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="60dp" app:cardCornerRadius="4dp" app:cardElevation="0dp" android:layout_marginBottom="4dp">
+                                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_image_placeholder" android:src="@drawable/img_infected_leaf" android:scaleType="centerCrop"/>
+                                </com.google.android.material.card.MaterialCardView>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_infected_leaf" android:textSize="9sp" android:textColor="@color/text_primary_dark"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="60dp" app:cardCornerRadius="4dp" app:cardElevation="0dp" android:layout_marginBottom="4dp">
+                                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_image_placeholder" android:src="@drawable/img_severe" android:scaleType="centerCrop"/>
+                                </com.google.android.material.card.MaterialCardView>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_severe_infest" android:textSize="9sp" android:textColor="@color/text_primary_dark"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- SECTION 3: Recommended Solution -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_recommended_solution" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="14sp" android:layout_marginBottom="8dp"/>
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_card"
+                    app:cardCornerRadius="12dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/divider_color"
+                    app:cardElevation="0dp"
+                    android:layout_marginBottom="24dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_recommended_product" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="12sp" android:layout_centerVertical="true"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_ai_recommended" android:textColor="@color/primary_green" android:textSize="9sp" android:background="@color/primary_green_light" android:paddingHorizontal="6dp" android:paddingVertical="2dp" app:cornerRadius="4dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true"/>
+                        </RelativeLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false">
+                            <!-- Product Info -->
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal">
+                                <ImageView android:layout_width="40dp" android:layout_height="60dp" android:src="@drawable/img_bisolit" android:background="@color/bg_image_placeholder" android:layout_marginEnd="12dp"/>
+                                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/product_1_name" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="12sp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/product_1_chem" android:textColor="@color/text_secondary_gray" android:textSize="10sp" android:layout_marginBottom="6dp"/>
+
+                                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp">
+                                        <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/ic_menu_info_details" app:tint="@color/text_secondary_gray"/>
+                                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_dosage" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:layout_marginStart="4dp"/>
+                                    </LinearLayout>
+                                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp">
+                                        <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_water_drop" app:tint="@color/text_secondary_gray"/>
+                                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_water" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:layout_marginStart="4dp"/>
+                                    </LinearLayout>
+                                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                        <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_clock" app:tint="@color/text_secondary_gray"/>
+                                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_time" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:layout_marginStart="4dp"/>
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <!-- Actions -->
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnBuyNow"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="40dp"
+                                    android:insetTop="0dp"
+                                    android:insetBottom="0dp"
+                                    android:text="@string/btn_buy_now"
+                                    android:textAllCaps="false"
+                                    android:src="@drawable/ic_cart"
+                                    app:iconTint="@color/text_white"
+                                    android:textSize="10sp"
+                                    android:textColor="@color/text_white"
+                                    app:backgroundTint="@color/primary_green"
+                                    android:layout_marginBottom="8dp"/>
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnBookDrone"
+                                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="40dp"
+                                    android:insetTop="0dp"
+                                    android:insetBottom="0dp"
+                                    android:text="@string/btn_book_drone"
+                                    android:textAllCaps="false"
+                                    app:icon="@drawable/ic_drone"
+                                    app:iconTint="@color/primary_green"
+                                    android:textSize="10sp"
+                                    android:textColor="@color/primary_green"
+                                    app:strokeColor="@color/primary_green"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- SECTION 4: Alternative Products -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_alternative_products" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="12sp" android:layout_centerVertical="true"/>
+                    <TextView android:id="@+id/tvViewAllAlts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_view_all" android:textColor="@color/primary_green" android:textSize="10sp" android:layout_alignParentEnd="true" android:layout_centerVertical="true"/>
+                </RelativeLayout>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none"
+                    android:clipToPadding="false"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="24dp">
+
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <!-- Alt 1 -->
+                        <com.google.android.material.card.MaterialCardView android:layout_width="160dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="8dp" app:strokeWidth="1dp" app:strokeColor="@color/divider_color" app:cardElevation="0dp" android:layout_marginEnd="12dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                                <ImageView android:layout_width="32dp" android:layout_height="48dp" android:background="@color/bg_image_placeholder" android:layout_marginEnd="8dp"/>
+                                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_1_name" android:textColor="@color/text_primary_dark" android:textSize="10sp" android:textStyle="bold"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_1_chem" android:textColor="@color/text_secondary_gray" android:textSize="8sp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_1_price" android:textColor="@color/text_primary_dark" android:textSize="10sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+                                </LinearLayout>
+                                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_input_add" app:tint="@color/primary_green" android:background="@drawable/bg_rounded_tag"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- Alt 2 -->
+                        <com.google.android.material.card.MaterialCardView android:layout_width="160dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="8dp" app:strokeWidth="1dp" app:strokeColor="@color/divider_color" app:cardElevation="0dp" android:layout_marginEnd="12dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                                <ImageView android:layout_width="32dp" android:layout_height="48dp" android:background="@color/bg_image_placeholder" android:layout_marginEnd="8dp"/>
+                                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_2_name" android:textColor="@color/text_primary_dark" android:textSize="10sp" android:textStyle="bold"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_2_chem" android:textColor="@color/text_secondary_gray" android:textSize="8sp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_2_price" android:textColor="@color/text_primary_dark" android:textSize="10sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+                                </LinearLayout>
+                                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_input_add" app:tint="@color/primary_green" android:background="@drawable/bg_rounded_tag"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- Alt 3 -->
+                        <com.google.android.material.card.MaterialCardView android:layout_width="160dp" android:layout_height="wrap_content" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="8dp" app:strokeWidth="1dp" app:strokeColor="@color/divider_color" app:cardElevation="0dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                                <ImageView android:layout_width="32dp" android:layout_height="48dp" android:background="@color/bg_image_placeholder" android:layout_marginEnd="8dp"/>
+                                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_3_name" android:textColor="@color/text_primary_dark" android:textSize="10sp" android:textStyle="bold"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_3_chem" android:textColor="@color/text_secondary_gray" android:textSize="8sp"/>
+                                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alt_3_price" android:textColor="@color/text_primary_dark" android:textSize="10sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+                                </LinearLayout>
+                                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_input_add" app:tint="@color/primary_green" android:background="@drawable/bg_rounded_tag"/>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!-- SECTION 5: Information Grid -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:weightSum="3"
+                    android:layout_marginBottom="24dp">
+
+                    <!-- Box 1 -->
+                    <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" app:cardBackgroundColor="@color/primary_green_light" app:cardCornerRadius="8dp" app:cardElevation="0dp" android:layout_marginEnd="8dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_sun" app:tint="@color/primary_green"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_ai_rec_grid" android:textColor="@color/primary_green" android:textSize="9sp" android:textStyle="bold" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_rec_1" android:textSize="8sp" android:textColor="@color/text_primary_dark" android:layout_marginBottom="2dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_rec_2" android:textSize="8sp" android:textColor="@color/text_primary_dark" android:layout_marginBottom="2dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_rec_3" android:textSize="8sp" android:textColor="@color/text_primary_dark" android:layout_marginBottom="2dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_rec_4" android:textSize="8sp" android:textColor="@color/text_primary_dark"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- Box 2 -->
+                    <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" app:cardBackgroundColor="#F4F9FF" app:cardCornerRadius="8dp" app:cardElevation="0dp" android:layout_marginEnd="8dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_rain_cloud" app:tint="#1565C0"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_weather_adv" android:textColor="#1565C0" android:textSize="9sp" android:textStyle="bold" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/weather_adv_main" android:textSize="10sp" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:layout_marginBottom="6dp"/>
+                            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/weather_adv_sub" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_toStartOf="@id/ivUmbrella"/>
+                                <ImageView android:id="@+id/ivUmbrella" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_umbrella" app:tint="#1565C0" android:layout_alignParentEnd="true" android:layout_alignParentBottom="true"/>
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- Box 3 -->
+                    <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" app:cardBackgroundColor="@color/alert_orange_bg" app:cardCornerRadius="8dp" app:cardElevation="0dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@android:drawable/ic_dialog_alert" app:tint="@color/severity_medium_text"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_nearby_alert" android:textColor="@color/severity_medium_text" android:textSize="9sp" android:textStyle="bold" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alert_main" android:textSize="8sp" android:textColor="@color/text_primary_dark" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp">
+                                <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/ic_crowd" app:tint="@color/text_secondary_gray"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alert_farmers" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@android:drawable/ic_menu_mylocation" app:tint="@color/text_secondary_gray"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alert_distance" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <!-- SECTION 6: Need More Help? -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_need_more_help" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desc_need_more_help" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginBottom="12dp"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:weightSum="3"
+                    android:layout_marginBottom="24dp">
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnCall" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_call" android:textAllCaps="false" app:icon="@drawable/ic_phone" app:iconTint="@color/primary_green" android:textSize="10sp" android:textColor="@color/primary_green" app:strokeColor="@color/primary_green" android:layout_marginEnd="8dp"/>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnWhatsapp" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_whatsapp" android:textAllCaps="false" app:icon="@drawable/ic_whatsapp" app:iconTint="@color/primary_green" android:textSize="10sp" android:textColor="@color/primary_green" app:strokeColor="@color/primary_green" android:layout_marginEnd="8dp"/>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnVideoCall" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/btn_video_call" android:textAllCaps="false" app:icon="@android:drawable/presence_video_online" app:iconTint="@color/primary_green" android:textSize="10sp" android:textColor="@color/primary_green" app:strokeColor="@color/primary_green"/>
+                </LinearLayout>
+
+                <!-- SECTION 7: Upload Crop Image -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_upload_image" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desc_upload_image" android:textSize="10sp" android:textColor="@color/text_secondary_gray" android:layout_marginBottom="12dp"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:weightSum="3"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout android:id="@+id/btnTakePhoto" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:padding="16dp" android:background="@drawable/bg_rounded_tag">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_menu_camera" app:tint="@color/primary_green" android:layout_marginBottom="8dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_take_photo" android:textSize="10sp" android:textColor="@color/text_primary_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/btnUploadImage" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:padding="16dp" android:background="@drawable/bg_rounded_tag" android:layout_marginStart="8dp" android:layout_marginEnd="8dp">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_menu_gallery" app:tint="@color/primary_green" android:layout_marginBottom="8dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_upload_image" android:textSize="10sp" android:textColor="@color/text_primary_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/btnRecordVoice" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:padding="16dp" android:background="@drawable/bg_rounded_tag">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_btn_speak_now" app:tint="@color/primary_green" android:layout_marginBottom="8dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_record_voice" android:textSize="10sp" android:textColor="@color/text_primary_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

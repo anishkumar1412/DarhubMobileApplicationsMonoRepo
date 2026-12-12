@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA"
+    android:fitsSystemWindows="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/brand_dark_blue"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btnBackDetails"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_accessory_details"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif-medium"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_more"
+            app:tint="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="16dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="1dp"
+                app:strokeColor="#E0E0E0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="16dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        app:cardCornerRadius="8dp"
+                        app:cardElevation="0dp"
+                        app:cardBackgroundColor="#F8F9FA"
+                        app:strokeColor="#E0E0E0"
+                        app:strokeWidth="1dp">
+                        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" android:src="@drawable/ic_order_stock" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                            <TextView android:id="@+id/tvDetailName" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="DJI Mini 4 Pro Drone" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary" android:textSize="12sp"/>
+                            <TextView android:id="@+id/tvDetailStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" tools:text="In Stock" android:paddingHorizontal="6dp" android:paddingVertical="2dp" android:background="#E8F5E9" android:textColor="#2E7D32" android:textSize="8sp" android:fontFamily="sans-serif-bold"/>
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp" android:weightSum="2">
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_sku_part" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                                <TextView android:id="@+id/tvDetailSku" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="DRN-MINI-4PRO" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_stock_quantity" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                                <TextView android:id="@+id/tvDetailStockQty" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="10" android:textSize="10sp" android:textColor="#2E7D32" android:fontFamily="sans-serif-bold"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp" android:weightSum="2">
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_category" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                                <TextView android:id="@+id/tvDetailCategory" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Drones" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_reorder_level" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                                <TextView android:id="@+id/tvDetailReorder" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="2" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_brand" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                                <TextView android:id="@+id/tvDetailBrand" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="DJI" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12dp" app:cardElevation="1dp" app:strokeColor="#E0E0E0" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <com.google.android.material.card.MaterialCardView android:layout_width="24dp" android:layout_height="24dp" app:cardCornerRadius="12dp" app:cardElevation="0dp" app:cardBackgroundColor="#F3E5F5">
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/symbol_rupee" android:textColor="#7B1FA2" android:textSize="12sp" android:gravity="center" android:fontFamily="sans-serif-bold"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_pricing_info" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary" android:textSize="11sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp" android:weightSum="3">
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_purchase_price" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvPurchasePrice" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="₹62,000.00" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_sales_price" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvSalesPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="₹69,999.00" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_mrp" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvMrp" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="₹74,999.00" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp" android:weightSum="3">
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_tax_rate" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvTaxRate" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="18% (GST)" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_hsn_sac" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvHsnCode" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="88062200" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <View android:layout_width="0dp" android:layout_weight="1" android:layout_height="0dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12dp" app:cardElevation="1dp" app:strokeColor="#E0E0E0" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <com.google.android.material.card.MaterialCardView android:layout_width="24dp" android:layout_height="24dp" app:cardCornerRadius="12dp" app:cardElevation="0dp" app:cardBackgroundColor="#F3E5F5">
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="6dp" android:src="@android:drawable/ic_dialog_info" app:tint="#7B1FA2" tools:ignore="ContentDescription"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_item_info" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary" android:textSize="11sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp" android:weightSum="3">
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_unit" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvUnit" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Nos" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_opening_stock" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvOpeningStock" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="10 Nos" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_status" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvInfoStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="In Stock" android:textSize="9sp" android:layout_marginTop="2dp" android:paddingHorizontal="6dp" android:paddingVertical="2dp" android:background="#E8F5E9" android:textColor="#2E7D32" android:fontFamily="sans-serif-bold"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp" android:weightSum="2">
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_created_on" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvCreatedOn" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="25 May 2026, 02:30 PM" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_last_updated" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvLastUpdated" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="25 May 2026, 02:30 PM" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12dp" app:cardElevation="1dp" app:strokeColor="#E0E0E0" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <com.google.android.material.card.MaterialCardView android:layout_width="24dp" android:layout_height="24dp" app:cardCornerRadius="12dp" app:cardElevation="0dp" app:cardBackgroundColor="#FFF3E0">
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="6dp" android:src="@android:drawable/ic_menu_agenda" app:tint="#E65100" tools:ignore="ContentDescription"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_description" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary" android:textSize="11sp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" tools:text="DJI Mini 4 Pro Drone with 4K Camera, GPS &amp; Obstacle Avoidance." android:textColor="@color/text_primary" android:textSize="11sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12dp" app:cardElevation="1dp" app:strokeColor="#E0E0E0" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <com.google.android.material.card.MaterialCardView android:layout_width="24dp" android:layout_height="24dp" app:cardCornerRadius="12dp" app:cardElevation="0dp" app:cardBackgroundColor="#E0F2F1">
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="6dp" android:src="@android:drawable/ic_menu_gallery" app:tint="#00796B" tools:ignore="ContentDescription"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_additional_details" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary" android:textSize="11sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp" android:weightSum="3">
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_weight" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvWeight" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="249 g" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_dimensions" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvDimensions" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="298 x 373 x 101 mm\n(Folded)" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_warranty" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvWarranty" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="12 Months" android:textSize="11sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12dp" app:cardElevation="1dp" app:strokeColor="#E0E0E0" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <com.google.android.material.card.MaterialCardView android:layout_width="24dp" android:layout_height="24dp" app:cardCornerRadius="12dp" app:cardElevation="0dp" app:cardBackgroundColor="#E3F2FD">
+                            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="6dp" android:src="@android:drawable/ic_menu_sort_by_size" app:tint="#1976D2" tools:ignore="ContentDescription"/>
+                        </com.google.android.material.card.MaterialCardView>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/header_stock_summary" android:fontFamily="sans-serif-bold" android:textColor="@color/text_primary" android:textSize="11sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp" android:weightSum="4">
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_current_stock" android:textSize="8sp" android:textColor="@color/text_secondary" android:textAlignment="center"/>
+                            <TextView android:id="@+id/tvCurrentStockSummary" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="10" android:textSize="12sp" android:textColor="#4CAF50" android:fontFamily="sans-serif-bold" android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_reserved_stock" android:textSize="8sp" android:textColor="@color/text_secondary" android:textAlignment="center"/>
+                            <TextView android:id="@+id/tvReservedStock" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="0" android:textSize="12sp" android:textColor="#F57C00" android:fontFamily="sans-serif-bold" android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_available_stock" android:textSize="8sp" android:textColor="@color/text_secondary" android:textAlignment="center"/>
+                            <TextView android:id="@+id/tvAvailableStock" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="10" android:textSize="12sp" android:textColor="#1976D2" android:fontFamily="sans-serif-bold" android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_reorder_level" android:textSize="8sp" android:textColor="@color/text_secondary" android:textAlignment="center"/>
+                            <TextView android:id="@+id/tvReorderSummary" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="2" android:textSize="12sp" android:textColor="#D32F2F" android:fontFamily="sans-serif-bold" android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <View android:layout_width="match_parent" android:layout_height="32dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditAccessory"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/btn_edit_accessory"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/brand_dark_blue"
+                app:icon="@android:drawable/ic_menu_edit"
+                app:iconTint="@color/white"
+                app:iconGravity="textStart"
+                app:cornerRadius="8dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDeleteAccessory"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/btn_delete_accessory"
+                android:textColor="#D32F2F"
+                app:strokeColor="#D32F2F"
+                app:icon="@android:drawable/ic_menu_delete"
+                app:iconTint="#D32F2F"
+                app:iconGravity="textStart"
+                app:cornerRadius="8dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="40dp"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#E0E0E0"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:id="@+id/ivStockItemImage"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="#F5F5F5"
+                android:padding="4dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_order_stock"
+                app:tint="@color/text_secondary"
+                tools:ignore="ContentDescription" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.5"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvStockStatusBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="#E8EAF6"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="2dp"
+                    android:textColor="#3F51B5"
+                    android:textSize="9sp"
+                    android:fontFamily="sans-serif-medium"
+                    tools:text="In Transit" />
+
+                <TextView
+                    android:id="@+id/tvStockOrderId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-bold"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    tools:text="PO-20250515-001" />
+
+                <TextView
+                    android:id="@+id/tvStockItemName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    tools:text="Jiyi K++ V2 Flight Controller" />
+
+                <TextView
+                    android:id="@+id/tvStockSku"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="9sp"
+                    tools:text="SKU: #JY-KPPV2-FC" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_vendor"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="9sp" />
+                    <TextView
+                        android:id="@+id/tvStockVendor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="2dp"
+                        android:textColor="@color/text_primary"
+                        android:textSize="9sp"
+                        tools:text="Sky FC Pro Supply" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="10dp"
+                        android:layout_height="10dp"
+                        android:src="@android:drawable/ic_menu_myplaces"
+                        app:tint="@color/text_secondary"
+                        tools:ignore="ContentDescription" />
+                    <TextView
+                        android:id="@+id/tvStockLocation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="2dp"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="9sp"
+                        tools:text="From: Bengaluru, Karnataka" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_ordered_on"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="9sp" />
+                    <TextView
+                        android:id="@+id/tvStockOrderedDate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_primary"
+                        android:textSize="10sp"
+                        android:fontFamily="sans-serif-bold"
+                        tools:text="May 15, 2025" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/label_est_delivery"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="9sp" />
+                    <TextView
+                        android:id="@+id/tvStockEstDelivery"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_primary"
+                        android:textSize="10sp"
+                        android:fontFamily="sans-serif-bold"
+                        tools:text="May 20, 2025" />
+                    <TextView
+                        android:id="@+id/tvStockDeliverySubtext"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#1976D2"
+                        android:textSize="9sp"
+                        android:fontFamily="sans-serif-medium"
+                        tools:text="(2 Days Left)" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_qty_items"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="9sp" />
+                    <TextView
+                        android:id="@+id/tvStockQty"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_primary"
+                        android:textSize="10sp"
+                        android:fontFamily="sans-serif-bold"
+                        tools:text="14 Units" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/label_order_value"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="9sp" />
+                    <TextView
+                        android:id="@+id/tvStockValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        android:fontFamily="sans-serif-bold"
+                        tools:text="₹95,000" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="8dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/ic_arrow_forward"
+                app:tint="@color/text_secondary"
+                tools:ignore="ContentDescription" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:background="#EEEEEE" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp">
+
+            <View
+                android:id="@+id/lineStep1to2"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:background="#4CAF50"
+                app:layout_constraintStart_toEndOf="@id/dotStep1"
+                app:layout_constraintEnd_toStartOf="@id/dotStep2"
+                app:layout_constraintTop_toTopOf="@id/dotStep1"
+                app:layout_constraintBottom_toBottomOf="@id/dotStep1" />
+
+            <View
+                android:id="@+id/lineStep2to3"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:background="#4CAF50"
+                app:layout_constraintStart_toEndOf="@id/dotStep2"
+                app:layout_constraintEnd_toStartOf="@id/dotStep3"
+                app:layout_constraintTop_toTopOf="@id/dotStep2"
+                app:layout_constraintBottom_toBottomOf="@id/dotStep2" />
+
+            <View
+                android:id="@+id/lineStep3to4"
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:background="#E0E0E0"
+                app:layout_constraintStart_toEndOf="@id/dotStep3"
+                app:layout_constraintEnd_toStartOf="@id/dotStep4"
+                app:layout_constraintTop_toTopOf="@id/dotStep3"
+                app:layout_constraintBottom_toBottomOf="@id/dotStep3" />
+
+            <TextView
+                android:id="@+id/labelStep1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_order_placed"
+                android:textColor="#4CAF50"
+                android:textSize="8sp"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/dotStep1"/>
+
+            <ImageView
+                android:id="@+id/dotStep1"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/ic_check"
+                app:tint="#4CAF50"
+                app:layout_constraintTop_toBottomOf="@id/labelStep1"
+                app:layout_constraintStart_toStartOf="@id/labelStep1"
+                app:layout_constraintEnd_toEndOf="@id/labelStep1"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/dateStep1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="8sp"
+                app:layout_constraintTop_toBottomOf="@id/dotStep1"
+                app:layout_constraintStart_toStartOf="@id/dotStep1"
+                app:layout_constraintEnd_toEndOf="@id/dotStep1"
+                tools:text="May 15" />
+
+            <TextView
+                android:id="@+id/labelStep2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_shipped"
+                android:textColor="#4CAF50"
+                android:textSize="8sp"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@id/labelStep1"
+                app:layout_constraintEnd_toStartOf="@id/labelStep3" />
+
+            <ImageView
+                android:id="@+id/dotStep2"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/ic_check"
+                app:tint="#4CAF50"
+                app:layout_constraintTop_toBottomOf="@id/labelStep2"
+                app:layout_constraintStart_toStartOf="@id/labelStep2"
+                app:layout_constraintEnd_toEndOf="@id/labelStep2"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/dateStep2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="8sp"
+                app:layout_constraintTop_toBottomOf="@id/dotStep2"
+                app:layout_constraintStart_toStartOf="@id/dotStep2"
+                app:layout_constraintEnd_toEndOf="@id/dotStep2"
+                tools:text="May 16" />
+
+            <TextView
+                android:id="@+id/labelStep3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/action_in_transit"
+                android:textColor="#1976D2"
+                android:textSize="8sp"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@id/labelStep2"
+                app:layout_constraintEnd_toStartOf="@id/labelStep4" />
+
+            <ImageView
+                android:id="@+id/dotStep3"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/ic_transit"
+                app:tint="#1976D2"
+                app:layout_constraintTop_toBottomOf="@id/labelStep3"
+                app:layout_constraintStart_toStartOf="@id/labelStep3"
+                app:layout_constraintEnd_toEndOf="@id/labelStep3"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/dateStep3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="8sp"
+                app:layout_constraintTop_toBottomOf="@id/dotStep3"
+                app:layout_constraintStart_toStartOf="@id/dotStep3"
+                app:layout_constraintEnd_toEndOf="@id/dotStep3"
+                tools:text="May 16" />
+
+            <TextView
+                android:id="@+id/labelStep4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/step_delivered"
+                android:textColor="#9E9E9E"
+                android:textSize="8sp"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/labelStep3" />
+
+            <ImageView
+                android:id="@+id/dotStep4"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="4dp"
+                android:src="@android:drawable/presence_invisible"
+                app:tint="#E0E0E0"
+                app:layout_constraintTop_toBottomOf="@id/labelStep4"
+                app:layout_constraintStart_toStartOf="@id/labelStep4"
+                app:layout_constraintEnd_toEndOf="@id/labelStep4"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/dateStep4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="8sp"
+                app:layout_constraintTop_toBottomOf="@id/dotStep4"
+                app:layout_constraintStart_toStartOf="@id/dotStep4"
+                app:layout_constraintEnd_toEndOf="@id/dotStep4"
+                tools:text="Pending" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

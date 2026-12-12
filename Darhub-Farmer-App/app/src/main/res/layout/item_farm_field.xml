@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp"
+    android:paddingHorizontal="4dp"
+    tools:ignore="SmallSp">
+
+    <ImageView
+        android:id="@+id/ivFieldIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_dialog_rounded"
+        android:backgroundTint="#E8F5E9"
+        android:padding="4dp"
+        android:src="@drawable/ic_leaf"
+        app:tint="@color/brand_green"
+        tools:ignore="ContentDescription" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvFieldName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-bold"
+                android:textColor="@color/black"
+                android:textSize="11sp"
+                tools:text="Field A" />
+
+            <TextView
+                android:id="@+id/tvFieldSizeBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_dialog_rounded"
+                android:backgroundTint="#E8F5E9"
+                android:fontFamily="sans-serif-medium"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:textColor="@color/brand_green"
+                android:textSize="7sp"
+                tools:text="12.5 Acres" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvFieldDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="8sp"
+            tools:text="Soil Type: Clay Loam  •  Irrigation: Borewell" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvFieldSizeEnd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        tools:text="12.5 Acres" />
+
+    <ImageView
+        android:id="@+id/btnEditField"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:src="@drawable/ic_edit"
+        app:tint="@color/text_secondary"
+        tools:ignore="ContentDescription" />
+</LinearLayout>

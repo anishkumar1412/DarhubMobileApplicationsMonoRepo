@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/brand_green"
+    app:strokeWidth="0dp">
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <ImageView android:id="@+id/ivTimeIcon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_sun" tools:tint="#FFB300" />
+            <TextView android:id="@+id/tvTimeName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/black" android:textSize="11sp" android:textStyle="bold" tools:text="Early Morning" />
+            <TextView android:id="@+id/tvTimeDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_secondary" android:textSize="8sp" tools:text="06:00 AM - 09:00 AM" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ivTimeTick"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_circle_green"
+            android:padding="2dp"
+            android:src="@drawable/ic_check"
+            app:tint="@color/white"
+            android:visibility="gone" />
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>

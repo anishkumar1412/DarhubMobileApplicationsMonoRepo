@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="10dp"
+    android:weightSum="7.2">
+
+    <TextView
+        android:id="@+id/tvDay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="9sp"
+        android:fontFamily="sans-serif-medium"
+        tools:text="Day 1"
+        tools:ignore="SmallSp" />
+
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="9sp"
+        tools:text="20 May 2026"
+        tools:ignore="SmallSp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_dialog_rounded"
+            android:backgroundTint="#E8F5E9"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="Completed"
+            android:textColor="@color/brand_green"
+            android:textSize="8sp"
+            android:fontFamily="sans-serif-medium"
+            tools:ignore="SmallSp,HardcodedText" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvArea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="9sp"
+        tools:text="3.2 Acres"
+        tools:ignore="SmallSp" />
+
+    <TextView
+        android:id="@+id/tvFert"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="9sp"
+        tools:text="8 Kg"
+        tools:ignore="SmallSp" />
+
+    <TextView
+        android:id="@+id/tvPest"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="9sp"
+        tools:text="0.8 Ltr"
+        tools:ignore="SmallSp" />
+
+    <TextView
+        android:id="@+id/tvWater"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="9sp"
+        tools:text="60 Ltr"
+        tools:ignore="SmallSp" />
+
+</LinearLayout>

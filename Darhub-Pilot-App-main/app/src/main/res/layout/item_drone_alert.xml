@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardAlertContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="1dp"
+    app:cardCornerRadius="8dp"
+    app:strokeColor="#E0E0E0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/ivAlertIcon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:padding="6dp"
+                app:cornerRadius="6dp"
+                tools:src="@android:drawable/ic_dialog_alert"
+                tools:ignore="ContentDescription"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tvAlertTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="Battery Health Check"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:fontFamily="sans-serif-bold"/>
+
+                    <TextView
+                        android:id="@+id/tvAlertBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        tools:text="High Priority"
+                        android:textSize="7sp"
+                        android:paddingHorizontal="6dp"
+                        android:paddingVertical="2dp"
+                        android:fontFamily="sans-serif-bold"/>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvAlertDesc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="Battery performance is below recommended threshold."
+                    android:textColor="@color/text_secondary"
+                    android:textSize="9sp"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" android:layout_marginVertical="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:weightSum="4">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:orientation="vertical">
+                <TextView android:id="@+id/tvAlertDateLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Detected On" android:textSize="7sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvAlertDateValue" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="18 May 2026, 09:10 AM" android:textSize="8sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/col_component" android:textSize="7sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvAlertComponent" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Battery" android:textSize="8sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:orientation="vertical">
+                <TextView android:id="@+id/tvAlertThirdLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Flight Hours" android:textSize="7sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvAlertThirdValue" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="138 hrs 0 mins" android:textSize="8sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.8" android:orientation="horizontal" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/col_status" android:textSize="7sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:id="@+id/tvAlertStatusValue" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="Needs Attention" android:textSize="8sp" android:textColor="#D32F2F" android:fontFamily="sans-serif-bold" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_arrow_forward" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

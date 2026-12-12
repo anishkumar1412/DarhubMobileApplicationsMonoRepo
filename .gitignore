@@ -1,0 +1,20 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+
+# IDE and machine-specific files
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties

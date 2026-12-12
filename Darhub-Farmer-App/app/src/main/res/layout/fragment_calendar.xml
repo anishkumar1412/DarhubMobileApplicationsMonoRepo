@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    tools:ignore="SmallSp, contentDescription, UseCompoundDrawables, DisableBaselineAlignment">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Toolbar Area (Brand Dark Blue) -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/brand_dark_blue"
+                android:elevation="2dp"
+                android:padding="16dp">
+
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_arrow_back"
+                    app:tint="@color/text_white" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/btnBack"
+                    android:layout_toStartOf="@id/btnNotifications"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_centerVertical="true"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/title_calendar_screen"
+                        android:textColor="@color/text_white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/subtitle_calendar_screen"
+                        android:textColor="@color/text_white_secondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/btnNotifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_bell"
+                    app:tint="@color/text_white" />
+            </RelativeLayout>
+
+            <!-- Main Content Wrapper -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Current Crop Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_card"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="2dp"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivCropImage"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:scaleType="centerCrop"
+                            android:background="@color/bg_image_placeholder"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize50Percent" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginStart="12dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_current_crop" android:textColor="@color/text_secondary_gray" android:textSize="12sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crop_name_rice" android:textColor="@color/text_primary_dark" android:textSize="16sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crop_location" android:textColor="@color/text_secondary_gray" android:textSize="10sp"/>
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnChangeCrop"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/btn_change_crop"
+                            android:textColor="@color/primary_green"
+                            app:strokeColor="@color/primary_green" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Custom Tabs  -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:weightSum="5"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout
+                        android:id="@+id/tabOverview"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingVertical="12dp"
+                        android:paddingHorizontal="2dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+                        <ImageView android:id="@+id/ivTabOverview" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginBottom="4dp" android:src="@drawable/ic_overview" app:tint="@color/text_secondary_gray"/>
+                        <TextView android:id="@+id/tvTabOverview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_overview" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:textAlignment="center" android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/tabCropHealth"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingVertical="12dp"
+                        android:paddingHorizontal="2dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+                        <ImageView android:id="@+id/ivTabCropHealth" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginBottom="4dp" android:src="@drawable/ic_crop_health" app:tint="@color/text_secondary_gray"/>
+                        <TextView android:id="@+id/tvTabCropHealth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_crop_health" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:textAlignment="center" android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/tabRecommendations"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingVertical="12dp"
+                        android:paddingHorizontal="2dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+                        <ImageView android:id="@+id/ivTabRecommendations" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginBottom="4dp" android:src="@drawable/ic_recommendations" app:tint="@color/text_secondary_gray"/>
+                        <TextView android:id="@+id/tvTabRecommendations" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_recommendations" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:textAlignment="center" android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/tabPestDisease"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingVertical="12dp"
+                        android:paddingHorizontal="2dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+                        <ImageView android:id="@+id/ivTabPestDisease" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginBottom="4dp" android:src="@drawable/ic_pest_disease" app:tint="@color/text_secondary_gray"/>
+                        <TextView android:id="@+id/tvTabPestDisease" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_pest_disease" android:textColor="@color/text_secondary_gray" android:textSize="9sp" android:textAlignment="center" android:maxLines="1"/>
+                    </LinearLayout>
+
+                    <!-- Calendar Tab (SELECTED) -->
+                    <LinearLayout
+                        android:id="@+id/tabCalendar"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_tab_selected_adv"
+                        android:paddingVertical="12dp"
+                        android:paddingHorizontal="2dp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+                        <ImageView android:id="@+id/ivTabCalendar" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginBottom="4dp" android:src="@drawable/ic_calendar" app:tint="@color/text_white"/>
+                        <TextView android:id="@+id/tvTabCalendar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_calendar" android:textColor="@color/text_white" android:textStyle="bold" android:textSize="9sp" android:textAlignment="center" android:maxLines="1"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Calendar View Section -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_card"
+                    app:cardCornerRadius="12dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/divider_color"
+                    app:cardElevation="0dp"
+                    android:layout_marginBottom="24dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+
+                            <!-- 1. Position the button at the very top-right first -->
+                            <TextView
+                                android:id="@+id/btnTodayCalendar"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/btn_today"
+                                android:textColor="@color/primary_green"
+                                android:textSize="10sp"
+                                android:textStyle="bold"
+                                android:paddingHorizontal="10dp"
+                                android:paddingVertical="4dp"
+                                android:background="@drawable/bg_circle_green_outline"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentTop="true" />
+
+                            <!-- 2. Tell the calendar to sit directly below the button to prevent header overlap -->
+                            <com.prolificinteractive.materialcalendarview.MaterialCalendarView
+                                android:id="@+id/calendarViewOrders"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@id/btnTodayCalendar"
+                                android:layout_marginTop="8dp"
+                                android:padding="2dp"
+                                app:mcv_dateTextAppearance="@android:style/TextAppearance.DeviceDefault.Small"
+                                app:mcv_headerTextAppearance="@android:style/TextAppearance.DeviceDefault.Medium"
+                                app:mcv_selectionColor="@color/primary_green"
+                                app:mcv_showOtherDates="all"
+                                app:mcv_tileHeight="22dp"
+                                app:mcv_weekDayTextAppearance="@android:style/TextAppearance.DeviceDefault.Small" />
+
+                        </RelativeLayout>
+                        <!-- Legend -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center"
+                            android:layout_marginTop="8dp">
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginEnd="12dp">
+                                <ImageView android:layout_width="6dp" android:layout_height="6dp" android:background="@drawable/bg_circle_filled" android:backgroundTint="@color/color_nutrition_text"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/legend_nutrition" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginEnd="12dp">
+                                <ImageView android:layout_width="6dp" android:layout_height="6dp" android:background="@drawable/bg_circle_filled" android:backgroundTint="@color/color_irrigation_text"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/legend_irrigation" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginEnd="12dp">
+                                <ImageView android:layout_width="6dp" android:layout_height="6dp" android:background="@drawable/bg_circle_filled" android:backgroundTint="@color/color_pest_orange"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/legend_pest_mgmt" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                <ImageView android:layout_width="6dp" android:layout_height="6dp" android:background="@drawable/bg_circle_filled" android:backgroundTint="@color/color_other_purple"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/legend_other" android:textSize="8sp" android:textColor="@color/text_secondary_gray" android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- SECTION 2: Schedule List -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_schedule_date" android:textStyle="bold" android:textColor="@color/text_primary_dark" android:textSize="14sp" android:layout_marginBottom="8dp" android:layout_marginStart="4dp"/>
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_card"
+                    app:cardCornerRadius="12dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/divider_color"
+                    app:cardElevation="0dp"
+                    android:layout_marginBottom="24dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                        <!-- Item 1: Nutrition -->
+                        <LinearLayout android:id="@+id/cardScheduleNutrition" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp" android:background="?attr/selectableItemBackground">
+                            <LinearLayout android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_circle_green_outline" android:backgroundTint="@color/color_nutrition_bg"  android:gravity="center">
+                                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/img_urea"  />
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_nutrition" android:textColor="@color/color_nutrition_text" android:textSize="8sp" android:textStyle="bold" android:layout_marginBottom="2dp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rec_1_title" android:textColor="@color/text_primary_dark" android:textSize="12sp" android:textStyle="bold"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rec_1_desc" android:textColor="@color/text_secondary_gray" android:textSize="10sp"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_clock" app:tint="@color/text_evening_green"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_evening" android:textColor="@color/text_evening_green" android:textSize="10sp" android:layout_marginStart="4dp"/>
+                                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_chevron_right" app:tint="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_color" android:layout_marginHorizontal="16dp"/>
+
+                        <!-- Item 2: Irrigation -->
+                        <LinearLayout android:id="@+id/cardScheduleIrrigation" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp" android:background="?attr/selectableItemBackground">
+                            <LinearLayout android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_circle_green_outline" android:backgroundTint="@color/color_irrigation_bg" android:gravity="center">
+                                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_water_drop" app:tint="@color/color_irrigation_text"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_irrigation" android:textColor="@color/color_irrigation_text" android:textSize="8sp" android:textStyle="bold" android:layout_marginBottom="2dp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rec_2_title" android:textColor="@color/text_primary_dark" android:textSize="12sp" android:textStyle="bold"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rec_2_desc" android:textColor="@color/text_secondary_gray" android:textSize="10sp"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_clock" app:tint="@color/text_allday_blue"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_all_day" android:textColor="@color/text_allday_blue" android:textSize="10sp" android:layout_marginStart="4dp"/>
+                                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_chevron_right" app:tint="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_color" android:layout_marginHorizontal="16dp"/>
+
+                        <!-- Item 3: Pest Management -->
+                        <LinearLayout android:id="@+id/cardSchedulePest" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp" android:background="?attr/selectableItemBackground">
+                            <LinearLayout android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_circle_green_outline" android:backgroundTint="@color/color_pest_bg" android:gravity="center">
+                                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_pest_disease" app:tint="@color/color_pest_orange"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="8dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tag_pest_mgmt" android:textColor="@color/color_pest_orange" android:textSize="8sp" android:textStyle="bold" android:layout_marginBottom="2dp"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pest_rec_title" android:textColor="@color/text_primary_dark" android:textSize="12sp" android:textStyle="bold"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_monitor" android:textColor="@color/text_secondary_gray" android:textSize="10sp"/>
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_clock" app:tint="@color/text_morning_orange"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_morning" android:textColor="@color/text_morning_orange" android:textSize="10sp" android:layout_marginStart="4dp"/>
+                                <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_chevron_right" app:tint="@color/text_secondary_gray" android:layout_marginStart="8dp"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- SECTION 3: Sync Banner -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/color_sync_bg"
+                    app:cardCornerRadius="8dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/primary_green_light"
+                    app:cardElevation="0dp"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_calendar" app:tint="@color/primary_green"/>
+
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="12dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_sync_calendar" android:textStyle="bold" android:textColor="@color/primary_green" android:textSize="12sp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desc_sync_calendar" android:textColor="@color/text_secondary_gray" android:textSize="10sp" android:layout_marginTop="2dp"/>
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSyncDevice"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="36dp"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
+                            android:text="@string/btn_sync_calendar"
+                            android:textAllCaps="false"
+                            app:icon="@android:drawable/stat_notify_sync"
+                            app:iconTint="@color/primary_green"
+                            android:textSize="9sp"
+                            android:textColor="@color/primary_green"
+                            app:strokeColor="@color/primary_green" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- SECTION 4: Note -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/bg_screen"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp"
+                    android:layout_marginBottom="24dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_lightbulb" app:tint="@color/primary_green"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_note_calendar" android:textColor="@color/primary_green" android:textSize="10sp" android:textStyle="bold"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desc_note_calendar" android:textColor="@color/text_secondary_gray" android:textSize="10sp" android:layout_marginTop="2dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

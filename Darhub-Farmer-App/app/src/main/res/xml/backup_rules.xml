@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Session data and encrypted tokens must never leave the device through backup. -->
+    <exclude domain="sharedpref" path="darhub_session.xml" />
+    <exclude domain="sharedpref" path="darhub_auth.xml" />
+</full-backup-content>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="12dp"
+    tools:ignore="SmallSp">
+
+    <!-- Icon with Light Green Rounded Background -->
+    <ImageView
+        android:id="@+id/ivDetailIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_dialog_rounded"
+        android:backgroundTint="#E8F5E9"
+        android:padding="5dp"
+        app:tint="@color/brand_green"
+        tools:src="@drawable/ic_drone_active"
+        tools:ignore="ContentDescription" />
+
+    <!-- Label (Takes up available space smoothly) -->
+    <TextView
+        android:id="@+id/tvDetailLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="10sp"
+        tools:text="Drone Model" />
+
+    <!-- Value (Aligned to the end, never squished) -->
+    <TextView
+        android:id="@+id/tvDetailValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="end"
+        tools:text="Aero Mark X100" />
+</LinearLayout>

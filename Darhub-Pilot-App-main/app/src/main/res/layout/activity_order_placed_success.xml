@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerOrderSuccess"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_alignParentTop="true"
+        android:background="@color/brand_dark_blue"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btnBackOrderSuccess"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_logo_text"
+                app:tint="@color/white"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/inventory_title"
+                android:textColor="@color/white"
+                android:textSize="10sp"
+                android:letterSpacing="0.1"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_popup_reminder"
+                app:tint="@color/white"
+                tools:ignore="ContentDescription" />
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="2dp"
+                android:background="@drawable/bg_searched_outlined"
+                android:backgroundTint="#D32F2F" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomActionBarOrderSuccess"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/white"
+        android:elevation="12dp"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:weightSum="2">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnViewOrderBottom"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="@string/btn_view_order"
+            android:textColor="#1976D2"
+            android:textSize="11sp"
+            app:strokeColor="#E3F2FD"
+            app:icon="@android:drawable/ic_menu_agenda"
+            app:iconTint="#1976D2"
+            app:iconGravity="textStart"
+            app:cornerRadius="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackToDashboardBottom"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="@string/btn_back_to_dashboard"
+            android:textColor="@color/white"
+            android:textSize="11sp"
+            app:backgroundTint="#1976D2"
+            app:icon="@android:drawable/ic_menu_myplaces"
+            app:iconTint="@color/white"
+            app:iconGravity="textStart"
+            app:cornerRadius="8dp" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/headerOrderSuccess"
+        android:layout_above="@id/bottomActionBarOrderSuccess"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingVertical="16dp"
+            android:paddingHorizontal="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="16dp">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/presence_online"
+                    app:tint="#4CAF50"
+                    tools:ignore="ContentDescription"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/success_order_placed"
+                        android:textColor="@color/text_primary"
+                        android:textSize="16sp"
+                        android:fontFamily="sans-serif-bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/success_order_desc"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="10sp"
+                        android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginBottom="16dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="#E8F5E9"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_order_stock"
+                    app:tint="#2E7D32"
+                    tools:ignore="ContentDescription"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_order_number"
+                        android:textSize="9sp"
+                        android:textColor="@color/text_secondary"/>
+                    <TextView
+                        android:id="@+id/tvSuccessOrderNumber"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="PO-202505-00123"
+                        android:textSize="12sp"
+                        android:textColor="@color/text_primary"
+                        android:fontFamily="sans-serif-bold"/>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/status_pending"
+                    android:textColor="#2E7D32"
+                    android:textSize="10sp"
+                    android:fontFamily="sans-serif-bold"
+                    android:background="#E8F5E9"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="4dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="48dp"
+                android:weightSum="2">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_order_date" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:id="@+id/tvSuccessOrderDate" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="May 15, 2025 | 12:48 PM" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="end">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_expected_delivery" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:id="@+id/tvSuccessExpectedDelivery" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="May 30, 2025" android:textSize="10sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginVertical="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/header_ordered_item"
+                android:textColor="@color/text_primary"
+                android:fontFamily="sans-serif-bold"
+                android:textSize="12sp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:baselineAligned="false">
+
+                <ImageView
+                    android:id="@+id/ivSuccessOrderedImage"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:background="#F5F5F5"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_order_stock"
+                    app:tint="@color/text_secondary"
+                    tools:ignore="ContentDescription" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvSuccessOrderedName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="Jiyi K++ V2 Flight Controller"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:fontFamily="sans-serif-bold" />
+
+                    <TextView
+                        android:id="@+id/tvSuccessOrderedSku"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        tools:text="SKU: #JY-KPPV2-FC"
+                        android:textSize="8sp"
+                        android:textColor="@color/text_secondary"/>
+
+                    <TextView
+                        android:id="@+id/tvSuccessOrderedLocation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="Storage Location: Aisle 3, Rack C"
+                        android:textSize="8sp"
+                        android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_qty_ordered" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:id="@+id/tvSuccessQtyOrdered" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="25 Units" android:textColor="@color/text_primary" android:textSize="11sp" android:fontFamily="sans-serif-bold"/>
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/label_unit_cost" android:textSize="8sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:id="@+id/tvSuccessUnitCost" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="$85.00" android:textColor="@color/text_primary" android:textSize="11sp" android:fontFamily="sans-serif-bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginVertical="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/header_order_summary"
+                android:textColor="@color/text_primary"
+                android:fontFamily="sans-serif-bold"
+                android:textSize="12sp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:id="@+id/tvSuccessSubtotalLabel" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" tools:text="Subtotal (25 × $85.00)" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvSuccessSubtotalVal" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="$2,125.00" android:textSize="10sp" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_shipping" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/value_free" android:textSize="10sp" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_tax" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/value_free" android:textSize="10sp" android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/label_total_amount" android:textSize="12sp" android:textColor="@color/text_primary" android:fontFamily="sans-serif-bold"/>
+                <TextView android:id="@+id/tvSuccessTotalAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" tools:text="$2,125.00" android:textSize="14sp" android:textColor="#2E7D32" android:fontFamily="sans-serif-bold"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0" android:layout_marginVertical="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/header_order_details"
+                android:textColor="@color/text_primary"
+                android:fontFamily="sans-serif-bold"
+                android:textSize="12sp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@android:drawable/ic_menu_myplaces" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/label_preferred_vendor" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvSuccessDetailVendor" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" tools:text="Sky FC Pro Supply" android:textSize="10sp" android:textColor="@color/text_primary"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_arrow_forward" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@android:drawable/ic_menu_mapmode" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/label_delivery_location" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvSuccessDetailLocation" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" tools:text="Aisle 3, Rack C (Main Storage)" android:textSize="10sp" android:textColor="@color/text_primary" android:singleLine="true" android:ellipsize="end"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_arrow_forward" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@android:drawable/ic_menu_today" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/label_payment_method" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/value_company_account" android:textSize="10sp" android:textColor="@color/text_primary"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_arrow_forward" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp" android:gravity="top" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_marginTop="2dp" android:src="@android:drawable/ic_menu_agenda" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/label_notes" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvSuccessDetailNotes" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" tools:text="Reordering due to low stock. Please ensure original packaging." android:textSize="10sp" android:textColor="@color/text_primary"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:layout_marginTop="2dp" android:src="@android:drawable/arrow_down_float" app:tint="@color/text_secondary" tools:ignore="ContentDescription"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#F8FBFF"
+                android:layout_marginTop="16dp"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="12dp"
+                android:gravity="center_vertical"
+                app:cornerRadius="8dp">
+                <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@android:drawable/ic_dialog_info" app:tint="#1976D2" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="@string/info_order_notification" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="80dp"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

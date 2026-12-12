@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LocationPickerView: the shared State / District / Block / Panchayat dropdowns -->
+    <declare-styleable name="LocationPickerView">
+        <!-- show the Panchayat / Village dropdown (screens that ask for the village as free text turn it off) -->
+        <attr name="showPanchayat" format="boolean" />
+        <!-- the Panchayat / Village must be chosen (it is optional by default: many blocks have none) -->
+        <attr name="requirePanchayat" format="boolean" />
+        <!-- show the "Use current location" button above the dropdowns (default true) -->
+        <attr name="showGpsButton" format="boolean" />
+    </declare-styleable>
+</resources>

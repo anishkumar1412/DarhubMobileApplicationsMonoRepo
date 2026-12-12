@@ -1,0 +1,1649 @@
+<resources>
+    <string name="app_name">DarhubPilot</string>
+    <string name="splash_tagline">Smart Drone Technology</string>
+    <string name="cd_app_logo">Darhub App Logo</string>
+    <string name="login_welcome">Welcome back 👋</string>
+    <string name="login_hint_email">Email</string>
+    <string name="login_hint_password">Password</string>
+    <string name="login_button">Login</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_no_account">Already have an account? <b>Login</b></string>
+    <string name="login_portal_title">DroneRent Pilot Portal</string>
+
+    <string name="email_hint">Email</string>
+    <string name="email_placeholder">abc@example.com</string>
+    <string name="password_hint">Password</string>
+    <string name="password_placeholder">Min. 6 characters</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_btn">Login</string>
+    <string name="signup_prompt">Don\'t have an account? <b>Create an account</b></string>
+    <string name="signup_toggle_label">Signup</string>
+    <string name="btn_signup">Sign Up</string>
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Fill in your details to get started</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_last_name">Last Name</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_mobile">Mobile Number</string>
+    <string name="hint_whatsapp">WhatsApp Number</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_select_role">Select Role</string>
+    <string name="error_select_role">Please select a role</string>
+
+    <string-array name="array_pilot_roles">
+        <item>Pilot</item>
+        <item>Co-Pilot</item>
+    </string-array>
+
+    <string name="msg_creating_account">Creating Account...</string>
+    <string name="msg_account_created">Account Created!</string>
+    <string name="default_location">Pending Location</string>
+    <string name="error_invalid_email">Invalid Email Address</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="msg_logging_in">Logging in...</string>
+    <string name="msg_waking_server">Starting the server, this can take up to a minute…</string>
+    <string name="msg_accepting">Accepting...</string>
+    <string name="msg_declining">Declining...</string>
+    <string name="msg_starting">Starting...</string>
+    <string name="msg_submitting">Submitting...</string>
+    <string name="msg_verifying">Verifying...</string>
+    <string name="msg_loading">Loading...</string>
+    <string name="default_pilot_name">Pilot</string>
+
+    <string name="home_title">Home</string>
+    <string name="request_title">Requests</string>
+    <string name="orders_title">Orders</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="profile_title">Profile</string>
+
+    <string name="exit_confirmation_message">Are you sure you want to exit?</string>
+    <string name="btn_exit">Exit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Home Fragment -->
+    <string name="hello_blank_fragment">Hello</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="welcome_pilot_placeholder">Welcome, %1$s \uD83D\uDC4B</string>
+    <string name="role_verified">Farmer Service Pilot: Verified ✓</string>
+    <string name="title_quick_actions">Quick Actions Bar</string>
+    <string name="action_check_schedule">Check\nSchedule</string>
+    <string name="action_fleet_status">Fleet\nStatus</string>
+    <string name="action_go_online">Go Online &amp;\nFind Requests</string>
+    <string name="title_my_schedule">My Schedule</string>
+    <string name="title_requests">Requests</string>
+    <string name="subtitle_pending_ongoing">(Pending/Ongoing)</string>
+    <string name="action_view_all">View All</string>
+
+    <string name="placeholder_farmer_name">Pooja Deshmukh</string>
+    <string name="placeholder_date">20 Feb 2026</string>
+    <string name="placeholder_req_no">Req No. #6751081284</string>
+    <string name="status_completed">Completed</string>
+    <string name="msg_fetching_schedule">Fetching schedule for: %1$s</string>
+
+    <!--Request Fragment -->
+    <string name="title_available_requests">Available Requests</string>
+    <string name="title_new_requests">New Requests</string>
+    <string name="title_pilot_stats">Pilot Stats</string>
+
+    <string name="stat_earnings">Active earnings:</string>
+    <string name="stat_missions">Missions Completing:</string>
+    <string name="stat_rating">Pilot Rating:</string>
+    <string name="footer_priority_missions">Review priority missions and accept to dispatch.</string>
+    <string name="btn_accept">Accept</string>
+
+    <string name="placeholder_earnings">₹22,500</string>
+    <string name="placeholder_missions">42</string>
+    <string name="placeholder_rating">4.9</string>
+    <string name="placeholder_req_title">Request DRN-118</string>
+    <string name="placeholder_req_job">🌽 Corn Spraying • ₹6,000</string>
+    <string name="placeholder_req_status">Status: Waiting for your acceptance</string>
+    <string name="placeholder_req_dist">📍 3.1 km away</string>
+    <string name="action_back">Back</string>
+    <string name="action_details">Details</string>
+    <string name="msg_loading_details">Loading details for: %1$s</string>
+    <string name="msg_accepting_request">Accepting request: %1$s</string>
+    <string name="banner_accept_mission">%1$s · Mission request</string>
+    <string name="title_mission_summary">Mission Summary</string>
+    <string name="label_service">Service:</string>
+    <string name="label_area">Area:</string>
+    <string name="label_target_pest">Target Pest:</string>
+    <string name="label_scheduled">Scheduled:</string>
+    <string name="label_fee">Fee:</string>
+
+    <string name="title_pilot_assignment">Pilot Assignment</string>
+    <string name="label_pilot">Pilot:</string>
+    <string name="label_contact">Contact:</string>
+    <string name="btn_call_pilot">Call Pilot</string>
+
+    <string name="title_farmers_field">Farmer\'s Field</string>
+    <string name="label_farmer_verified">Farmer: %1$s (Verified Contact ✓)</string>
+    <string name="label_broadcast_position">((•)) Broadcast Live Position [ON]</string>
+
+    <string name="label_validator_code">VALIDATOR CODE: [%1$s]</string>
+    <string name="btn_accept_mission_final">Accept today\u2019s work</string>
+
+    <string name="placeholder_pest">Corn Borer</string>
+    <string name="placeholder_scheduled">March 22, 2026, 09:00 AM</string>
+
+    <!--Profile Fragment-->
+    <string name="title_profile_header">Profile</string>
+    <string name="title_personal_info">Personal Information</string>
+    <string name="subtitle_personal_info">Manage your identity and contact details</string>
+    <string name="msg_info_secure">Your personal data is encrypted and used only for service verification.</string>
+    <string name="title_profile_photo">Profile Photo</string>
+    <string name="desc_photo_format">JPG, PNG (Max 2MB). Preferred: 1:1 Aspect Ratio.</string>
+    <string name="action_change_photo">Change Photo</string>
+    <string name="title_personal_details">Personal Details</string>
+    <string name="label_email_address">Email Address</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_marital_status">Marital Status</string>
+    <string name="label_education">Education</string>
+    <string name="label_occupation">Primary Occupation</string>
+    <string name="title_address_details">Registered Address</string>
+    <string name="label_address">Full Street Address</string>
+    <string name="label_state">State</string>
+    <string name="label_district">District</string>
+    <string name="label_pincode">Pincode</string>
+    <string name="label_village_city">Village / City</string>
+    <string name="label_taluka">Taluka / Block</string>
+    <string name="label_panchayat">Panchayat</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="msg_profile_saved">Personal information updated successfully!</string>
+    <string name="label_mobile_number">Mobile Number</string>
+    <string name="msg_info_secure_pilot">Your information is secure and encrypted.\nWe never share your data with anyone.</string>
+    <string name="title_my_profile">My Profile</string>
+    <string name="subtitle_my_profile">Manage your personal and service details</string>
+    <string name="badge_verified_pilot">Verified Service Pilot </string>
+    <string name="label_member_since">Member Since</string>
+    <string name="label_account_type">Account Type</string>
+    <string name="value_account_type_pilot">Service Pilot</string>
+
+    <string name="label_pilot_id">Pilot ID:</string>
+    <string name="label_age">Age:</string>
+    <string name="label_experience">Experience:</string>
+    <string name="label_verified_location">Verified Location:</string>
+    <string name="label_availability">Availability:</string>
+
+    <string name="title_pilot_information">Pilot Information</string>
+    <string name="title_service_performance">Service &amp; Performance</string>
+    <string name="label_total_acres_done">Total\nAcres</string>
+    <string name="label_active_crops_done">Active\nCrops</string>
+    <string name="label_total_missions_done">Total\nMissions</string>
+    <string name="label_success_rate">Success\nRate</string>
+
+    <string name="title_account_settings">Account &amp; Settings</string>
+    <string name="menu_personal_info">Personal Information</string>
+    <string name="menu_personal_info_sub">Manage your name, phone and profile photo</string>
+    <string name="menu_work_areas">Working Areas</string>
+    <string name="menu_work_areas_sub">Manage states, districts and blocks where you work</string>
+    <string name="menu_bank_payment">Bank &amp; Payment Details</string>
+    <string name="menu_bank_payment_sub">Update your bank account and UPI details</string>
+    <string name="menu_notifications">Notifications</string>
+    <string name="menu_notifications_sub">Set your message and alert preferences</string>
+
+    <string name="title_notification_pref">Notification Settings</string>
+    <string name="subtitle_notification_pref">Customize how and when you get notified</string>
+    <string name="banner_notif_pref">Keep notifications ON to never miss high-priority spray missions and urgent maintenance alerts.</string>
+
+    <string name="header_notif_channels">Notification Channels</string>
+    <string name="desc_notif_channels">Choose where you want to receive alerts.</string>
+    <string name="label_push_notif">Push Notifications</string>
+    <string name="sub_push_notif">Instantly on your phone screen</string>
+    <string name="label_email_notif">Email Notifications</string>
+    <string name="sub_email_notif">Daily summaries and reports</string>
+    <string name="label_sms_notif">SMS Notifications</string>
+    <string name="sub_sms_notif">Critical alerts and OTPs</string>
+
+    <string name="header_notif_categories">Notification Categories</string>
+    <string name="desc_notif_categories">Toggle alerts for specific service activities.</string>
+    <string name="label_mission_requests">Mission Requests</string>
+    <string name="sub_mission_requests">New spray jobs available near you</string>
+    <string name="label_maintenance_alerts">Drone Maintenance</string>
+    <string name="sub_maintenance_alerts">Routine checks and health warnings</string>
+    <string name="label_inventory_alerts">Inventory &amp; Stock</string>
+    <string name="sub_inventory_alerts">Low stock alerts and order tracking</string>
+    <string name="label_payment_settlements">Payments &amp; Earnings</string>
+    <string name="sub_payment_settlements">Payout confirmations and status</string>
+    <string name="label_system_updates">System &amp; Updates</string>
+    <string name="sub_system_updates">App updates and important guidelines</string>
+
+    <string name="header_quiet_hours">Quiet Hours</string>
+    <string name="desc_quiet_hours">Pause non-critical alerts during specific times.</string>
+    <string name="label_start_time">Starts At</string>
+    <string name="label_end_time">Ends At</string>
+
+    <string name="header_important_note_notif">Important Note</string>
+    <string name="desc_important_note_notif">Critical security alerts, mission dispatch confirmations, and OTPs will be sent regardless of these settings.</string>
+
+    <string name="action_save_preferences">Save Preferences</string>
+    <string name="action_reset_default">Reset to Default</string>
+    <string name="title_notif_success">Settings Saved</string>
+    <string name="msg_notif_success_title">Preferences Updated!</string>
+    <string name="msg_notif_success_desc">Your notification settings have been successfully updated.</string>
+
+    <string name="title_notif_saved">Notification Settings</string>
+    <string name="msg_pref_saved_title">Preferences Updated!</string>
+    <string name="msg_pref_saved_desc">Your notification settings have been successfully updated.</string>
+    <string name="header_notif_summary">Notification Summary</string>
+    <string name="label_active_categories">Active Categories</string>
+    <string name="label_quiet_hours_summary">Quiet Hours Summary</string>
+    <string name="label_stay_updated_title">Stay Updated</string>
+    <string name="label_stay_updated_desc">Keep notifications enabled to receive critical mission alerts and maintenance reminders.</string>
+    <string name="action_go_to_profile">Go to Profile</string>
+    <string name="value_active_categories_format">%1$d out of 5 categories enabled</string>
+    <string name="menu_language">App Language</string>
+    <string name="menu_language_sub">Choose your preferred working language</string>
+
+    <string name="title_language">App Language</string>
+    <string name="subtitle_language">Choose your preferred working language</string>
+    <string name="banner_select_language">Selecting a native language helps you understand mission details and guidelines more clearly.</string>
+    <string name="header_app_language">Available Languages</string>
+    <string name="header_about_language">About Language Settings</string>
+    <string name="desc_about_language">Changing the language will update the entire app interface, including mission logs, reports, and settings. You can change this at any time.</string>
+    <string name="action_save_language">Save Language</string>
+    <string name="msg_lang_success_title">Language Updated!</string>
+    <string name="msg_lang_success_desc">Your app language preferences have been successfully updated. Interface changes will be applied immediately.</string>
+    <string name="label_selected_language">Selected Language</string>
+    <string name="header_lang_summary">Language Summary</string>
+
+    <string name="lang_english">English</string>
+    <string name="lang_english_sub">Standard English</string>
+    <string name="lang_hindi">हिन्दी</string>
+    <string name="lang_hindi_sub">Hindi</string>
+    <string name="lang_gujarati">ગુજરાતી</string>
+    <string name="lang_gujarati_sub">Gujarati</string>
+    <string name="lang_marathi">मराठी</string>
+    <string name="lang_marathi_sub">Marathi</string>
+    <string name="lang_punjabi">ਪੰਜਾਬੀ</string>
+    <string name="lang_punjabi_sub">Punjabi</string>
+    <string name="lang_tamil">தமிழ்</string>
+    <string name="lang_tamil_sub">Tamil</string>
+    <string name="lang_telugu">తెలుగు</string>
+    <string name="lang_telugu_sub">Telugu</string>
+    <string name="lang_kannada">ਕನ್ನಡ</string>
+    <string name="lang_kannada_sub">Kannada</string>
+    <string name="lang_bengali">বাংলা</string>
+    <string name="lang_bengali_sub">Bengali</string>
+    <string name="lang_malayalam">മലയാളം</string>
+    <string name="lang_malayalam_sub">Malayalam</string>
+    <string name="menu_privacy">Privacy &amp; Security</string>
+    <string name="menu_privacy_sub">Manage password and account security</string>
+
+    <string name="title_privacy_security">Privacy &amp; Security</string>
+    <string name="subtitle_privacy_security">Manage your account security and data privacy</string>
+    <string name="banner_privacy_priority">Your privacy is our priority. We use industry-standard encryption to protect your data.</string>
+
+    <string name="header_account_security">Account Security</string>
+    <string name="sub_account_security">Manage your login and authentication methods</string>
+    <string name="menu_change_password">Change Password</string>
+    <string name="sub_change_password">Update your login password regularly</string>
+    <string name="menu_two_factor">Two-Factor Authentication</string>
+    <string name="sub_two_factor">Add an extra layer of security to your account</string>
+    <string name="menu_trusted_devices">Trusted Devices</string>
+    <string name="sub_trusted_devices">Manage devices where you are currently logged in</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="value_devices_count">2 Devices</string>
+
+    <string name="header_privacy_settings">Privacy Settings</string>
+    <string name="sub_privacy_settings">Control how your information is shared and used</string>
+    <string name="menu_profile_visibility">Profile Visibility</string>
+    <string name="sub_profile_visibility">Control who can see your pilot profile</string>
+    <string name="menu_data_sharing">Data Sharing</string>
+    <string name="sub_data_sharing">Manage how your service data is shared with partners</string>
+    <string name="menu_recommendations">Personalized Recommendations</string>
+    <string name="sub_recommendations">Get mission suggestions based on your history</string>
+    <string name="menu_comm_pref">Communication Preferences</string>
+    <string name="sub_comm_pref">Manage how we contact you for non-critical updates</string>
+
+    <string name="header_data_activity">Data &amp; Activity</string>
+    <string name="sub_data_activity">Manage your account data and permanent actions</string>
+    <string name="menu_download_data">Download My Data</string>
+    <string name="sub_download_data">Get a copy of your service history and profile</string>
+    <string name="menu_delete_account">Delete Account</string>
+    <string name="sub_delete_account">Permanently remove your pilot account and data</string>
+
+    <string name="banner_privacy_footer_title">Your Data is Encrypted</string>
+    <string name="banner_privacy_footer_desc">We never share your personal contact details or bank information with third parties without your explicit consent.</string>
+
+    <string name="title_support_help">Support &amp; Help</string>
+    <string name="menu_help_center">Help Center</string>
+    <string name="menu_help_center_sub">Find answers to common questions</string>
+    <string name="menu_contact_support">Contact Support</string>
+    <string name="menu_contact_support_sub">Get help from our support team</string>
+    <string name="menu_about_us">About DarHub</string>
+    <string name="menu_about_us_sub">Learn more about our mission and policies</string>
+
+    <string name="title_help_center">Help Center</string>
+    <string name="subtitle_help_center">Find solutions and guide for pilot services</string>
+    <string name="hint_search_help">Search for topics or questions...</string>
+    <string name="header_immediate_help">Need immediate assistance?</string>
+    <string name="desc_immediate_help">Chat with our support team for urgent mission issues.</string>
+    <string name="action_contact_support_outline">Contact Support</string>
+    <string name="header_popular_topics">Popular Topics</string>
+    <string name="action_view_all_help">View All</string>
+    <string name="header_top_questions">Top Questions</string>
+    <string name="header_still_need_help">Still need help?</string>
+    <string name="desc_still_need_help">Our support team is available 24/7 to assist you.</string>
+    <string name="action_contact_support_filled">Start Chat</string>
+
+    <string name="topic_my_account">My Account</string>
+    <string name="desc_my_account">Manage profile, documents and security</string>
+    <string name="topic_mission_mgmt">Mission Management</string>
+    <string name="desc_mission_mgmt">Guides on accepting and completing jobs</string>
+    <string name="topic_drone_maint">Drone &amp; Equipment</string>
+    <string name="desc_drone_maint">Maintenance logs and equipment standards</string>
+    <string name="topic_payments">Payments &amp; Payouts</string>
+    <string name="desc_payments">Understand how and when you get paid</string>
+    <string name="topic_notif_pref">Notifications</string>
+    <string name="desc_notif_pref">Control your alert and message settings</string>
+    <string name="topic_privacy">Privacy &amp; Security</string>
+    <string name="desc_privacy">How we protect your data and identity</string>
+
+    <string name="q_update_profile">How do I update my pilot profile?</string>
+    <string name="q_mission_details">Where can I see my upcoming missions?</string>
+    <string name="q_drone_maintenance">How to record drone maintenance logs?</string>
+    <string name="q_payment_payouts">When will I receive my service payouts?</string>
+    <string name="q_reset_password">I forgot my password, how to reset it?</string>
+
+    <string name="action_logout">Logout</string>
+    <string name="desc_logout">Sign out of your account securely</string>
+    <string name="title_logout">Logout</string>
+    <string name="subtitle_logout_confirm">Confirm your logout</string>
+    <string name="msg_logout_question">Are you sure you want to logout?</string>
+    <string name="msg_logout_desc">You will need to login again to access your pilot account and missions.</string>
+    <string name="info_account_secure_title">Account Remains Secure</string>
+    <string name="info_account_secure_desc">Your data is encrypted and saved.</string>
+    <string name="info_log_back_in_title">Log Back In Anytime</string>
+    <string name="info_log_back_in_desc">Use your credentials to resume work.</string>
+    <string name="info_requires_confirmation_title">Requires Confirmation</string>
+    <string name="info_requires_confirmation_desc">Prevents accidental logouts.</string>
+    <string name="action_yes_logout">Yes, Logout</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="label_logged_in_as">Logged in as:</string>
+    <string name="label_last_active">Last active: Just now</string>
+
+    <string name="title_logged_out">Logged Out</string>
+    <string name="subtitle_logged_out">You have been successfully signed out.</string>
+    <string name="info_logged_out_success_title">Session Ended</string>
+    <string name="info_logged_out_success_desc">Your account is safely disconnected.</string>
+    <string name="info_data_secure_title">Data Secure</string>
+    <string name="info_data_secure_desc">All mission logs are stored safely.</string>
+    <string name="info_see_you_soon_title">See You Soon</string>
+    <string name="info_see_you_soon_desc">Ready when you are for the next job.</string>
+    <string name="action_log_in_again">Log In Again</string>
+    <string name="action_exit_app">Exit App</string>
+
+    <string name="btn_pre_flight_check">Accept &amp; Submit Pre-Flight Check</string>
+
+    <string name="placeholder_age">29 Years Old</string>
+    <string name="placeholder_exp">5 Years</string>
+    <string name="placeholder_acres">142.5 Acres</string>
+    <string name="placeholder_set_status">(Set status)</string>
+    <string name="label_rice_spraying_emoji">🌾 Rice Spraying</string>
+    <string name="label_corn_spraying_emoji">🌽 Corn Spraying</string>
+
+    <!--Orders Fragment -->
+    <string name="title_my_bookings">My Missions</string>
+    <string name="subtitle_my_bookings">View and manage all your assigned missions</string>
+    <string name="action_search_orders">Search</string>
+    <string name="action_filter_orders">Filter</string>
+    <string name="title_mission_details">Mission Details</string>
+    <string name="subtitle_mission_details">Complete mission briefing &amp; status</string>
+    <string name="action_help">Help</string>
+    <string name="label_mission_id_header">Mission ID</string>
+    <string name="status_active_desc">Mission is currently active</string>
+    <string name="header_daily_workspace">Daily Operations Workspace</string>
+    <string name="desc_daily_workspace">Manage your timeline, field proofs, and inputs.</string>
+    <string name="header_past_logs">Past Daily Logs</string>
+    <string name="label_date_col">Date</string>
+    <string name="label_crop_col">Crop</string>
+    <string name="label_acre_col">Acre</string>
+    <string name="label_log_col">Log</string>
+    <string name="timeline_booking_confirmed">Booking Confirmed</string>
+    <string name="timeline_pilot_assigned">Pilot Assigned</string>
+    <string name="label_total_amount_payout">Total Amount</string>
+    <string name="label_outstanding_payout">Outstanding</string>
+
+    <string name="live_status_placeholder" formatted="false">LIVE: 85% Complete</string>
+    <string name="live_wind_placeholder">Wind: 10 km/h</string>
+    <string name="live_rain_placeholder">Rain: 0%</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_ongoing">Ongoing</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_cancelled">Cancelled</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_all">All</string>
+    <string name="order_title_spraying">Pesticide Spraying</string>
+    <string name="order_status_confirmed">Confirmed</string>
+    <string name="btn_view_live_map">View Live Map</string>
+    <string name="order_date_placeholder">July 26, 2026</string>
+
+    <string name="placeholder_order_crop">Rice Spraying</string>
+    <string name="placeholder_order_date">28/03/2026</string>
+    <string name="status_pending_dot">● Pending</string>
+    <string name="action_go_to_live_mission">Go to live mission</string>
+    <string name="action_contact_client">Contact Client</string>
+    <string name="action_resend_verification">Resend Verification</string>
+
+    <!--Dashboard Fragment-->
+    <string name="title_dashboard">DASHBOARD</string>
+
+    <string name="title_payment_details">Payment Details</string>
+    <string name="label_payments_settled">Payments\nSettled</string>
+    <string name="label_matches_earnings">Matches Total Earnings</string>
+    <string name="label_pending_verification">Pending in\nVerification</string>
+    <string name="label_includes_current">Includes current mission\nDRN-115</string>
+    <string name="label_cancelled_lost">Cancelled\n(Total Lost)</string>
+    <string name="label_past_jobs">3 past jobs</string>
+
+    <string name="title_crop_breakdown">Crop Breakdown &amp; Work Days</string>
+    <string name="label_crop_work_completed">Crop Work Completed</string>
+    <string name="label_corn">Corn</string>
+    <string name="label_rice">Rice</string>
+    <string name="label_sugarcane">Sugarcane</string>
+    <string name="label_currently_working">Currently Working</string>
+    <string name="label_work_days_tracker">Work Days Tracker</string>
+    <string name="label_working_days_ratio">18 Working Days / 30 Days</string>
+
+    <string name="title_client_metrics">Client &amp; Service Metrics</string>
+    <string name="label_farmers_served">Farmers Served</string>
+    <string name="label_farmers">Farmers</string>
+    <string name="label_total_missions_completed">Total Missions\nCompleted</string>
+    <string name="label_missions_bracket">(42 Missions)</string>
+    <string name="label_pilot_rating_stars">Pilot Rating</string>
+    <string name="label_stars_out_of_5">Stars / 5</string>
+    <string name="label_top_rated">★ Top Rated</string>
+
+    <string name="title_active_mission_link">Active Mission Quick Link</string>
+    <string name="label_manage_active_mission">Manage active mission</string>
+    <string name="label_monthly_targets">Monthly Targets:</string>
+
+    <string name="label_cotton">Cotton</string>
+    <string name="label_wheat">Wheat</string>
+    <string name="label_cashew">Cashew</string>
+    <string name="status_active_corn">🌽 Corn Spraying (Active)</string>
+    <string name="status_queued_rice">🌾 Rice Mapping (Queued)</string>
+    <string name="format_working_days_ratio">%1$d Working Days / %2$d Days</string>
+
+    <!-- Pilot Mission Briefing Strings -->
+    <string name="title_mission_briefing">Mission Briefing</string>
+    <string name="header_todays_workspace">Today\'s Workspace</string>
+    <string name="desc_workspace_active">You have an active mission log for today. Tap below to manage your timeline, field proofs, and chemical inputs.</string>
+    <string name="desc_workspace_inactive">No active log for today. You are off-duty for this specific mission.</string>
+    <string name="action_open_workspace">Open Daily Workspace</string>
+
+    <!-- Dynamic Primary Action Button States -->
+    <string name="btn_accept_on_date">Accept on %1$s</string>
+    <string name="btn_accept_unavailable">No work to accept today</string>
+    <string name="action_start_mission">Start Mission</string>
+    <string name="error_acres_exceeds">You can record at most %1$s acres: that is what is left on this booking.</string>
+    <string name="error_field_photo_required">Capture the field photo before submitting the log.</string>
+    <string name="error_cash_negative">Cash collected cannot be negative.</string>
+    <string name="action_resume_mission">Resume Mission</string>
+    <string name="action_submit_for_verification">Submit for Verification</string>
+    <string name="status_completed_read_only">Mission Completed (Read-Only)</string>
+
+    <!-- Shared Order/Mission Detail Labels -->
+    <string name="desc_back_button">Navigate Back</string>
+    <string name="header_order_details">Order Details</string>
+    <string name="label_crop">Crop</string>
+    <string name="label_total_area">Total Area</string>
+    <string name="label_completed_area">Completed Area</string>
+    <string name="label_service_location">Service Location</string>
+    <string name="header_payment_breakdown">Payment Breakdown</string>
+    <string name="label_total_amount">Total Amount</string>
+    <string name="label_outstanding_balance">Outstanding Balance</string>
+
+    <!-- Active Workspace Strings -->
+    <string name="title_active_workspace">Active Workspace</string>
+
+    <!-- Timeline Actions -->
+    <string name="header_mission_action">Mission Action</string>
+    <string name="action_confirm_arrival">Confirm Arrival</string>
+    <string name="action_start_flight">Start Flight</string>
+    <string name="action_end_flight">End Flight</string>
+    <string name="action_submit_log">Submit Daily Log</string>
+
+    <!-- Field Proofs -->
+    <string name="header_field_proofs">Field Proofs</string>
+    <string name="btn_fetch_location">Fetch GPS Location</string>
+    <string name="btn_capture_image">Capture Field Image</string>
+    <string name="msg_location_fetched">Location Acquired: %1$s</string>
+    <string name="msg_image_captured">Image Captured</string>
+
+    <!-- Chemical Inputs -->
+    <string name="header_chemical_inputs">Chemical Inputs</string>
+    <string name="hint_fertilizer_name">Chemical Name (e.g., Urea)</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="hint_unit">Unit (L/Kg)</string>
+    <string name="btn_add_chemical">+ Add Chemical</string>
+    <string name="msg_fill_chemical_details">Please fill all chemical details</string>
+
+    <!-- Payment Collection -->
+    <string name="header_payment_collection">Payment Collection</string>
+    <string name="hint_cash_collected">Cash Collected Today (₹)</string>
+    <string name="desc_online_payment_auto">Online payments are tracked automatically.</string>
+
+    <!-- String Formatters -->
+    <string name="format_fertilizer_qty">%1$s %2$s (%3$s)</string>
+
+    <!-- String Formatters for Order Details -->
+    <string name="label_booking_id">Mission ID: #%1$s</string>
+    <string name="format_display_acres">%1$s Acres</string>
+    <string name="format_currency">₹%1$s</string>
+
+    <!-- Past Daily Logs Table -->
+    <string name="header_daily_log">Daily Log</string>
+    <string name="header_table_date">Date</string>
+    <string name="header_table_crop">Crop</string>
+    <string name="header_table_acre">Acre</string>
+    <string name="header_table_log">Log</string>
+    <string name="action_details_button">Details ></string>
+    <string name="msg_no_logs_recorded">No logs recorded yet.</string>
+
+    <string name="header_mission_summary">Mission Summary</string>
+    <string name="header_mission_timeline">Mission Timeline</string>
+    <string name="action_view_map_location">View Map\nLocation</string>
+    <string name="action_image_file_posted">Image File Posted\nTap to view</string>
+    <string name="header_work_summary">Work Summary</string>
+    <string name="header_fertilizer_tabular_log">Fertilizer Used - Tabular Log</string>
+    <string name="table_header_fertilizer">Fertilizer</string>
+    <string name="table_header_qty">Qty</string>
+    <string name="table_header_package">Package</string>
+    <string name="table_header_unit">Unit</string>
+    <string name="header_payment_summary_label">Payment Summary</string>
+    <string name="table_header_amount">Amount</string>
+    <string name="label_cash_collected_received">Cash Collected</string>
+    <string name="status_verified_logged">Status: Verified &amp; Logged</string>
+
+    <string name="title_daily_log_with_date">Daily Log - %1$s</string>
+    <string name="label_mission_id_bullet">\u2022 Mission ID: #%1$s</string>
+    <string name="format_acres_covered">%1$s Acres covered</string>
+    <string name="msg_no_chemicals_day">No chemicals used on this day.</string>
+
+    <string name="event_pilot_arrival">Pilot confirmed arrival.</string>
+    <string name="event_flight_started">Flight started. Weather optimal.</string>
+    <string name="event_flight_completed">Flight completed. Field proofs uploaded.</string>
+    <string name="status_cancelled_read_only">Mission Cancelled (Read-Only)</string>
+
+    <!-- Payment Flow Strings -->
+    <string name="title_settled_payments">Completed Payments</string>
+    <string name="title_pending_payments">Pending Payments</string>
+    <string name="title_cancelled_payments">Cancelled Orders</string>
+    <string name="hint_search_order">Search Order ID</string>
+    <string name="msg_no_orders_found">No orders found.</string>
+    <string name="action_view_ledger">View Ledger</string>
+    <string name="title_payment_summary">Payment Status: %1$s</string>
+    <string name="label_status">Status: %1$s</string>
+    <string name="label_status_formatted">Status: %1$s</string>
+    <string name="format_amount_receiver">%1$s (%2$s)</string>
+
+    <string name="header_total_amount_summary">TOTAL AMOUNT SUMMARY</string>
+    <string name="label_total_order_amount">Total Order Amount:</string>
+    <string name="label_amount_received">Amount Received:</string>
+    <string name="label_overall_status">Overall Status:</string>
+    <string name="header_daily_payment_log">DAILY PAYMENT LOG</string>
+    <string name="table_header_date">Date</string>
+    <string name="table_header_method">Method</string>
+    <string name="table_header_received_by">Received By</string>
+    <string name="table_header_notes">Notes</string>
+    <string name="header_totals_by_method">TOTALS BY METHOD</string>
+    <string name="label_total_cash">Total Cash</string>
+    <string name="label_total_online">Total Online</string>
+
+    <string name="btn_decline">Decline</string>
+    <string name="status_accepted">✅ Accepted</string>
+    <string name="status_declined">❌ Declined</string>
+
+    <string name="title_decline_reason">Decline Request</string>
+    <string name="hint_decline_reason">Please enter your reason...</string>
+    <string name="btn_submit">Submit</string>
+
+    <string name="title_farmer_contact">Farmer Contact</string>
+    <string name="label_farmer_name">Name:</string>
+    <string name="btn_call_farmer">Call Farmer</string>
+
+    <string name="format_declined_reason">❌ Declined: %1$s</string>
+
+    <string name="tab_new_requests">New Requests</string>
+    <string name="tab_accepted">Accepted</string>
+    <string name="tab_declined">Declined</string>
+
+    <string name="btn_state_accepted">Mission Accepted ✓</string>
+    <string name="btn_state_declined">Mission Declined ❌</string>
+
+    <string name="title_today">Today</string>
+    <string name="title_this_month">This Month</string>
+    <string name="label_requests_completed">Requests Completed</string>
+    <string name="label_acreage_sprayed">Acres Sprayed</string>
+
+    <string name="new_placeholder_date">December 12, 2026</string>
+    <string name="placeholder_month">DECEMBER</string>
+    <string name="placeholder_count">0</string>
+    <string name="placeholder_currency">₹ 0</string>
+
+    <string name="title_forgot_password">Forgot Password</string>
+    <string name="title_create_new_password">Create New Password</string>
+    <string name="hint_registered_mobile">Registered Mobile Number</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="btn_send_otp">Send OTP</string>
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="action_back_to_login"><u>Back to Login</u></string>
+
+    <string name="msg_sending_otp">Sending OTP...</string>
+    <string name="msg_otp_sent">OTP sent to your mobile!</string>
+    <string name="msg_resetting_password">Resetting Password...</string>
+    <string name="msg_password_reset_success">Password Reset Successfully!</string>
+    <string name="error_invalid_mobile">Please enter a valid 10-digit mobile number</string>
+    <string name="error_passwords_do_not_match">Passwords do not match</string>
+
+    <string name="title_verification">Verification Required</string>
+    <string name="subtitle_verification">Check your SMS for a unique 4-digit code.</string>
+    <string name="btn_verify_continue">Verify &amp; Continue</string>
+
+    <string name="label_crop_and_area">Crop &amp; Area</string>
+    <string name="label_schedule">Schedule</string>
+    <string name="label_location">Location</string>
+    <string name="label_delivery_address">(Delivery Address)</string>
+    <string name="label_total_service_cost">Total Service Cost</string>
+    <string name="label_booking_verification_fee">Booking Verification Fee</string>
+    <string name="label_payable_now_to_confirm">Payable Now to Confirm</string>
+    <string name="label_final_amount_due">Final Amount Due</string>
+    <string name="label_payable_after_spraying">Payable After Spraying</string>
+    <string name="label_confirmed_tick">Confirmed</string>
+
+    <string name="format_crop_area">%1$s | %2$s Acres</string>
+    <string name="format_schedule_time">%1$s | %2$s</string>
+    <string name="format_currency_zero">₹0</string>
+
+    <string name="label_crop_type">Crop Type</string>
+    <string name="label_farm_area">Farm Area</string>
+    <string name="label_service_date">Service Date</string>
+    <string name="label_time_slot">Time Slot</string>
+    <string name="format_acres">%1$s Acres</string>
+
+    <!-- Inventory -->
+    <string name="action_inventory">Stock\nInventory</string>
+
+    <string name="welcome_inventory_title">Welcome, %1$s 👋</string>
+    <string name="subtitle_inventory_desc">Here\'s what\'s happening with your inventory.</string>
+    <string name="inventory_title">INVENTORY</string>
+
+    <string name="title_value_dashboard">Value Dashboard</string>
+    <string name="action_view_details">View Details &gt;</string>
+
+    <string name="label_total_asset_value">Total Asset Value</string>
+    <string name="label_broken_asset_value">Broken Asset Value</string>
+    <string name="label_order_stock_value">Order Stock Value</string>
+    <string name="label_pending_orders">Pending Orders</string>
+
+    <string name="format_calculated_items">Calculated from %1$d Current Items</string>
+    <string name="format_damaged_items">Based on %1$d Markedly Damaged Items</string>
+    <string name="format_pending_orders_items">From %1$d Pending Orders\n(%2$d items)</string>
+    <string name="format_total_order_qty">Total Order Quantity: %1$d</string>
+
+    <string name="title_my_drone_inventory">My Drone Inventory (%1$d Items)</string>
+    <string name="title_quick_actions_inventory">Quick Actions</string>
+
+    <string name="action_total_item">Total\nItem</string>
+    <string name="action_out_of_stock">Total Orders</string>
+    <string name="action_low_stock">Low\nStock</string>
+    <string name="action_propellers">Drone Maintenance</string>
+    <string name="action_in_transit">In\nTransit</string>
+    <string name="action_stock_history">Stock\nHistory</string>
+
+    <string name="title_low_stock_alerts">Low Stock Alerts (%1$d)</string>
+    <string name="action_view_all_blue">View All</string>
+    <string name="label_qty">Qty: %1$d</string>
+    <string name="tag_low_stock">Low Stock</string>
+
+    <string name="title_all_inventory">All Inventory</string>
+    <string name="hint_search_inventory">Search by item name, SKU or category</string>
+    <string name="btn_add_new_accessory">+ Add New Accessory</string>
+    <string name="tag_in_stock">In Stock</string>
+    <string name="format_sku">SKU: %1$s</string>
+
+    <string name="mock_total_asset_value">₹3,45,000</string>
+    <string name="mock_total_asset_subtitle">Calculated from 42 Current Items</string>
+    <string name="mock_broken_asset_value">₹22,500</string>
+    <string name="mock_broken_asset_subtitle">Based on 5 Markedly Damaged Items</string>
+    <string name="mock_order_stock_value">₹1,15,000</string>
+    <string name="mock_order_stock_subtitle">From 3 Pending Orders\n(55 Items)</string>
+    <string name="mock_pending_orders_value">3</string>
+    <string name="mock_pending_orders_subtitle">Total Order Quantity: 55</string>
+
+    <!-- Value Dashboard -->
+    <string name="title_value_dashboard_main">Value Dashboard</string>
+    <string name="subtitle_value_dashboard">Overview of your inventory value</string>
+    <string name="title_overview">Overview</string>
+    <string name="label_all_locations">All Locations</string>
+
+    <string name="format_trend_up">↑ %1$s%% vs last month</string>
+    <string name="format_trend_down">↓ %1$s%% vs last month</string>
+
+    <string name="title_total_asset_trend">Total Asset Value Trend</string>
+    <string name="label_last_6_months">Last 6 Months</string>
+
+    <string name="title_value_by_category">Value by Category</string>
+    <string name="title_value_by_location">Value by Location</string>
+    <string name="action_view_all_categories">View All Categories &gt;</string>
+    <string name="action_view_all_locations">View All Locations &gt;</string>
+    <string name="label_chart_placeholder">[Chart Area - MPAndroidChart]</string>
+
+    <string name="title_top_5_items">Top 5 Items by Value</string>
+
+    <string name="label_pending_orders_value">Pending Orders Value</string>
+    <string name="label_no_trend">No Trend</string>
+    <string name="label_donut_chart_placeholder">[Donut Chart]</string>
+
+    <!-- Total Items -->
+    <string name="title_total_items">Total Items</string>
+    <string name="subtitle_total_items">All items in your inventory</string>
+
+    <string name="label_item_details">Item Details</string>
+    <string name="label_stock_level">Stock Level</string>
+
+    <string name="tab_all_items">All Items (%1$d)</string>
+    <string name="tab_in_stock">In Stock (%1$d)</string>
+    <string name="tab_low_stock">Low Stock (%1$d)</string>
+    <string name="tab_out_of_stock">Out of Stock (%1$d)</string>
+    <string name="format_pagination">Showing 1 to %1$d of %2$d items</string>
+    <string name="label_total_items_card">Total Items</string>
+    <string name="label_in_stock">In Stock</string>
+    <string name="label_low_stock">Low Stock</string>
+    <string name="label_out_of_stock">Out of Stock</string>
+
+
+    <string name="hint_search_items">Search items by name or SKU...</string>
+    <string name="title_filter_sort">Sort Inventory</string>
+    <string name="action_sort_default">Default</string>
+    <string name="action_sort_az">Name (A-Z)</string>
+    <string name="action_sort_qty">Quantity (Low-High)</string>
+
+    <string name="title_stock_orders">Stock Pending Orders</string>
+    <string name="subtitle_stock_orders">All pending stock orders and details</string>
+
+    <string name="label_card_total_orders">Total Orders</string>
+    <string name="label_card_pending_orders">Pending Orders</string>
+    <string name="label_card_est_value">Est. Order Value</string>
+    <string name="label_card_avg_delivery">Avg. Delivery Time</string>
+
+    <string name="unit_items">Items</string>
+    <string name="unit_total_value">Total Value</string>
+    <string name="unit_days">Days</string>
+
+    <string name="tab_all_orders">All Orders (%1$d)</string>
+    <string name="tab_in_transit">In Transit (%1$d)</string>
+    <string name="tab_out_for_delivery">Out for Delivery (%1$d)</string>
+    <string name="tab_upcoming_count">Upcoming (%1$d)</string>
+    <string name="tab_upcoming_total_order">Upcoming (%1$d)</string>
+
+    <string name="hint_search_orders">Search by order no, item name, SKU, vendor...</string>
+
+    <string name="label_vendor">Vendor:</string>
+    <string name="label_ordered_on">Ordered On</string>
+    <string name="label_est_delivery">Est. Delivery</string>
+    <string name="label_qty_items">Qty / Items</string>
+    <string name="label_order_value">Order Value</string>
+
+    <string name="step_order_placed">Order Placed</string>
+    <string name="step_shipped">Shipped</string>
+    <string name="step_delivered">Delivered</string>
+    <string name="title_filter">Filter</string>
+
+    <!-- Drone Maintenance -->
+    <string name="title_drone_maintenance">Drone Maintenance</string>
+    <string name="subtitle_drone_maintenance">Monitor and manage your drone health and maintenance</string>
+    <string name="btn_history">History</string>
+    <string name="btn_view_details">View Details</string>
+
+    <string name="label_drone_id">Drone ID</string>
+    <string name="label_total_flight_time">Total Flight Time</string>
+    <string name="label_total_flights">Total Flights</string>
+    <string name="label_health_score_donut">Health Score</string>
+
+    <string name="metric_overall_health">Overall Health</string>
+    <string name="metric_next_maintenance">Next Maintenance</string>
+    <string name="metric_flight_time_left">Flight Time Left</string>
+    <string name="metric_alerts">Alerts</string>
+    <string name="metric_sub_until_service">Until Next Service</string>
+    <string name="metric_sub_needs_attention">Needs Attention</string>
+
+    <string name="card_title_maintenance_health">Maintenance Health</string>
+    <string name="card_title_next_maintenance">Next Maintenance</string>
+    <string name="card_title_maintenance_schedule">Maintenance Schedule</string>
+    <string name="status_good_condition">Good Condition</string>
+    <string name="action_view_health_details">View Health Details ></string>
+    <string name="action_view_full_schedule">View Full Schedule ></string>
+    <string name="label_scheduled_maintenance">Scheduled Maintenance</string>
+
+    <string name="label_due_date">Due Date</string>
+
+    <string name="tab_overview">Overview</string>
+    <string name="tab_maintenance_schedule">Maintenance Schedule</string>
+    <string name="tab_parts_components">Parts &amp; Components</string>
+    <string name="tab_alerts">Alerts</string>
+    <string name="tab_maintenance_history">Maintenance History</string>
+
+    <string name="chip_all">All</string>
+    <string name="chip_upcoming">Upcoming</string>
+    <string name="chip_overdue">Overdue</string>
+    <string name="chip_completed">Completed</string>
+    <string name="label_filter">Filter</string>
+
+    <string name="desc_add_task">Add a new drone maintenance task</string>
+    <string name="metric_low_stock">Low Stock Alerts</string>
+
+    <string name="nav_maintenance_task_form_line1">Maintenance</string>
+    <string name="nav_maintenance_task_form_line2">Task Form</string>
+
+    <string name="title_task_form">Maintenance Task Form</string>
+    <string name="subtitle_task_form">Update and record drone maintenance status</string>
+    <string name="btn_save_draft">Save Draft</string>
+    <string name="btn_submit_report">Submit Report</string>
+    <string name="label_last_maintenance">Last Maintenance</string>
+
+    <string name="header_task_info">Maintenance Task Information</string>
+    <string name="label_maint_type">Maintenance Type *</string>
+    <string name="label_task_name">Task Name *</string>
+    <string name="label_scheduled_date">Scheduled Date *</string>
+    <string name="label_actual_date">Actual Date *</string>
+    <string name="label_engineer">Engineer *</string>
+
+    <string name="header_checklist">Maintenance Checklist</string>
+    <string name="col_component">Component / Check Point</string>
+    <string name="col_expected">Expected Status</string>
+    <string name="col_actual">Actual Status</string>
+    <string name="col_remarks">Remarks / Findings</string>
+
+    <string name="header_overall_status">Overall Maintenance Status *</string>
+    <string name="status_good">Good</string>
+    <string name="status_good_sub">All systems normal</string>
+    <string name="status_minor">Minor Issues</string>
+    <string name="status_minor_sub">Some issues found</string>
+    <string name="status_major">Major Issues</string>
+    <string name="status_major_sub">Needs repair</string>
+    <string name="status_critical">Critical</string>
+    <string name="status_critical_sub">Not safe to fly</string>
+
+    <string name="header_engineer_notes">Engineer Notes</string>
+    <string name="header_attachments">Attachments / Photos</string>
+    <string name="label_add_photos">Add Photos\nor drag &amp; drop</string>
+    <string name="sub_max_size">Max 10 MB each</string>
+
+    <string name="header_next_maintenance">Next Maintenance</string>
+    <string name="label_recommended_date">Recommended Date</string>
+    <string name="label_est_hours">Estimated Hours</string>
+    <string name="label_policy_note">Note</string>
+
+    <!-- Item Details Screen -->
+    <string name="welcome_user_hand">👋 Welcome, %1$s</string>
+    <string name="subtitle_inventory_status">Here\'s what\'s happening with your inventory.</string>
+
+    <string name="label_sku">SKU</string>
+    <string name="label_storage_location">Storage Location</string>
+    <string name="label_in_drone">In Drone</string>
+
+    <string name="header_stock_management">Stock Management</string>
+    <string name="btn_add_stock">Add Stock</string>
+    <string name="btn_remove_stock">Remove Stock</string>
+
+    <string name="header_reorder">Reorder</string>
+    <string name="sub_reorder">Manage reorders</string>
+    <string name="header_use_log">Stock Use Log</string>
+    <string name="sub_use_log">View usage history</string>
+
+    <string name="header_alert_settings">Alert Settings</string>
+    <string name="sub_alert_settings">Low Stock Alert Threshold</string>
+
+    <string name="header_quick_overview">Quick Overview</string>
+    <string name="overview_total_items">Total Items</string>
+    <string name="overview_in_stock">In Stock</string>
+    <string name="overview_in_drone">In Drone</string>
+    <string name="overview_low_stock">Low Stock</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Add stock -->
+    <string name="title_add_stock">Add Stock</string>
+    <string name="subtitle_add_stock">Add new stock to your inventory.</string>
+    <string name="label_current_stock_title">Current Stock</string>
+    <string name="label_units_format">%1$s Units</string>
+    <string name="label_last_updated">Last Updated</string>
+
+    <string name="header_add_stock_details">Add Stock Details</string>
+    <string name="label_qty_to_add">Quantity to Add</string>
+    <string name="label_new_stock_preview">New Stock After Adding</string>
+
+    <string name="label_source">Source</string>
+    <string name="label_reference_no">Reference (PO / GRN / Invoice No.)</string>
+    <string name="label_received_date">Received Date</string>
+    <string name="label_notes_optional">Notes (Optional)</string>
+    <string name="label_attachments_optional">Attachments (Optional)</string>
+    <string name="upload_files_text">Upload Files\nJPG, PNG, PDF up to 5MB</string>
+
+    <string name="btn_add_stock_action">Add Stock</string>
+
+    <string name="success_stock_added">Stock Added Successfully!</string>
+    <string name="success_stock_desc">The new stock has been added to your inventory.</string>
+
+    <string name="header_stock_summary">Stock Addition Summary</string>
+    <string name="summary_qty_added">Quantity Added</string>
+    <string name="summary_prev_stock">Previous Stock</string>
+    <string name="summary_new_stock">New Current Stock</string>
+
+    <string name="header_whats_next">What\'s Next?</string>
+    <string name="action_view_stock_details">View Stock Details</string>
+    <string name="action_view_stock_details_sub">See updated stock information and history</string>
+    <string name="action_add_another">Add Another Stock</string>
+    <string name="action_add_another_sub">Add more items to inventory</string>
+    <string name="action_go_inventory">Go to Inventory</string>
+    <string name="action_go_inventory_sub">Back to inventory dashboard</string>
+    <string name="info_notification">You will receive a notification for any stock changes.</string>
+    <string name="btn_back_to_inventory">Back to Inventory</string>
+
+    <string name="title_remove_stock">Remove Stock Due to Damage</string>
+    <string name="subtitle_remove_stock">Report and remove damaged or broken stock from inventory.</string>
+
+    <string name="header_stock_removal_details">Stock Removal Details</string>
+    <string name="label_associated_order">Associated Order</string>
+    <string name="label_stock_adjustment">Stock Adjustment</string>
+    <string name="label_current_stock_info">Current Stock</string>
+    <string name="label_reason_for_usage">Reason for Usage</string>
+
+    <string name="btn_remove_stock_action">Remove Stock</string>
+
+    <!-- Reorder Stock Screen -->
+    <string name="title_reorder_stock">Reorder Stock</string>
+    <string name="subtitle_reorder_stock">Create a new purchase order to restock inventory.</string>
+
+    <string name="header_reorder_details">Reorder Details</string>
+    <string name="label_current_stock_reorder">Current Stock</string>
+    <string name="badge_low_stock">Low Stock</string>
+    <string name="badge_in_stock">In Stock</string>
+
+    <string name="label_new_order_qty">New Order Quantity</string>
+    <string name="hint_reorder_qty">Enter the quantity you want to reorder.</string>
+
+    <string name="label_est_unit_cost">Estimated Unit Cost</string>
+    <string name="label_total_reorder_cost">Total Reorder Cost</string>
+
+    <string name="label_preferred_vendor">Preferred Vendor</string>
+    <string name="label_delivery_location">Delivery Location</string>
+    <string name="label_expected_delivery">Expected Delivery Date</string>
+
+    <string name="btn_place_order">Place Order</string>
+
+    <string name="success_order_placed">Order Placed Successfully!</string>
+    <string name="success_order_desc">Your reorder has been placed and is being processed.</string>
+
+    <string name="label_order_number">Order Number</string>
+    <string name="status_pending">Pending</string>
+    <string name="label_order_date">Order Date</string>
+
+    <string name="header_ordered_item">Ordered Item</string>
+    <string name="label_qty_ordered">Qty Ordered</string>
+    <string name="label_unit_cost">Unit Cost</string>
+
+    <string name="header_order_summary">Order Summary</string>
+    <string name="format_subtotal_calc">Subtotal (%1$d × %2$s)</string>
+    <string name="label_shipping">Shipping</string>
+    <string name="label_tax">Tax (0%)</string>
+    <string name="value_free">$0.00</string>
+
+    <string name="label_payment_method">Payment Method</string>
+    <string name="value_company_account">Company Account</string>
+    <string name="label_notes">Notes</string>
+
+    <string name="info_order_notification">You will receive a notification once your order is shipped.</string>
+
+    <string name="btn_view_order">View Order</string>
+    <string name="btn_back_to_dashboard">Back to Dashboard</string>
+
+    <!--Stock Usage History -->
+    <string name="title_stock_history">Stock History</string>
+    <string name="subtitle_stock_history">Detailed history of all stock transactions and adjustments.</string>
+
+    <string name="filter_date_range">Apr 15 - May 15, 2025</string>
+    <string name="filter_all_transactions">All Transactions</string>
+    <string name="action_filter">Filter</string>
+
+    <string name="label_total_records">Total Records: %1$d</string>
+    <string name="label_reason_format">Reason: %1$s</string>
+    <string name="label_user_format">By: %1$s</string>
+
+    <string name="format_negative_unit">%1$d Unit(s)</string>
+    <string name="format_positive_unit">+%1$d Unit(s)</string>
+
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
+    <string name="label_pagination">Page 1 of 2</string>
+
+    <!-- add new accessory -->
+    <string name="title_add_new_accessory">Add New Accessory</string>
+
+    <string name="header_acc_info">Accessory Information</string>
+    <string name="upload_image_hint">Upload Image\nJPG, PNG (Max 2MB)</string>
+    <string name="label_item_name">Item Name *</string>
+    <string name="hint_item_name">Enter item name</string>
+    <string name="label_sku_part">SKU / Part Number *</string>
+    <string name="hint_sku_part">Enter SKU or part number</string>
+    <string name="label_category">Category *</string>
+    <string name="hint_category">Select category</string>
+    <string name="label_brand">Brand</string>
+    <string name="hint_brand">Enter brand name</string>
+    <string name="label_unit">Unit *</string>
+    <string name="hint_unit_accessory">Select unit</string>
+    <string name="label_hsn_sac">HSN / SAC Code</string>
+    <string name="hint_hsn_sac">Enter HSN or SAC code (optional)</string>
+
+    <string name="header_inv_pricing">Inventory &amp; Pricing</string>
+    <string name="label_purchase_price">Purchase Price (₹) *</string>
+    <string name="hint_purchase_price">Enter purchase price</string>
+    <string name="label_sales_price">Sales Price (₹) *</string>
+    <string name="hint_sales_price">Enter sales price</string>
+    <string name="label_mrp">MRP (₹)</string>
+    <string name="hint_mrp">Enter MRP (optional)</string>
+    <string name="label_tax_rate">Tax Rate (%) *</string>
+    <string name="hint_tax_rate">Select tax rate</string>
+    <string name="label_opening_stock">Opening Stock *</string>
+    <string name="hint_opening_stock">Enter opening stock</string>
+    <string name="label_reorder_level">Reorder Level</string>
+    <string name="hint_reorder_level">Enter reorder level</string>
+
+    <string name="header_add_details">Additional Details</string>
+    <string name="label_description_opt">Description (Optional)</string>
+    <string name="hint_description">Enter item description, features, or notes...</string>
+    <string name="label_status_req">Status *</string>
+    <string name="status_in_stock">In Stock</string>
+    <string name="status_out_of_stock">Out of Stock</string>
+
+    <string name="btn_save_accessory">Save Accessory</string>
+    <string name="btn_cancel_accessory">Cancel</string>
+
+    <string name="dialog_title_accessory_saved">Accessory Saved Successfully!</string>
+    <string name="dialog_desc_accessory_saved">%1$s has been added to your inventory.</string>
+    <string name="btn_view_accessory">View Accessory</string>
+    <string name="btn_add_another_accessory">Add Another Accessory</string>
+
+    <!-- Accessory Details Screen -->
+    <string name="title_accessory_details">Accessory Details</string>
+    <string name="header_pricing_info">Pricing Information</string>
+    <string name="header_item_info">Item Information</string>
+    <string name="label_created_on">Created On</string>
+    <string name="header_description">Description</string>
+    <string name="header_additional_details">Additional Details</string>
+    <string name="label_weight">Weight</string>
+    <string name="label_dimensions">Dimensions</string>
+    <string name="label_warranty">Warranty</string>
+    <string name="label_current_stock">Current Stock</string>
+    <string name="label_reserved_stock">Reserved Stock</string>
+    <string name="label_available_stock">Available Stock</string>
+    <string name="label_stock_quantity">Stock Quantity</string>
+    <string name="btn_edit_accessory">Edit Accessory</string>
+    <string name="btn_delete_accessory">Delete Accessory</string>
+    <string name="symbol_rupee">₹</string>
+
+    <!-- Next Maintenance -->
+    <string name="title_next_maintenance">Next Maintenance</string>
+    <string name="subtitle_next_maintenance">Plan and track upcoming maintenance</string>
+    <string name="desc_next_maintenance">Stay ahead of maintenance to ensure optimal performance and safety.</string>
+
+    <string name="why_important_title">Why it\'s important?</string>
+    <string name="why_important_desc">Regular maintenance keeps your drone safe, reliable, and performing at its best.</string>
+    <string name="btn_view_full_schedule">View Full Schedule</string>
+
+    <string name="title_upcoming_overview">Upcoming Maintenance Overview</string>
+    <string name="badge_notification_count">3</string>
+    <string name="placeholder_maintenance_date">20 May 2025</string>
+    <string name="placeholder_maintenance_days">In 12 Days</string>
+
+    <!-- Parts & components -->
+    <string name="title_parts_components">Parts &amp; Components</string>
+    <string name="subtitle_parts_components">Manage and monitor drone parts and components</string>
+
+    <string name="metric_total_parts">Total Parts</string>
+    <string name="metric_sub_all_components">All Components</string>
+    <string name="metric_good_condition">Good Condition</string>
+    <string name="metric_inactive_expired">Inactive /\nExpired</string>
+
+    <string name="hint_search_parts">Search parts or components...</string>
+    <string name="filter_all_categories">All Categories</string>
+
+    <string name="col_part_component">Part / Component</string>
+    <string name="col_category">Category</string>
+    <string name="col_condition">Condition</string>
+    <string name="col_usage">Usage</string>
+    <string name="col_status">Status</string>
+
+    <string name="format_pn">P/N: %1$s</string>
+    <string name="format_showing_parts">Showing %1$d to %2$d of %3$d parts</string>
+    <string name="metric_needs_attention">Needs Attention</string>
+
+    <!-- Maintenance History -->
+    <string name="title_maintenance_history_tab">Maintenance History</string>
+    <string name="subtitle_maintenance_history">View all past maintenance activities and services performed on your drone.</string>
+
+    <string name="filter_all_records">All Records</string>
+    <string name="filter_all_types">All Types</string>
+    <string name="filter_date_range_history">01 Jan 2025 - 20 May 2025</string>
+    <string name="action_export">Export</string>
+
+    <string name="col_date_time">Date &amp; Time</string>
+    <string name="col_maintenance_task">Maintenance Task</string>
+    <string name="col_performed_by">Performed By</string>
+    <string name="col_flight_hours">Flight Hours</string>
+    <string name="col_details">Details</string>
+
+    <string name="format_showing_records">Showing %1$d to %2$d of %3$d records</string>
+
+    <!-- Alerts -->
+    <string name="title_alerts_tab">Alerts (%1$d)</string>
+    <string name="subtitle_alerts">Important issues that need your attention.</string>
+    <string name="filter_all_alerts">All Alerts</string>
+
+    <string name="header_resolved_alerts">Resolved Alerts</string>
+    <string name="info_alerts_footer">Addressing alerts promptly helps maintain optimal performance and safety.</string>
+
+    <string name="priority_high">High Priority</string>
+    <string name="priority_medium">Medium Priority</string>
+    <string name="priority_resolved">Resolved</string>
+
+    <string name="col_detected_on">Detected On</string>
+    <string name="col_resolved_on">Resolved On</string>
+    <string name="col_resolved_by">Resolved By</string>
+
+    <!-- Track Shipment -->
+    <string name="title_shipment_details">Shipment Details</string>
+    <string name="step_in_transit">In Transit</string>
+    <string name="step_delivered_expected">(Expected)</string>
+
+    <string name="label_tracking_id">Tracking ID (AWB)</string>
+    <string name="label_courier_partner">Courier Partner</string>
+    <string name="label_from">From</string>
+    <string name="label_to">To</string>
+    <string name="label_total_items_inline">Total Items</string>
+    <string name="label_order_value_inline">Order Value</string>
+    <string name="btn_track_shipment">Track Shipment</string>
+
+    <!-- Signup Activity -->
+    <string name="title_create_account">Create Your Pilot Account</string>
+    <string name="title_my_documents">My Documents</string>
+    <string name="title_bank_verification">Bank Verification</string>
+    <string name="title_emergency_contact">Emergency Contact</string>
+    <string name="title_verification_submitted">Verification Submitted</string>
+
+    <string name="step_account_created">Account Created</string>
+    <string name="step_documents_upload">Documents Upload</string>
+    <string name="step_bank_verification">Bank Verification</string>
+    <string name="step_emergency_contact">Emergency Contact</string>
+    <string name="step_approval">Approval</string>
+
+    <string name="btn_save_and_continue">Save &amp; Continue →</string>
+    <string name="btn_back_arrow">← Back</string>
+    <string name="msg_secure_encrypted_footer">Your information is secure and encrypted.\nWe never share your data with anyone.</string>
+
+    <string name="subtitle_join_darhub">Join DarHub and start earning by\ncompleting spray missions.</string>
+    <string name="header_personal_info">Personal Information</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Enter your full name</string>
+    <string name="label_pilot_id_opt">Pilot ID (Optional)</string>
+    <string name="hint_pilot_id">Enter your pilot ID</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="hint_dob">DD / MM / YYYY</string>
+    <string name="hint_experience">Select experience</string>
+
+    <string name="header_security_info">Security Information</string>
+    <string name="label_create_password">Create Password</string>
+    <string name="hint_create_password">Enter password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="msg_password_must_contain">Password must contain:</string>
+    <string name="req_8_chars">At least 8 characters</string>
+    <string name="req_1_upper">One uppercase letter</string>
+    <string name="req_1_number">One number</string>
+    <string name="req_1_special">One special character</string>
+
+    <string name="msg_agree_terms">I agree to the Terms &amp; Conditions and Privacy Policy</string>
+    <string name="btn_create_account_primary">Create Account</string>
+    <string name="label_or_sign_up_with">or sign up with</string>
+
+    <string name="social_google">Google</string>
+    <string name="social_apple">Apple</string>
+    <string name="social_facebook">Facebook</string>
+
+    <string name="msg_upload_docs_desc">These documents are required to verify your pilot account and start receiving missions.</string>
+    <string name="header_personal_docs">Personal Documents</string>
+    <string name="label_aadhaar">Aadhaar Card *</string>
+    <string name="desc_aadhaar">Upload clear front and back side</string>
+    <string name="label_front_side">Front Side</string>
+    <string name="label_back_side">Bank Side</string>
+    <string name="label_pan_card">PAN Card *</string>
+    <string name="desc_pan_card">Upload your PAN card</string>
+
+    <string name="header_pilot_cert">Pilot Certification</string>
+    <string name="label_dgca_cert">DGCA Remote Pilot Certificate *</string>
+    <string name="desc_dgca_cert">Upload your DGCA certificate</string>
+    <string name="label_drone_license">Drone Pilot License *</string>
+    <string name="desc_drone_license">Upload your drone pilot license</string>
+
+    <string name="header_insurance_medical">Insurance &amp; Medical</string>
+    <string name="label_third_party_ins">Third Party Insurance</string>
+    <string name="desc_third_party_ins">Upload valid insurance certificate</string>
+    <string name="label_medical_fitness">Medical Fitness Certificate</string>
+    <string name="desc_medical_fitness">Upload your medical fitness certificate</string>
+
+    <string name="header_other_docs">Other Documents (Optional)</string>
+    <string name="label_any_other_doc">Any Other Document</string>
+    <string name="desc_any_other_doc">Upload if required</string>
+    <string name="header_document_summary">Document Summary</string>
+
+    <string name="status_uploaded">Uploaded</string>
+    <string name="action_upload_certificate">Upload Certificate</string>
+    <string name="action_upload_license">Upload License</string>
+    <string name="action_upload_document">Upload Document</string>
+
+    <string name="info_doc_limits">Note: Ensure all documents are clear and valid. Maximum file size is 10MB per document.\nSupported formats: JPG, PNG, PDF</string>
+
+    <string name="header_secure_encrypted">Secure &amp; Encrypted</string>
+    <string name="desc_secure_encrypted">Your bank details are safe with us and will only be used for processing payments.</string>
+    <string name="header_bank_details">Bank Account Details</string>
+    <string name="label_account_holder">Account Holder Name</string>
+    <string name="label_bank_name">Bank Name</string>
+    <string name="label_account_number">Account Number</string>
+    <string name="label_confirm_account_number">Confirm Account Number</string>
+
+    <string name="label_ifsc">IFSC Code</string>
+    <string name="action_find_ifsc">Find IFSC</string>
+
+    <string name="label_upload_passbook">Upload Passbook / Cancelled Cheque</string>
+    <string name="action_upload_image">Upload Image</string>
+    <string name="desc_upload_formats">JPG, PNG or PDF (Max. 5MB)</string>
+
+    <string name="header_tips">Tips</string>
+    <string name="tip_1">✓ Ensure the name on bank account matches with your registered name.</string>
+    <string name="tip_2">✓ Upload clear image of passbook or cancelled cheque.</string>
+    <string name="tip_3">✓ Supported formats: JPG, PNG, PDF. Max size: 5MB</string>
+
+    <string name="header_upi_opt">UPI Verification (Optional)</string>
+    <string name="desc_upi_opt">Verify your UPI ID to receive payments instantly.</string>
+    <string name="action_add_upi">+ Add UPI ID</string>
+
+    <string name="header_bank_summary">Bank Details Summary</string>
+    <string name="status_looks_good">Looks Good!</string>
+    <string name="desc_looks_good">Your bank details are ready for verification.</string>
+
+    <string name="header_safety_priority">Your Safety is Our Priority</string>
+    <string name="desc_safety_priority">These contacts will be notified in case of any emergency while you are on a mission.</string>
+
+    <string name="header_primary_contact">Primary Emergency Contact</string>
+    <string name="label_relationship">Relationship *</string>
+    <string name="label_alt_phone">Alternate Phone Number</string>
+    <string name="label_full_address">Full Address *</string>
+
+    <string name="header_other_contacts">Other Emergency Contacts (Optional)</string>
+    <string name="action_add_contact">+ Add Another Contact</string>
+
+    <string name="header_important_notes">Important Notes</string>
+    <string name="note_emergency_1">• Ensure your emergency contacts are always up to date.</string>
+    <string name="note_emergency_2">• We may contact these persons if we are unable to reach you during a mission.</string>
+
+    <string name="header_verification_summary">Verification Summary</string>
+    <string name="status_completed_step">Completed</string>
+    <string name="status_current_step">Current Step</string>
+
+    <string name="header_docs_submitted">Documents Submitted Successfully!</string>
+    <string name="desc_docs_submitted">Thank you! Your pilot profile has been submitted for verification.\nWe will review your documents and notify you once approved.</string>
+    <string name="status_all_steps_completed">All Steps Completed</string>
+
+    <string name="header_application_details">Application Details</string>
+    <string name="label_application_id">Application ID</string>
+    <string name="label_submitted_on">Submitted On</string>
+
+    <string name="header_what_happens_next">What Happens Next?</string>
+    <string name="timeline_under_review">Under Review</string>
+    <string name="timeline_under_review_desc">Our team will review your documents and details.</string>
+    <string name="timeline_verif_progress">Verification in Progress</string>
+    <string name="timeline_verif_progress_desc">This usually takes 24 - 48 hours.</string>
+    <string name="timeline_acct_approved">Account Approved</string>
+    <string name="timeline_acct_approved_desc">You will be notified via SMS, Email &amp; App Notification.</string>
+
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_next">Next</string>
+    <string name="status_upcoming_timeline">Upcoming</string>
+
+    <string name="header_almost_ready">You\'re Almost Ready!</string>
+    <string name="desc_almost_ready">Once approved, you can start accepting spray missions and earning with DarHub.</string>
+
+    <string name="header_need_help_label">Need Help?</string>
+    <string name="desc_need_help">Our support team is here to help you.</string>
+    <string name="action_contact_support">Contact Support</string>
+
+    <string name="btn_go_dashboard">Go to Dashboard</string>
+    <string name="btn_back_home">Back to Home</string>
+
+    <string name="header_upload_your_docs">Upload Your Documents</string>
+    <string name="action_upload">Upload</string>
+
+    <string name="label_dgca_cert_req">DGCA Remote Pilot Certificate *</string>
+    <string name="label_third_party_insurance">Third Party Insurance</string>
+    <string name="desc_third_party_insurance">Upload valid insurance certificate</string>
+    <string name="header_other_docs_opt">Other Documents (Optional)</string>
+
+    <string name="status_label_uploaded">Uploaded</string>
+    <string name="status_label_pending">Pending</string>
+    <string name="status_label_rejected">Rejected</string>
+    <string name="status_label_optional">Optional</string>
+
+    <string name="hint_select_bank">Select your bank</string>
+    <string name="summary_empty_value">--</string>
+    <string name="summary_ready_desc">Your bank details are ready for verification.</string>
+
+
+    <!-- ── Account Number Eye Toggle ── -->
+    <string name="cd_toggle_account_number">Toggle account number visibility</string>
+    <string name="cd_toggle_confirm_account_number">Toggle Confirm account number visibility</string>
+
+    <!-- ── UPI Dialog & Validation ── -->
+    <string name="title_add_upi_id">Add UPI ID</string>
+    <string name="label_upi_id">UPI ID</string>
+    <string name="hint_upi_id">e.g. yourname@upi</string>
+    <string name="desc_upi_format">Format: username@bankhandle (e.g. rahul@okaxis, 98765@ybl)</string>
+    <string name="btn_add_upi_action">Add</string>
+    <string name="error_upi_empty">Please enter a UPI ID</string>
+    <string name="error_invalid_upi">Invalid UPI ID. Use format: name@bank (e.g. rahul@upi)</string>
+    <string name="msg_upi_already_added">This UPI ID is already added</string>
+    <string name="msg_upi_added">UPI ID added successfully</string>
+    <string name="msg_upi_removed">UPI ID removed</string>
+    <string name="label_upi_verified_badge">✓ Added</string>
+    <string name="cd_remove_upi">Remove UPI ID</string>
+
+    <!-- ── Toast Messages (previously hardcoded) ── -->
+    <string name="msg_no_document_selected">No document selected</string>
+    <string name="msg_searching_bank_database">Searching Bank Database…</string>
+
+    <!-- ── Dropdown Arrays (previously hardcoded in Fragment) ── -->
+    <string-array name="array_bank_names">
+        <item>State Bank of India</item>
+        <item>HDFC Bank</item>
+        <item>ICICI Bank</item>
+        <item>Axis Bank</item>
+        <item>Kotak Mahindra Bank</item>
+        <item>Bank of Baroda</item>
+        <item>Punjab National Bank</item>
+        <item>Canara Bank</item>
+        <item>Union Bank of India</item>
+        <item>IndusInd Bank</item>
+    </string-array>
+
+    <string-array name="array_account_types">
+        <item>Savings Account</item>
+        <item>Current Account</item>
+    </string-array>
+
+    <string name="header_secondary_contact">Secondary Emergency Contact</string>
+    <string name="title_working_areas">Working Areas</string>
+    <string name="subtitle_working_areas">Manage areas where you are available for work</string>
+    <string name="action_add_area">+ Add Working Area</string>
+    <string name="label_preference_n">Area Preference #%1$d</string>
+    <string name="msg_no_areas">No working areas added yet.</string>
+    <string name="title_add_new_area">Add New Working Area</string>
+    <string name="btn_add">Add</string>
+    <string name="error_fill_all">Please fill all fields</string>
+    <string name="msg_area_added">Working area added successfully!</string>
+    <string name="msg_area_removed">Working area removed.</string>
+    <string name="dialog_confirm_delete">Are you sure you want to remove this area?</string>
+
+    <string name="title_bank_payment">Bank &amp; Payment Details</string>
+    <string name="subtitle_bank_payment">Update your bank account and UPI details</string>
+    <string name="msg_payment_info_secure">Your payment information is secure and used only for mission payouts.</string>
+    <string name="header_bank_accounts">Bank Accounts</string>
+    <string name="action_add_new_bank">Add New Bank</string>
+    <string name="header_payment_methods">Payment Methods</string>
+    <string name="label_upi">UPI ID Management</string>
+    <string name="status_active">Active</string>
+    <string name="label_debit_card">Debit / Credit Cards</string>
+    <string name="label_net_banking">Net Banking Details</string>
+    <string name="header_transaction_history">Transaction History</string>
+    <string name="subtitle_transaction_history">View your previous payout records</string>
+    <string name="msg_payment_help">Need help with payments? Our team is available 24/7 to assist you with any billing or payout queries.</string>
+    <string name="action_default_for_payouts">Default for Payouts</string>
+    <string name="action_set_primary">Set as Primary</string>
+    <string name="label_bank_name_header">Bank Name</string>
+    <string name="label_holder_name">Account Holder</string>
+    <string name="label_ifsc_code">IFSC Code</string>
+    <string name="label_acc_number">Account Number</string>
+    <string name="label_acc_type">Account Type</string>
+    <string name="label_upi_handle">UPI ID</string>
+
+    <string name="title_add_bank_account">Add Bank Account</string>
+    <string name="subtitle_add_bank_account">Securely add your bank details for payouts</string>
+    <string name="header_account_info">Account Information</string>
+    <string name="label_select_bank">Select Bank</string>
+    <string name="hint_account_holder">Enter account holder name</string>
+    <string name="hint_account_number">Enter account number</string>
+    <string name="hint_confirm_account_number">Re-enter account number</string>
+    <string name="hint_ifsc_code">Enter IFSC code (e.g. HDFC0001234)</string>
+    <string name="label_account_type_form">Account Type</string>
+    <string name="type_savings">Savings</string>
+    <string name="type_current">Current</string>
+    <string name="type_salary">Salary</string>
+    <string name="header_branch_info">Branch Information</string>
+    <string name="label_branch_name">Branch Name</string>
+    <string name="hint_branch_name">Enter branch name</string>
+    <string name="label_branch_address">Branch Address</string>
+    <string name="hint_branch_address">Enter branch address</string>
+    <string name="header_upi_info">UPI Information</string>
+    <string name="msg_upi_usage">This UPI ID will be used for instant payouts.</string>
+    <string name="desc_upload_passbook">Please upload a clear photo of your bank passbook or a cancelled cheque for verification.</string>
+    <string name="action_tap_to_upload">Tap to upload</string>
+    <string name="msg_upload_formats">Supported formats: JPG, PNG, PDF (Max 5MB)</string>
+    <string name="header_important_note">Important Note</string>
+    <string name="action_save_bank_account">Save Bank Account</string>
+    <string name="action_tap_to_edit">Tap to edit</string>
+
+    <string name="title_bank_success">Bank Added</string>
+    <string name="msg_bank_added_title">Bank Account Added!</string>
+    <string name="msg_bank_added_desc">Your bank account has been successfully linked and verified for payouts.</string>
+    <string name="badge_primary_account">Primary Account</string>
+    <string name="label_account_type_list">Account Type</string>
+    <string name="label_ifsc_code_list">IFSC Code</string>
+    <string name="label_upi_id_list">UPI ID</string>
+    <string name="label_set_as_primary">Set as Primary</string>
+    <string name="msg_account_secure">Account Secured</string>
+    <string name="msg_security_desc">We use industry-standard encryption to protect your data.</string>
+    <string name="action_go_to_bank_details">Go to Bank Details</string>
+    <string name="action_back_to_profile">Back to Profile</string>
+    <string name="value_yes">Yes</string>
+    <string name="value_no">No</string>
+
+    <string name="title_language_updated">Settings Saved</string>
+    <string name="msg_lang_updated_title">Language Updated!</string>
+    <string name="msg_lang_updated_desc">Your app language preferences have been successfully updated. Interface changes will be applied immediately.</string>
+    <string name="header_selected_language">Selected Language</string>
+    <string name="badge_active">Active</string>
+    <string name="label_changes_reflect">Interface updates are applied to all mission screens.</string>
+    <string name="action_continue_btn">Continue</string>
+
+    <string name="title_contact_support">Contact Support</string>
+    <string name="subtitle_contact_support">Get help from our support team</string>
+    <string name="header_message_away">We are a message away!</string>
+    <string name="desc_message_away">Our team is available to assist you with any issues.</string>
+    <string name="header_how_to_contact">How do you want to contact us?</string>
+    <string name="option_live_chat">Live Chat</string>
+    <string name="desc_live_chat">Chat with our team</string>
+    <string name="status_available">Available</string>
+    <string name="option_email_support">Email Support</string>
+    <string name="desc_email_support">Send us an email</string>
+    <string name="status_response_time">~24h response</string>
+    <string name="option_call_support">Call Support</string>
+    <string name="desc_call_support">Talk to our experts</string>
+    <string name="status_call_hours">9 AM - 6 PM</string>
+    <string name="header_send_message">Send us a message</string>
+    <string name="label_subject">Subject</string>
+    <string name="hint_select_subject">Select subject</string>
+    <string name="label_your_message">Your Message</string>
+    <string name="hint_message_issue">Describe your issue in detail...</string>
+    <string name="label_attach_screenshot">Attach Screenshot (Optional)</string>
+    <string name="action_upload_file">Upload File</string>
+    <string name="desc_upload_limit">Max 5MB (JPG, PNG, PDF)</string>
+    <string name="action_send_message">Send Message</string>
+    <string name="header_support_info">Support Information</string>
+    <string name="label_support_hours">Support Hours</string>
+    <string name="value_support_hours">Mon-Sat, 9 AM - 7 PM</string>
+    <string name="label_response_time">Average Response</string>
+    <string name="value_response_time">Within 4-6 hours</string>
+    <string name="header_satisfaction_priority">Your Satisfaction is Our Priority</string>
+    <string name="desc_satisfaction">We strive to provide the best support experience for our pilots.</string>
+
+    <string name="title_message_sent">Message Sent</string>
+    <string name="msg_sent_headline">Message Sent Successfully!</string>
+    <string name="msg_sent_desc">Thank you for reaching out. Our support team has received your message and will get back to you shortly.</string>
+    <string name="step_received_title">Message Received</string>
+    <string name="step_received_desc">Your ticket has been logged in our system.</string>
+    <string name="step_respond_title">Agent Assigned</string>
+    <string name="step_respond_desc">A support expert will review your query.</string>
+    <string name="step_update_title">Final Resolution</string>
+    <string name="step_update_desc">We will notify you once the issue is resolved.</string>
+    <string name="label_support_ref_id">Support Reference ID</string>
+    <string name="desc_support_ref_id">Please quote this ID for any future correspondence.</string>
+    <string name="dummy_ref_id">#SUP-8821034</string>
+    <string name="msg_id_copied">Reference ID copied to clipboard!</string>
+    <string name="header_immediate_help_chat">Need immediate help?</string>
+    <string name="desc_immediate_help_chat">Start a live chat with our mission experts now.</string>
+    <string name="action_start_live_chat">Start Live Chat</string>
+    <string name="action_go_to_history">Go to Support History</string>
+
+    <string name="title_about_us">About DarHub</string>
+    <string name="subtitle_about_us">Learn more about our mission and policies</string>
+    <string name="header_about_hero">Smart Farming, Better Future</string>
+    <string name="desc_about_hero">DarHub is a leading drone-as-a-service platform connecting professional pilots with farmers to modernize Indian agriculture through technology.</string>
+
+    <string name="header_mission_vision">Mission &amp; Vision</string>
+    <string name="title_mission">Our Mission</string>
+    <string name="desc_mission">To empower Indian farmers with accessible and high-precision drone technology.</string>
+    <string name="title_vision">Our Vision</string>
+    <string name="desc_vision">To be the trusted technology partner for every farm in India.</string>
+    <string name="title_values">Core Values</string>
+    <string name="desc_values">Transparency, Precision, and Farmer Success are at the heart of everything we do.</string>
+
+    <string name="header_what_we_do">What We Do</string>
+    <string name="feature_farm_mgmt">Mission Tracking</string>
+    <string name="desc_feature_farm_mgmt">End-to-end monitoring of spray activities.</string>
+    <string name="feature_service_booking">Seamless Dispatch</string>
+    <string name="desc_feature_service_booking">Direct job assignments based on proximity.</string>
+    <string name="feature_secure_payments">Fast Payouts</string>
+    <string name="desc_feature_secure_payments">Automated and transparent earnings collection.</string>
+    <string name="feature_smart_alerts">Maintenance Hub</string>
+    <string name="desc_feature_smart_alerts">Predictive alerts to keep your fleet healthy.</string>
+
+    <string name="header_our_journey">Our Journey</string>
+    <string name="journey_2024">The Beginning (2024)</string>
+    <string name="desc_journey_2024">Started with a small fleet of 5 drones in Maharashtra.</string>
+    <string name="journey_today">Expansion (Today)</string>
+    <string name="desc_journey_today">Serving thousands of acres across 5 states in India.</string>
+    <string name="journey_future">The Future</string>
+    <string name="desc_journey_future">Integrating AI-driven crop health analysis for every pilot.</string>
+
+    <string name="header_our_team">Our Team</string>
+    <string name="desc_our_team">Led by agricultural experts and tech enthusiasts committed to rural innovation.</string>
+    <string name="action_meet_team">Meet the Team</string>
+
+    <string name="header_here_for_you">We\'re Here for You</string>
+    <string name="desc_here_for_you">Have questions about our platform or policies?</string>
+
+    <string name="action_remove">Remove</string>
+    <string name="label_call_farmer">Call Farmer</string>
+    <string name="label_emergency">Emergency</string>
+    <string name="header_chemical_usage">Fertilizer &amp; Chemical Usage</string>
+    <string name="col_product">Product</string>
+    <string name="col_qty_small">Qty</string>
+    <string name="col_unit_small">Unit</string>
+
+    <!-- Authentication errors (shown to the pilot; technical detail goes to safe logs only) -->
+    <string name="auth_err_invalid_credentials">Incorrect password. Please try again.</string>
+    <string name="auth_err_account_not_found">No pilot account found with these details.</string>
+    <string name="auth_err_validation">Please check the details you entered and try again.</string>
+    <string name="auth_err_conflict">An account already exists with this e-mail or mobile number. Try logging in instead.</string>
+    <string name="auth_err_forbidden">You do not have permission to do that.</string>
+    <string name="auth_err_not_found">We could not find what you were looking for.</string>
+    <string name="auth_err_too_many">Too many attempts. Please wait a moment and try again.</string>
+    <string name="auth_err_server">Our servers are having trouble. Please try again shortly.</string>
+    <string name="auth_err_network">No internet connection. Check your network and try again.</string>
+    <string name="auth_err_server_unreachable">Unable to connect to the server. Please check your connection and try again in a moment.</string>
+    <string name="auth_err_timeout">The server is taking too long to respond. Please try again.</string>
+    <string name="auth_err_session_expired">Your session has expired. Please log in again.</string>
+    <string name="auth_err_not_pilot">This is not a pilot account. Please sign in with a pilot account.</string>
+    <string name="auth_err_post_registration">Your account was created, but signing in failed. Please log in.</string>
+    <string name="auth_err_unknown">Something went wrong. Please try again.</string>
+
+    <!-- Connectivity popup (shown by ConnectivityDialogs while the device has no internet) -->
+    <string name="net_offline_title">No internet connection</string>
+    <string name="net_offline_message">You are not connected to the internet. Turn on Wi-Fi or mobile data and try again.</string>
+    <string name="net_action_retry">Retry</string>
+    <string name="net_action_settings">Settings</string>
+    <string name="net_action_close">Close</string>
+    <string name="net_still_offline">Still offline. Check your connection.</string>
+    <string name="error_invalid_login_id">Enter a valid e-mail address or 10-digit mobile number</string>
+    <string name="msg_session_expired_login">Your session has expired. Please log in again.</string>
+
+    <!-- Registration: e-mail verification -->
+    <string name="title_verify_email">Verify your e-mail</string>
+    <string name="msg_otp_sent_to">We sent a 6-digit code to %1$s</string>
+    <string name="msg_otp_dev_hint">Dev code: %1$s</string>
+    <string name="hint_enter_otp">6-digit code</string>
+    <string name="btn_verify">Verify</string>
+    <string name="btn_resend_code">Resend code</string>
+    <string name="otp_resend_in">Resend code in %1$s</string>
+    <string name="otp_try_again_in">Try again in %1$s</string>
+    <string name="msg_new_code_sent">A new code has been sent.</string>
+    <string name="error_otp_length">Enter the 6-digit code</string>
+    <string name="msg_sending_code">Sending code...</string>
+    <string name="msg_email_verified">E-mail verified</string>
+    <string name="msg_submitting_registration">Creating your account...</string>
+    <string name="error_full_name_two_parts">Enter your first and last name</string>
+    <string name="error_bank_required">Please fill in all bank details</string>
+    <string name="error_bank_account_number">Account number must be 9 to 18 digits</string>
+    <string name="error_bank_account_mismatch">Account numbers do not match</string>
+    <string name="error_bank_ifsc">Enter a valid IFSC code (for example SBIN0001234)</string>
+    <string name="error_upload_type">Only JPG or PNG images are supported</string>
+    <string name="error_upload_size">The image must be smaller than 5 MB</string>
+    <string name="error_upload_unreadable">Could not read the selected file</string>
+    <string name="error_email_com">Use an e-mail address that ends in .com</string>
+    <string name="error_phone_ten_digits">Enter a 10-digit mobile number</string>
+
+    <!-- Pilot work: requests, orders, daily log -->
+    <string name="label_working_days">Working Days</string>
+    <string name="status_awaiting_verification">Awaiting verification</string>
+    <string name="action_starts_on">Starts %1$s</string>
+    <string name="msg_request_accepted">Mission accepted</string>
+    <string name="msg_request_declined">Request declined</string>
+    <string name="msg_day_started">Working day started. Fly safe!</string>
+    <string name="msg_log_submitted">Daily log submitted</string>
+    <string name="error_decline_reason_short">Please give a reason (at least 3 characters)</string>
+    <string name="msg_nothing_to_start">There is no working day you can start right now.</string>
+    <string name="title_submit_log">Submit today\'s log</string>
+    <string name="hint_acres_covered">Acres covered today</string>
+    <string name="error_acres_required">Enter the acres covered today</string>
+    <string name="msg_no_phone">The farmer\'s phone number is not available.</string>
+    <string name="msg_stat_none">-</string>
+
+    <!-- Push notifications -->
+    <string name="push_channel_booking">Booking updates</string>
+    <string name="push_channel_booking_desc">Confirmations, pilot assigned, spraying started and finished</string>
+    <string name="push_channel_work">Work for pilots</string>
+    <string name="push_channel_work_desc">New work, today\u2019s reminders and schedule changes</string>
+    <string name="push_channel_system">Announcements</string>
+    <string name="push_channel_system_desc">Messages from the Darhub team</string>
+    <string name="push_inbox_title">Notifications</string>
+    <string name="push_inbox_empty">No notifications yet</string>
+    <string name="push_inbox_error">Could not load notifications. Tap to retry.</string>
+    <string name="push_mark_all_read">Mark all read</string>
+    <string name="push_back">Back</string>
+</resources>

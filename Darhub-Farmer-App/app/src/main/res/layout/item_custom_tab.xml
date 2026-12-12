@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/rootTabContainer"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/bg_tab_selector"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/tvTabTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:duplicateParentState="true"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/tab_text_selector"
+        android:textSize="12sp"
+        tools:text="Upcoming" />
+
+    <TextView
+        android:id="@+id/tvTabBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:background="@drawable/bg_badge_rounded"
+        android:duplicateParentState="true"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:textColor="@color/brand_green_dark"
+        android:textSize="10sp"
+        android:visibility="gone"
+        tools:text="3"
+        tools:visibility="visible" />
+</LinearLayout>

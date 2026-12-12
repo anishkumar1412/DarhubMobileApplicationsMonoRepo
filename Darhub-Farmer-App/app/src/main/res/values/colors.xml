@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#0B8A3A</color>
+    <color name="colorPrimaryVariant">#08652A</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorSurface">#F9F9F9</color>
+    <color name="colorTrustBadgeBg">#EEF7F0</color>
+
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorHint">#9E9E9E</color>
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="screen_background">#F5F7FA</color>
+
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+
+    <color name="brand_green">#00A859</color>
+    <color name="brand_green_dark">#007A40</color>
+    <color name="brand_green_pressed">#008f4c</color>
+    <color name="brand_green_light">#33BF7A</color>
+
+
+    <color name="input_background">#FFFFFF</color>
+    <color name="toggle_background">#F0F0F0</color>
+
+
+    <color name="text_hint">#9E9E9E</color>
+    <color name="input_hint">#9E9E9E</color>
+
+    <color name="icon_tint">#616161</color>
+    <color name="stroke_color">#E0E0E0</color>
+    <color name="progress_background">#E0E0E0</color>
+
+    <color name="success_green">#00A859</color>
+    <color name="whatsapp_green">#25D366</color>
+    <color name="error_red">#F44336</color>
+
+    <color name="password_weak">#F44336</color>
+    <color name="password_medium">#FF9800</color>
+    <color name="password_strong">#00A859</color>
+
+    <color name="brand_dark_blue">#0D1B2A</color>
+    <color name="overlay_black_transparent">#80000000</color>
+    <color name="brand_bg_gray">#F5F5F5</color>
+
+    <color name="nav_bg_blue">#0D1B2A</color>
+
+    <color name="nav_active_green">#00C853</color>
+
+    <color name="nav_inactive_gray">#B0BEC5</color>
+
+    <color name="bg_screen_light">#F5F5F5</color>
+    <color name="bg_divider">#E0E0E0</color>
+    <color name="icon_tint_gray">#999999</color>
+    <color name="text_tertiary">#555555</color>
+
+    <color name="chart_rice">#4CAF50</color>
+    <color name="chart_wheat">#FFC107</color>
+    <color name="chart_cotton">#2196F3</color>
+    <color name="chart_pulses">#F44336</color>
+    <color name="brand_blue">#4A70D6</color>
+    <color name="feedback_blue">#4285F4</color>
+    <color name="border_light">#E0E0E0</color>
+    <color name="image_placeholder">#E0E0E0</color>
+
+    <color name="brand_blue_action">#4285F4</color>
+    <color name="status_completed">#00A859</color>
+    <color name="status_pending">#F57C00</color>
+    <color name="status_ongoing">#4285F4</color>
+    <color name="status_upcoming">#8E24AA</color>
+    <color name="status_cancelled">#D32F2F</color>
+
+    <color name="status_verified">#2E7D32</color>
+    <color name="bg_action_active">#F1F8E9</color>
+    <color name="bg_status_completed">#00BFA5</color>
+
+    <color name="switch_thumb_online">#4CAF50</color>
+    <color name="switch_track_online">#81C784</color>
+    <color name="switch_thumb_offline">#ECECEC</color>
+    <color name="switch_track_offline">#BDBDBD</color>
+    <color name="header_dark_green">#1B4332</color>
+
+    <color name="bg_payment_green">#E8F5E9</color>
+    <color name="text_payment_green">#2E7D32</color>
+
+    <color name="bg_payment_yellow">#FFF8E1</color>
+    <color name="text_payment_yellow">#F57F17</color>
+
+    <color name="bg_payment_red">#FFEBEE</color>
+    <color name="text_payment_red">#C62828</color>
+
+    <color name="chart_corn">#FFCA28</color>
+    <color name="chart_sugarcane">#AB47BC</color>
+    <color name="chart_cashew">#A1887F</color>
+
+    <color name="status_border_total">#1976D2</color>
+    <color name="status_border_in_stock">#4CAF50</color>
+    <color name="status_border_low_stock">#F57C00</color>
+    <color name="status_border_out_stock">#9E9E9E</color>
+    <color name="border_card_default">#E0E0E0</color>
+
+    <color name="status_warning_text">#F57C00</color>
+    <color name="status_warning_bg">#FFF3E0</color>
+    <color name="table_header_bg">#F8F9FA</color>
+
+    <color name="brand_blue_bright">#1976D2</color>
+    <color name="alert_yellow_bg">#FFF8E1</color>
+    <color name="alert_yellow_icon">#FFB300</color>
+    <color name="btn_red_outline">#D32F2F</color>
+    <color name="btn_red_bg_light">#FFEBEE</color>
+
+    <color name="stepper_active_green">#00A859</color>
+    <color name="stepper_inactive_gray">#E0E0E0</color>
+    <color name="stepper_line_inactive">#B0BEC5</color>
+
+    <color name="bg_light_green_tint">#F1F8E9</color>
+    <color name="bg_light_blue_tint">#F8FBFF</color>
+
+    <color name="social_btn_border">#E0E0E0</color>
+    <color name="text_facebook_blue">#1877F2</color>
+
+    <color name="brand_red">#FF0000</color>
+    <color name="brand_orange">#FF7900</color>
+
+    <string name="chart_dark_blue">#0D3B66</string>
+    <color name="chart_light_green">#81C784</color>
+    <color name="chart_dark_green">#388E3C</color>
+    <color name="chart_black">#1A1A1A</color>
+    <color name="chart_orange">#FF9800</color>
+    <color name="chart_brown">#795548</color>
+    <color name="chart_red">#F44336</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="bg_dialog_green">#E8F5E9</color>
+
+    <!-- Crop Advisory & Special Colors -->
+    <color name="primary_green">#008744</color>
+    <color name="primary_green_light">#E6F4EA</color>
+    <color name="primary_green_dark">#005C2E</color>
+    <color name="text_primary_dark">#1A1A1A</color>
+    <color name="text_secondary_gray">#666666</color>
+    <color name="text_hint_gray">#999999</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="bg_screen">#FAFAFA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_notification_banner">#FFF8E1</color>
+    <color name="bg_image_placeholder">#F0F0F0</color>
+    <color name="notification_red">#D32F2F</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="text_white_secondary">#E0E0E0</color>
+
+    <color name="status_good">#008744</color>
+    <color name="status_average">#F57C00</color>
+    <color name="status_low_risk">#7CB342</color>
+    <color name="status_moderate_risk">#FBC02D</color>
+
+    <color name="color_nutrition_bg">#E8F5E9</color>
+    <color name="color_nutrition_text">#2E7D32</color>
+    <color name="color_irrigation_bg">#E3F2FD</color>
+    <color name="color_irrigation_text">#1565C0</color>
+    <color name="color_pest_bg">#FFF8E1</color>
+    <color name="color_pest_text">#F57F17</color>
+
+    <color name="bg_details_green">#F2FCEE</color>
+    <color name="bg_details_blue">#F4F9FF</color>
+    <color name="bg_precaution">#FFF8E1</color>
+    <color name="text_precaution">#F57F17</color>
+    <color name="color_confidence_green">#388E3C</color>
+
+    <color name="color_pest_orange">#F57C00</color>
+    <color name="bg_etl_green">#F2FCEE</color>
+    <color name="bg_optional_gray">#F5F5F5</color>
+    <color name="text_optional_gray">#757575</color>
+
+    <color name="severity_high_bg">#FFEBEE</color>
+    <color name="severity_high_text">#D32F2F</color>
+    <color name="severity_medium_bg">#FFF8E1</color>
+    <color name="severity_medium_text">#F57F17</color>
+    <color name="severity_low_bg">#E8F5E9</color>
+    <color name="severity_low_text">#388E3C</color>
+
+    <color name="alert_orange_bg">#FFF3E0</color>
+    <color name="bg_tip_blue">#E3F2FD</color>
+    <color name="bg_tip_orange">#FFF3E0</color>
+    <color name="text_tip_orange">#EF6C00</color>
+    <color name="weather_temp_text">#424242</color>
+    <color name="weather_divider">#EEEEEE</color>
+    <color name="tag_pest_alert_bg">#FFF8E1</color>
+    <color name="tag_pest_alert_text">#F57F17</color>
+
+    <color name="color_other_purple">#8E24AA</color>
+    <color name="color_sync_bg">#F2FCEE</color>
+    <color name="text_morning_orange">#F57C00</color>
+    <color name="text_evening_green">#388E3C</color>
+    <color name="text_allday_blue">#1976D2</color>
+
+    <color name="chat_text_dark">#1E1E1E</color>
+    <color name="chat_time_text">#757575</color>
+    <color name="brand_green_primary">#148C44</color>
+    <color name="border_light_gray">#E0E0E0</color>
+    <color name="chat_text_light">#FFFFFF</color>
+    <color name="chat_incoming_bg">#F2F8F4</color>
+    <color name="chat_outgoing_bg">#148C44</color>
+
+
+</resources>

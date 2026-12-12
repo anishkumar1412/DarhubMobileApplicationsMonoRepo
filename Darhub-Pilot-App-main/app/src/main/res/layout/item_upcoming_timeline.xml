@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:baselineAligned="false">
+
+    <LinearLayout
+        android:layout_width="50dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvTimelineDay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="20"
+            android:textColor="#1A2340"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-bold"/>
+
+        <TextView
+            android:id="@+id/tvTimelineMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="MAY"
+            android:textColor="#1976D2"
+            android:textSize="8sp"
+            android:fontFamily="sans-serif-bold"/>
+
+        <TextView
+            android:id="@+id/tvTimelineYear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="2025"
+            android:textColor="@color/text_secondary"
+            android:textSize="8sp"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="8dp"
+            android:background="#E0E0E0"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:paddingBottom="24dp"
+        android:gravity="top">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardTimelineDot"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="8dp"
+            app:cardCornerRadius="4dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#1976D2"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTimelineTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Routine Inspection"
+                android:textColor="@color/text_primary"
+                android:textSize="11sp"
+                android:fontFamily="sans-serif-bold"/>
+
+            <TextView
+                android:id="@+id/tvTimelineDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                tools:text="Full drone inspection and system check"
+                android:textColor="@color/text_secondary"
+                android:textSize="9sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvTimelineDaysLeft"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="In 12 Days"
+                android:textColor="#1976D2"
+                android:textSize="8sp"
+                android:fontFamily="sans-serif-medium"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="4dp"
+                android:background="#F8FBFF"/>
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/ic_arrow_forward"
+                app:tint="@color/text_secondary"
+                tools:ignore="ContentDescription"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

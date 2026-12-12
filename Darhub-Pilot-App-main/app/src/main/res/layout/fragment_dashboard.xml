@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    =====================================================================
+    Fragment: Dashboard Screen
+    Description: Main dashboard layout for drone pilot app. Displays
+                 earnings summary, crop work breakdown, client metrics,
+                 and active mission quick-link. Uses a vertically
+                 scrollable container with card-based sections.
+    =====================================================================
+-->
+
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <!-- ── Root vertical container holding all dashboard sections ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="32dp">
+
+        <!-- ════════════════════════════════════════════════════════════
+             SECTION 1 · Page Header
+             A simple full-width header bar with the screen title.
+             ════════════════════════════════════════════════════════════ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@color/brand_dark_blue"
+            android:gravity="center"
+            android:text="@string/title_dashboard"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:fontFamily="sans-serif-medium"/>
+
+        <!-- ════════════════════════════════════════════════════════════
+             SECTION 2 · Earnings Line Chart
+             A MPAndroidChart LineChart embedded inside a card for a
+             subtle shadow / rounded-corner presentation.
+             ════════════════════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp">
+
+            <!-- LineChart – populated programmatically in DashboardFragment -->
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/lineChartDashboard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="8dp"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- ════════════════════════════════════════════════════════════
+             SECTION 3 · Payment Details Card
+             Three colour-coded tiles showing:
+               • Payments Settled  (green)
+               • Pending Verification (yellow)
+               • Cancelled / Lost   (red)
+             ════════════════════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Card title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_payment_details"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:fontFamily="sans-serif-bold"/>
+
+                <!-- Three equal-width payment tiles -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    android:weightSum="3"
+                    android:baselineAligned="false">
+
+                    <!-- Tile 1 · Payments Settled (green) -->
+                    <LinearLayout
+                        android:id="@+id/btnNavSettled"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_tab_button"
+                        android:backgroundTint="@color/bg_payment_green"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_marginEnd="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_payments_settled"
+                            android:textColor="@color/text_payment_green"
+                            android:textSize="10sp"
+                            android:gravity="center"
+                            android:fontFamily="sans-serif-medium"/>
+
+                        <!-- Dynamic value – set via tvPaymentSettled in code -->
+                        <TextView
+                            android:id="@+id/tvPaymentSettled"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/text_payment_green"
+                            android:textSize="16sp"
+                            android:fontFamily="sans-serif-bold"
+                            tools:text="₹22,500"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_matches_earnings"
+                            android:textColor="@color/text_payment_green"
+                            android:textSize="8sp"
+                            android:layout_marginTop="4dp"/>
+
+                    </LinearLayout>
+
+                    <!-- Tile 2 · Pending Verification (yellow) -->
+                    <LinearLayout
+                        android:id="@+id/btnNavPending"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_tab_button"
+                        android:backgroundTint="@color/bg_payment_yellow"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_marginHorizontal="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_pending_verification"
+                            android:textColor="@color/text_payment_yellow"
+                            android:textSize="10sp"
+                            android:gravity="center"
+                            android:fontFamily="sans-serif-medium"/>
+
+                        <!-- Dynamic value – set via tvPaymentPending in code -->
+                        <TextView
+                            android:id="@+id/tvPaymentPending"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/text_payment_yellow"
+                            android:textSize="16sp"
+                            android:fontFamily="sans-serif-bold"
+                            tools:text="₹6,000"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_includes_current"
+                            android:textColor="@color/text_payment_yellow"
+                            android:textSize="8sp"
+                            android:gravity="center"
+                            android:layout_marginTop="4dp"/>
+
+                    </LinearLayout>
+
+                    <!-- Tile 3 · Cancelled / Lost (red) -->
+                    <LinearLayout
+                        android:id="@+id/btnNavCancelled"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_tab_button"
+                        android:backgroundTint="@color/bg_payment_red"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_marginStart="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_cancelled_lost"
+                            android:textColor="@color/text_payment_red"
+                            android:textSize="10sp"
+                            android:gravity="center"
+                            android:fontFamily="sans-serif-medium"/>
+
+                        <!-- Dynamic value – set via tvPaymentLost in code -->
+                        <TextView
+                            android:id="@+id/tvPaymentLost"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textColor="@color/text_payment_red"
+                            android:textSize="16sp"
+                            android:fontFamily="sans-serif-bold"
+                            tools:text="₹1,500"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_past_jobs"
+                            android:textColor="@color/text_payment_red"
+                            android:textSize="8sp"
+                            android:layout_marginTop="4dp"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ════════════════════════════════════════════════════════════
+             SECTION 4 · Crop Breakdown Card
+             Layout (vertical stack inside one card):
+               ROW 1 – Left: crop progress bars  |  Right: currently working status
+               DIVIDER – thin separator line
+               ROW 2 – Full-width Work Days Tracker calendar
+                        (no background shading on worked days; instead the date
+                         number text is coloured green via a custom DayViewDecorator
+                         in code using setTextColor on the CalendarCellView)
+             ════════════════════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Card title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_crop_breakdown"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:fontFamily="sans-serif-bold"/>
+
+                <!-- ══ ROW 1: Crop progress bars (left) + Currently Working (right) ══ -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false">
+
+                    <!-- ── Left column · Crop progress bars ── -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:orientation="vertical">
+
+                        <!-- Sub-section title -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_crop_work_completed"
+                            android:textSize="12sp"
+                            android:textColor="@color/black"
+                            android:fontFamily="sans-serif-medium"/>
+
+                        <!-- Progress row · Corn -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="8dp">
+
+                            <TextView
+                                android:layout_width="50dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_corn"
+                                android:textSize="10sp"/>
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progCorn"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:trackThickness="6dp"
+                                app:indicatorColor="@color/chart_corn"
+                                app:trackColor="#EEEEEE"
+                                app:trackCornerRadius="4dp"/>
+
+                            <!-- Acres label – set dynamically via tvAcresCorn -->
+                            <TextView
+                                android:id="@+id/tvAcresCorn"
+                                android:layout_width="35dp"
+                                android:layout_height="wrap_content"
+                                android:textSize="9sp"
+                                android:layout_marginStart="4dp"
+                                tools:text="42 Ac"/>
+
+                        </LinearLayout>
+
+                        <!-- Progress row · Rice -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="4dp">
+
+                            <TextView
+                                android:layout_width="50dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_rice"
+                                android:textSize="10sp"/>
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progRice"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:trackThickness="6dp"
+                                app:indicatorColor="@color/chart_rice"
+                                app:trackColor="#EEEEEE"
+                                app:trackCornerRadius="4dp"/>
+
+                            <TextView
+                                android:id="@+id/tvAcresRice"
+                                android:layout_width="35dp"
+                                android:layout_height="wrap_content"
+                                android:textSize="9sp"
+                                android:layout_marginStart="4dp"
+                                tools:text="21 Ac"/>
+
+                        </LinearLayout>
+
+                        <!-- Progress row · Sugarcane -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="4dp">
+
+                            <TextView
+                                android:layout_width="50dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_sugarcane"
+                                android:textSize="10sp"/>
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progSugarcane"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:trackThickness="6dp"
+                                app:indicatorColor="@color/chart_sugarcane"
+                                app:trackColor="#EEEEEE"
+                                app:trackCornerRadius="4dp"/>
+
+                            <TextView
+                                android:id="@+id/tvAcresSugarcane"
+                                android:layout_width="35dp"
+                                android:layout_height="wrap_content"
+                                android:textSize="9sp"
+                                android:layout_marginStart="4dp"
+                                tools:text="9 Ac"/>
+
+                        </LinearLayout>
+
+                        <!-- Progress row · Cotton -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="4dp">
+
+                            <TextView
+                                android:layout_width="50dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_cotton"
+                                android:textSize="10sp"/>
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progCotton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:trackThickness="6dp"
+                                app:indicatorColor="@color/chart_cotton"
+                                app:trackColor="#EEEEEE"
+                                app:trackCornerRadius="4dp"/>
+
+                            <TextView
+                                android:id="@+id/tvAcresCotton"
+                                android:layout_width="35dp"
+                                android:layout_height="wrap_content"
+                                android:textSize="9sp"
+                                android:layout_marginStart="4dp"
+                                tools:text="15 Ac"/>
+
+                        </LinearLayout>
+
+                        <!-- Progress row · Wheat -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="4dp">
+
+                            <TextView
+                                android:layout_width="50dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_wheat"
+                                android:textSize="10sp"/>
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progWheat"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:trackThickness="6dp"
+                                app:indicatorColor="@color/chart_wheat"
+                                app:trackColor="#EEEEEE"
+                                app:trackCornerRadius="4dp"/>
+
+                            <TextView
+                                android:id="@+id/tvAcresWheat"
+                                android:layout_width="35dp"
+                                android:layout_height="wrap_content"
+                                android:textSize="9sp"
+                                android:layout_marginStart="4dp"
+                                tools:text="12 Ac"/>
+
+                        </LinearLayout>
+
+                        <!-- Progress row · Cashew -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="4dp">
+
+                            <TextView
+                                android:layout_width="50dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_cashew"
+                                android:textSize="10sp"/>
+
+                            <com.google.android.material.progressindicator.LinearProgressIndicator
+                                android:id="@+id/progCashew"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                app:trackThickness="6dp"
+                                app:indicatorColor="@color/chart_cashew"
+                                app:trackColor="#EEEEEE"
+                                app:trackCornerRadius="4dp"/>
+
+                            <TextView
+                                android:id="@+id/tvAcresCashew"
+                                android:layout_width="35dp"
+                                android:layout_height="wrap_content"
+                                android:textSize="9sp"
+                                android:layout_marginStart="4dp"
+                                tools:text="5 Ac"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                    <!-- end left column -->
+
+                    <!-- ── Right column · Currently Working status only ── -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Sub-section title -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_currently_working"
+                            android:textSize="12sp"
+                            android:textColor="@color/black"
+                            android:fontFamily="sans-serif-medium"/>
+
+                        <!-- Active job status – updated dynamically -->
+                        <TextView
+                            android:id="@+id/tvWorkingActive"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/status_active_corn"
+                            android:textSize="10sp"
+                            android:layout_marginTop="6dp"/>
+
+                        <!-- Next queued job – updated dynamically -->
+                        <TextView
+                            android:id="@+id/tvWorkingQueued"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/status_queued_rice"
+                            android:textSize="10sp"
+                            android:layout_marginTop="4dp"/>
+
+                    </LinearLayout>
+                    <!-- end right column -->
+
+                </LinearLayout>
+                <!-- end ROW 1 -->
+
+                <!-- ── Thin divider between ROW 1 and the full-width calendar ── -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp"
+                    android:background="#EEEEEE"/>
+
+                <!-- ══ ROW 2: Full-width Work Days Tracker calendar ══ -->
+                <!--
+                    The calendar now spans the full card width (match_parent) so it
+                    has plenty of room. No clipping hacks needed.
+
+                    Highlighting strategy (implemented in code, NOT via XML):
+                      • Do NOT use a background-shading decorator (no circle/square fill).
+                      • Instead, use a custom DayViewDecorator that overrides the date
+                        text colour to @color/brand_green for worked days, leaving the
+                        cell background completely transparent.
+                      • Example decorator snippet:
+                            override fun decorate(view: DayView) {
+                                view.setTextColor(ContextCompat.getColor(ctx, R.color.brand_green))
+                            }
+                      • This gives a clean, minimal look: worked days appear as bold
+                        green numbers; non-worked days remain in the default grey.
+
+                    Key XML attributes:
+                      • mcv_tileSize="38dp"      → 7 × 38dp = 266dp; fills a ~340dp card
+                                                    comfortably on screens ≥ 360dp wide.
+                      • mcv_firstDayOfWeek="monday" → ISO work-week (Mon–Sun).
+                      • mcv_showOtherDates="none"   → only current month dates shown.
+                -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_work_days_tracker"
+                    android:textSize="12sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginTop="8dp"/>
+
+                <com.prolificinteractive.materialcalendarview.MaterialCalendarView
+                    android:id="@+id/miniCalendarWorkDays"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:mcv_tileHeight="22dp"
+                    android:padding="2dp"
+                    app:mcv_showOtherDates="none"
+                    app:mcv_firstDayOfWeek="monday"
+                    app:mcv_headerTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:mcv_weekDayTextAppearance="@style/TextAppearance.AppCompat.Caption"
+                    app:mcv_dateTextAppearance="@style/TextAppearance.AppCompat.Caption"/>
+
+                <!--
+                    Working days ratio label – centred below the calendar.
+                    e.g. "18 Working Days / 30 Days"
+                    Set dynamically via tvWorkingDaysRatio in DashboardFragment.
+                -->
+                <TextView
+                    android:id="@+id/tvWorkingDaysRatio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="10sp"
+                    android:textColor="#757575"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    tools:text="18 Working Days / 30 Days"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ════════════════════════════════════════════════════════════
+             SECTION 5 · Client Metrics Card
+             Three stat tiles:
+               • Farmers Served
+               • Total Missions Completed
+               • Pilot Rating (with "Top Rated" badge)
+             ════════════════════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Card title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_client_metrics"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:fontFamily="sans-serif-bold"/>
+
+                <!-- Three equal-width metric tiles -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    android:weightSum="3"
+                    android:baselineAligned="false">
+
+                    <!-- Tile 1 · Farmers Served -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_tab_button"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_marginEnd="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_farmers_served"
+                            android:textSize="10sp"
+                            android:gravity="center"/>
+
+                        <!-- Dynamic count – set via tvFarmersServed -->
+                        <TextView
+                            android:id="@+id/tvFarmersServed"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:textSize="20sp"
+                            android:fontFamily="sans-serif-bold"
+                            tools:text="28"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_farmers"
+                            android:textSize="10sp"/>
+
+                    </LinearLayout>
+
+                    <!-- Tile 2 · Total Missions Completed -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_tab_button"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_marginHorizontal="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_total_missions_completed"
+                            android:textSize="10sp"
+                            android:gravity="center"/>
+
+                        <!-- Dynamic count – set via tvMissionsCompleted -->
+                        <TextView
+                            android:id="@+id/tvMissionsCompleted"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:textSize="20sp"
+                            android:fontFamily="sans-serif-bold"
+                            tools:text="42"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_missions_bracket"
+                            android:textSize="10sp"/>
+
+                    </LinearLayout>
+
+                    <!-- Tile 3 · Pilot Rating with "Top Rated" badge -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_tab_button"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_marginStart="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_pilot_rating_stars"
+                            android:textSize="10sp"
+                            android:gravity="center"/>
+
+                        <!-- Rating value row (star icon can be added alongside) -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <!-- Dynamic rating value – set via tvRating -->
+                            <TextView
+                                android:id="@+id/tvRating"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/black"
+                                android:textSize="20sp"
+                                android:fontFamily="sans-serif-bold"
+                                tools:text="4.9"/>
+
+                        </LinearLayout>
+
+                        <!-- "Top Rated" pill badge -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_top_rated"
+                            android:textSize="10sp"
+                            android:textColor="@color/white"
+                            android:background="@color/brand_green"
+                            android:paddingHorizontal="6dp"
+                            android:paddingVertical="2dp"
+                            android:layout_marginTop="4dp"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ════════════════════════════════════════════════════════════
+             SECTION 6 · Active Mission Quick-Link Card
+             Displays the currently active mission ID, its progress
+             status, a thumbnail placeholder, and a CTA button to
+             navigate directly to the mission management screen.
+             ════════════════════════════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp">
+
+                <!-- Card title -->
+                <TextView
+                    android:id="@+id/tvQuickLinkTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_active_mission_link"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:fontFamily="sans-serif-bold"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"/>
+
+                <!-- Mission ID – e.g. "DRN-115"; set via tvActiveMissionId -->
+                <TextView
+                    android:id="@+id/tvActiveMissionId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-bold"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvQuickLinkTitle"
+                    app:layout_constraintStart_toStartOf="parent"
+                    tools:text="DRN-115"/>
+
+                <!-- Mission progress status – e.g. "Status: IN PROGRESS (50%)" -->
+                <TextView
+                    android:id="@+id/tvActiveMissionStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    app:layout_constraintTop_toBottomOf="@id/tvActiveMissionId"
+                    app:layout_constraintStart_toStartOf="parent"
+                    tools:text="Status: IN PROGRESS (50%)"/>
+
+                <!--
+                    Mission thumbnail placeholder.
+                    Replace android:background with an actual ImageView src
+                    (e.g. loaded via Glide/Coil) once the mission image API
+                    is integrated.
+                -->
+                <ImageView
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="#E0E0E0"
+                    android:contentDescription="@string/title_active_mission_link"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toTopOf="@id/btnManageMission"/>
+
+                <!-- CTA button – navigates to the mission management screen -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnManageMission"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/label_manage_active_mission"
+                    android:textColor="@color/white"
+                    app:backgroundTint="@color/header_dark_green"
+                    app:cornerRadius="8dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvActiveMissionStatus"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+    <!-- end root LinearLayout -->
+
+</androidx.core.widget.NestedScrollView>

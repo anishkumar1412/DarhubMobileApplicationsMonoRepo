@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardFarmRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp"
+    app:strokeColor="#E0E0E0"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardImageWrapper"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <ImageView
+                android:id="@+id/ivFarmImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_farm_location"
+                tools:ignore="ContentDescription" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tvFarmName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/cardImageWrapper"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Rice Farm" />
+
+        <TextView
+            android:id="@+id/tvSelectedBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_dialog_rounded"
+            android:backgroundTint="#EAF6ED"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:text="@string/label_selected"
+            android:textColor="@color/brand_green_dark"
+            android:textSize="9sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/tvFarmName"
+            app:layout_constraintStart_toEndOf="@id/tvFarmName"
+            app:layout_constraintTop_toTopOf="@id/tvFarmName"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/ivRadioSelect"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_circle_outline"
+            app:tint="@color/text_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:id="@+id/llDetails"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toStartOf="@+id/llActions"
+            app:layout_constraintStart_toEndOf="@id/cardImageWrapper"
+            app:layout_constraintTop_toBottomOf="@id/tvFarmName">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2dp">
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_location_pin" app:tint="@color/text_secondary" android:layout_gravity="center_vertical" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/label_village" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                <TextView android:id="@+id/tvFarmVillage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/black" android:textSize="10sp" android:textStyle="bold" tools:text=": Jirina" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2dp">
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_home_filled" app:tint="@color/text_secondary" android:layout_gravity="center_vertical" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/label_gram_panchayat" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                <TextView android:id="@+id/tvFarmPanchayat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/black" android:textSize="10sp" android:textStyle="bold" tools:text=": Adia" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2dp">
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_map" app:tint="@color/text_secondary" android:layout_gravity="center_vertical" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/label_district" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                <TextView android:id="@+id/tvFarmDistrict" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/black" android:textSize="10sp" android:textStyle="bold" tools:text=": Bhadrak" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_leaf" app:tint="@color/text_secondary" android:layout_gravity="center_vertical" tools:ignore="ContentDescription"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="@string/label_farm_area" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                <TextView android:id="@+id/tvFarmArea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/black" android:textSize="10sp" android:textStyle="bold" tools:text=": 15 Acre" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llActions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivRadioSelect">
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp">
+                <TextView
+                    android:id="@+id/btnEditFarm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_dialog_rounded"
+                    android:backgroundTint="#F0FFF0"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:text="@string/action_edit"
+                    android:textColor="@color/brand_green_dark"
+                    android:textSize="10sp"
+                    app:drawableTint="@color/brand_green_dark"
+                    android:drawablePadding="4dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/btnDeleteFarm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_dialog_rounded"
+                    android:backgroundTint="#FFF0F0"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:text="@string/action_delete"
+                    android:textColor="#D32F2F"
+                    android:textSize="10sp"
+                    app:drawableTint="#D32F2F"
+                    android:drawablePadding="4dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
+

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootCropCard"
+    android:layout_width="85dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/brand_green"
+    app:strokeWidth="0dp">
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="4dp">
+
+            <ImageView android:id="@+id/ivCropIcon" android:layout_width="32dp" android:layout_height="32dp" tools:src="@drawable/ic_rice_crop" />
+            <TextView android:id="@+id/tvCropName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" tools:text="Rice" />
+            <TextView android:id="@+id/tvCropPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/brand_green" android:textSize="9sp" tools:text="₹300 / Acre" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ivCropTick"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_circle_green"
+            android:padding="2dp"
+            android:src="@drawable/ic_check"
+            app:tint="@color/white"
+            android:visibility="gone" />
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>
